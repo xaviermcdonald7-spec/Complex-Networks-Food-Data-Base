@@ -19,14 +19,14 @@ which is the format recipe_cooccurrence.py reads.
 Recipes whose cuisine has no region in map.txt (the generic "asian" / "Asian" label, 1,193
 recipes) are left out. That leaves 56,498 recipes, the number reported in the paper.
 
-Usage (from the Project folder, after unzipping the archive next to this script):
-    python build_recipe_file.py scirep-cuisines-detail srep00196-s3.csv
+Usage (from the repository folder, after unzipping the archive there):
+    python scripts/build_recipe_file.py scirep-cuisines-detail data/srep00196-s3.csv
 """
 import os
 import sys
 
 src = sys.argv[1] if len(sys.argv) > 1 else "scirep-cuisines-detail"
-out = sys.argv[2] if len(sys.argv) > 2 else "srep00196-s3.csv"
+out = sys.argv[2] if len(sys.argv) > 2 else "data/srep00196-s3.csv"
 
 region = {}
 with open(os.path.join(src, "map.txt"), encoding="utf-8") as f:

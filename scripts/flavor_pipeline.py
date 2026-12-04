@@ -1,10 +1,10 @@
 """
 FlavorDB ingredient-projection pipeline (steps 1-5 of the project plan).
 
-Run from the Project folder:
-    python flavor_pipeline.py
+Run from the repository folder:
+    python scripts/flavor_pipeline.py
 
-Inputs : flavordb_bipartite_edges.csv, flavordb_nodes_metadata.csv
+Inputs : data/flavordb_bipartite_edges.csv, data/flavordb_nodes_metadata.csv
 Outputs: an  analysis/  folder containing
     ingredient_projection_full.csv   every ingredient pair: shared count + Jaccard
     threshold_sweep.csv              density / components for a range of Jaccard cutoffs
@@ -39,8 +39,8 @@ os.makedirs(OUT, exist_ok=True)
 # --------------------------------------------------------------------------
 # Step 1 - load, validate, filter
 # --------------------------------------------------------------------------
-E = pd.read_csv("flavordb_bipartite_edges.csv")
-N = pd.read_csv("flavordb_nodes_metadata.csv")
+E = pd.read_csv("data/flavordb_bipartite_edges.csv")
+N = pd.read_csv("data/flavordb_nodes_metadata.csv")
 
 assert E.source.str.startswith("ing_").all() and E.target.str.startswith("mol_").all()
 E = E.drop_duplicates(subset=["source", "target"])

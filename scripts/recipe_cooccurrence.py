@@ -2,17 +2,17 @@
 Step 6 - compare chemical similarity with real recipe co-occurrence.
 
 Recipe data: Ahn et al. (2011), 56,498 recipes.
-   Download flavor_network_data.zip from https://zenodo.org/records/11449658 and unzip it next
-   to this script. The archive holds three recipe files (scirep-cuisines-detail/), not
+   Download flavor_network_data.zip from https://zenodo.org/records/11449658 and unzip it in the repository folder, next
+   to the scripts folder. The archive holds three recipe files (scirep-cuisines-detail/), not
    srep00196-s3.csv itself, so build that file first:
-        python build_recipe_file.py scirep-cuisines-detail srep00196-s3.csv
-   Each line of srep00196-s3.csv is:
+        python scripts/build_recipe_file.py scirep-cuisines-detail data/srep00196-s3.csv
+   Each line of data/srep00196-s3.csv is:
         region,ingredient_1,ingredient_2,...   e.g.  African,chicken,cinnamon,soy_sauce,onion
    (RecipeDB itself has no bulk download; the Ahn data is the standard benchmark and is what
     your proposal cites. If you later obtain a RecipeDB export, write it to the same format.)
 
-Run AFTER flavor_pipeline.py, from the Project folder:
-    python recipe_cooccurrence.py
+Run AFTER flavor_pipeline.py, from the repository folder:
+    python scripts/recipe_cooccurrence.py
 
 Outputs (in analysis/):
     ingredient_name_map.csv       FlavorDB label -> recipe ingredient name (CHECK THIS BY HAND)
@@ -25,7 +25,7 @@ import pandas as pd
 from difflib import get_close_matches
 
 OUT = "analysis"
-RECIPE_FILE = "srep00196-s3.csv"
+RECIPE_FILE = "data/srep00196-s3.csv"
 JACCARD_HIGH = 0.15      # "chemically similar" = at least this Jaccard (same cutoff as the projection)
 MIN_RECIPES_EACH = 20    # ignore ingredients that appear in fewer recipes than this (too rare to judge)
 MIN_PROFILE = 15         # both ingredients need at least this many compounds to be a candidate

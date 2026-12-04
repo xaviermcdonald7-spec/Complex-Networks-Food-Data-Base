@@ -1,8 +1,8 @@
 """
 Threshold comparison: do the community results hold at nearby Jaccard cutoffs?
 
-Run AFTER flavor_pipeline.py, from the Project folder:
-    python threshold_robustness.py
+Run AFTER flavor_pipeline.py, from the repository folder:
+    python scripts/threshold_robustness.py
 
 For each cutoff it rebuilds the ingredient network from analysis/ingredient_projection_full.csv
 (same rule and same node order as flavor_pipeline.py: Jaccard >= cutoff and at least 3 shared
@@ -40,7 +40,7 @@ pairs = pd.read_csv(f"{OUT}/ingredient_projection_full.csv")
 cat = dict(zip(pairs.ing_a, pairs.cat_a)) | dict(zip(pairs.ing_b, pairs.cat_b))
 n_all = len(cat)
 # node order as in flavor_pipeline.py (order of the FlavorDB node file)
-meta = pd.read_csv("flavordb_nodes_metadata.csv")
+meta = pd.read_csv("data/flavordb_nodes_metadata.csv")
 order = [v for v in meta.node_id if v in cat]
 
 

@@ -1,0 +1,67 @@
+edge_name,pair,recipe_group,cooccur,expected,obs_over_exp
+ing_65 (interacts with) ing_72,Cheddar - Goat,1 less than half as often,2,13.885641969627244,0.144
+ing_65 (interacts with) ing_71,Cheddar - Feta,1 less than half as often,12,33.29337321675104,0.36
+ing_65 (interacts with) ing_80,Cheddar - Romano,1 less than half as often,7,14.743442245743212,0.475
+ing_68 (interacts with) ing_80,Cream - Romano,2 about as expected,9,13.81863074799108,0.651
+ing_65 (interacts with) ing_79,Cheddar - Provolone,2 about as expected,6,8.953290381960423,0.67
+ing_68 (interacts with) ing_75,Cream - Mozzarella,2 about as expected,44,64.82194059966724,0.679
+ing_68 (interacts with) ing_79,Cream - Provolone,2 about as expected,6,8.39167758150731,0.715
+ing_63 (interacts with) ing_65,Blue - Cheddar,2 about as expected,16,21.17694431661298,0.756
+ing_68 (interacts with) ing_71,Cream - Feta,2 about as expected,24,31.204980707281678,0.769
+ing_68 (interacts with) ing_78,Cream - Parmesan,2 about as expected,135,159.1403766505009,0.848
+ing_68 (interacts with) ing_72,Cream - Goat,2 about as expected,12,13.01463768628978,0.922
+ing_71 (interacts with) ing_84,Feta - Swiss,2 about as expected,6,5.737583631278984,1.046
+ing_75 (interacts with) ing_84,Mozzarella - Swiss,2 about as expected,14,11.91865198768098,1.175
+ing_65 (interacts with) ing_78,Cheddar - Parmesan,2 about as expected,207,169.79084215370457,1.219
+ing_68 (interacts with) ing_84,Cream - Swiss,2 about as expected,35,26.230273638004885,1.334
+ing_71 (interacts with) ing_75,Feta - Mozzarella,2 about as expected,19,14.179085985344614,1.34
+ing_71 (interacts with) ing_78,Feta - Parmesan,2 about as expected,47,34.810205670997206,1.35
+ing_65 (interacts with) ing_68,Cheddar - Cream,2 about as expected,216,152.2059364933272,1.419
+ing_65 (interacts with) ing_75,Cheddar - Mozzarella,2 about as expected,109,69.16014726184997,1.576
+ing_63 (interacts with) ing_78,Blue - Parmesan,2 about as expected,35,22.141757230344435,1.581
+ing_63 (interacts with) ing_75,Blue - Mozzarella,2 about as expected,15,9.01890332401147,1.663
+ing_65 (interacts with) ing_84,Cheddar - Swiss,2 about as expected,47,27.98573400828348,1.679
+ing_63 (interacts with) ing_68,Blue - Cream,2 about as expected,38,19.84857871075082,1.914
+ing_72 (interacts with) ing_78,Goat - Parmesan,2 about as expected,28,14.518266133314452,1.929
+ing_78 (interacts with) ing_80,Parmesan - Romano,3 two to four times as often,35,15.415147438847391,2.27
+ing_67 (interacts with) ing_68,Cottage - Cream,3 two to four times as often,40,17.486849092003258,2.287
+ing_72 (interacts with) ing_75,Goat - Mozzarella,3 two to four times as often,14,5.913660660554356,2.367
+ing_78 (interacts with) ing_84,Parmesan - Swiss,3 two to four times as often,74,29.260752593012143,2.529
+ing_65 (interacts with) ing_67,Cheddar - Cottage,3 two to four times as often,57,18.65715600552232,3.055
+ing_75 (interacts with) ing_80,Mozzarella - Romano,4 more than four times as often,28,6.278983326843428,4.459
+ing_67 (interacts with) ing_78,Cottage - Parmesan,4 more than four times as often,87,19.507168395341427,4.46
+ing_78 (interacts with) ing_79,Parmesan - Provolone,4 more than four times as often,49,9.361198626500054,5.234
+ing_75 (interacts with) ing_78,Mozzarella - Parmesan,4 more than four times as often,467,72.31105525859323,6.458
+ing_67 (interacts with) ing_75,Cottage - Mozzarella,4 more than four times as often,65,7.94576799178732,8.18
+ing_72 (interacts with) ing_84,Goat - Swiss,5 too rare to judge,0,2.3929696626429253,0.0
+ing_71 (interacts with) ing_73,Feta - Gruyere,5 too rare to judge,0,0.4836277390350101,0.0
+ing_72 (interacts with) ing_73,Goat - Gruyere,5 too rare to judge,0,0.2017062550886757,0.0
+ing_67 (interacts with) ing_73,Cottage - Gruyere,5 too rare to judge,0,0.2710184431307303,0.0
+ing_73 (interacts with) ing_80,Gruyere - Romano,5 too rare to judge,0,0.2141668731636518,0.0
+ing_73 (interacts with) ing_79,Gruyere - Provolone,5 too rare to judge,0,0.1300577011575631,0.0
+ing_63 (interacts with) ing_73,Blue - Gruyere,5 too rare to judge,0,0.3076215087259726,0.0
+ing_63 (interacts with) ing_71,Blue - Feta,5 too rare to judge,1,4.341658111791568,0.23
+ing_71 (interacts with) ing_72,Feta - Goat,5 too rare to judge,1,2.846808736592446,0.351
+ing_68 (interacts with) ing_73,Cream - Gruyere,5 too rare to judge,1,2.210980919678573,0.452
+ing_71 (interacts with) ing_80,Feta - Romano,5 too rare to judge,2,3.022673368968813,0.662
+ing_80 (interacts with) ing_84,Romano - Swiss,5 too rare to judge,2,2.5407979043505966,0.787
+ing_72 (interacts with) ing_80,Goat - Romano,5 too rare to judge,1,1.260664094304223,0.793
+ing_63 (interacts with) ing_84,Blue - Swiss,5 too rare to judge,3,3.6495097171581294,0.822
+ing_65 (interacts with) ing_73,Cheddar - Gruyere,5 too rare to judge,2,2.358950759318914,0.848
+ing_63 (interacts with) ing_80,Blue - Romano,5 too rare to judge,2,1.9226344295373288,1.04
+ing_63 (interacts with) ing_72,Blue - Goat,5 too rare to judge,2,1.8107720627278845,1.105
+ing_67 (interacts with) ing_72,Cottage - Goat,5 too rare to judge,2,1.595313108428617,1.254
+ing_71 (interacts with) ing_79,Feta - Provolone,5 too rare to judge,3,1.8355871004283335,1.634
+ing_67 (interacts with) ing_80,Cottage - Romano,5 too rare to judge,3,1.6938652695670644,1.771
+ing_67 (interacts with) ing_71,Cottage - Feta,5 too rare to judge,7,3.825055754185989,1.83
+ing_63 (interacts with) ing_67,Blue - Cottage,5 too rare to judge,5,2.4330064781054195,2.055
+ing_67 (interacts with) ing_84,Cottage - Swiss,5 too rare to judge,7,3.215264257141846,2.177
+ing_73 (interacts with) ing_84,Gruyere - Swiss,5 too rare to judge,1,0.4065276646960954,2.46
+ing_67 (interacts with) ing_79,Cottage - Provolone,5 too rare to judge,3,1.0286381818825443,2.916
+ing_73 (interacts with) ing_75,Gruyere - Mozzarella,5 too rare to judge,3,1.0046373322949484,2.986
+ing_63 (interacts with) ing_79,Blue - Provolone,5 too rare to judge,4,1.167563453573578,3.426
+ing_72 (interacts with) ing_79,Goat - Provolone,5 too rare to judge,3,0.7655669227229283,3.919
+ing_73 (interacts with) ing_78,Gruyere - Parmesan,5 too rare to judge,11,2.466423590215583,4.46
+ing_79 (interacts with) ing_84,Provolone - Swiss,5 too rare to judge,10,1.5429572728238168,6.481
+ing_79 (interacts with) ing_80,Provolone - Romano,5 too rare to judge,6,0.8128606322347693,7.381
+ing_75 (interacts with) ing_79,Mozzarella - Provolone,5 too rare to judge,37,3.813055329392191,9.704

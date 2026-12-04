@@ -102,7 +102,7 @@ df_ing_nodes = pd.DataFrame(ingredient_nodes)
 df_mol_nodes = pd.DataFrame(list(molecule_nodes.values()))
 df_all_nodes = pd.concat([df_ing_nodes, df_mol_nodes], ignore_index=True)
 
-df_edges.to_csv("flavordb_bipartite_edges.csv", index=False)
-df_all_nodes.to_csv("flavordb_nodes_metadata.csv", index=False)
+df_edges.to_csv("data/flavordb_bipartite_edges.csv", index=False)
+df_all_nodes.to_csv("data/flavordb_nodes_metadata.csv", index=False)
 
 print(f"Exported {len(df_all_nodes)} nodes and {len(df_edges)} edges.")

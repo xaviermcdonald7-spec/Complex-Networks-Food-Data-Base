@@ -1,0 +1,11 @@
+# Recipe data is downloaded and rebuilt locally (see README)
+flavor_network_data.zip
+flavor_network_data/
+scirep-cuisines-detail/
+__MACOSX/
+data/srep00196-s3.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
