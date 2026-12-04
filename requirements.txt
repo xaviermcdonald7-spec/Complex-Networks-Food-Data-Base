@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+networkx
+requests
+# optional: adds an Infomap community column to analysis/ingredient_metrics.csv
+# infomap

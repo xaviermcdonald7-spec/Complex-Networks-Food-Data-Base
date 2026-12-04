@@ -1,0 +1,270 @@
+flavordb_label,recipe_name,match_type,recipe_count
+Munster Cheese,munster_cheese,exact,27
+Cheese,cheese,manual,3282
+Tilsit Cheese,,unmatched,0
+Domiati Cheese,,unmatched,0
+Roquefort Cheese,roquefort_cheese,exact,23
+Emmental Cheese,emmental_cheese,exact,1
+Feta Cheese,feta_cheese,exact,621
+Limburger Cheese,,unmatched,0
+Cream Cheese,cream_cheese,exact,2839
+Sheep Cheese,sheep_cheese,exact,2
+Cottage Cheese,cottage_cheese,exact,348
+Goat Cheese,goat_cheese,exact,259
+Mozzarella Cheese,mozzarella_cheese,exact,1290
+Romano Cheese,romano_cheese,exact,275
+Russian Cheese,,unmatched,0
+Other Cheeses,,unmatched,0
+Provolone Cheese,provolone_cheese,exact,167
+Comte Cheese,,unmatched,0
+Camembert Cheese,camembert_cheese,exact,12
+Swiss Cheese,swiss_cheese,exact,522
+Cheddar Cheese,cheddar_cheese,exact,3029
+Gruyere Cheese,gruyere_cheese,exact,44
+Blue Cheese,blue_cheese,exact,395
+Parmesan Cheese,parmesan_cheese,exact,3167
+Milk,milk,exact,12895
+Butter,butter,exact,20744
+Beans,bean,manual,1903
+Apple,apple,exact,2418
+Lima Beans,lima_bean,manual,149
+Mushroom,mushroom,exact,3317
+Kidney Beans,kidney_bean,manual,442
+Green Beans,,manual,0
+Rice,rice,exact,3395
+Banana,banana,exact,984
+Papaya,papaya,exact,46
+Soybean,soybean,exact,1034
+Guava,guava,exact,13
+Cocoa,cocoa,exact,4801
+Grape,grape,exact,345
+Mango,mango,exact,388
+Pineapple,pineapple,exact,1616
+Strawberry,strawberry,exact,1078
+Buckwheat,buckwheat,exact,69
+Clam,clam,exact,461
+Tomato,tomato,exact,9909
+Passionfruit,passion_fruit,manual,20
+Potato,potato,exact,3545
+Apricot,apricot,exact,620
+Coconut,coconut,exact,1710
+Tea,tea,exact,101
+Olive,olive,exact,1797
+Shrimp,shrimp,exact,1543
+Melon,melon,exact,157
+Peas,pea,manual,1099
+Bread,bread,exact,4553
+Peach,peach,exact,528
+Malt,malt,exact,37
+Berry,berry,exact,182
+Meat,meat,manual,970
+Scallop,scallop,exact,268
+Loquat,,unmatched,0
+Fish,fish,exact,1879
+Beef Processed,beef,manual,4822
+Black Currant,black_currant,manual,11
+Pecans,pecan,manual,2176
+Starfruit,,unmatched,0
+Pork,pork,exact,1964
+Plum,plum,exact,277
+Chicken,chicken,exact,5294
+Oats,oat,plural,1267
+Cranberry,cranberry,exact,916
+Filbert,hazelnut,manual,288
+Asparagus,asparagus,exact,438
+Raspberry,raspberry,exact,784
+Fig,fig,exact,139
+Peanut,peanut,exact,453
+Tamarind,tamarind,exact,1663
+Corn Oil,,unmatched,0
+Orange,orange,exact,1709
+Pear,pear,exact,468
+Gooseberry,,unmatched,0
+Beef,beef,exact,4822
+Corn,corn,exact,4777
+Red Currant,,unmatched,0
+Capsicum,bell_pepper,manual,5847
+Quince,quince,exact,28
+Avocado,avocado,exact,649
+Crab,crab,exact,550
+Sweetcorn,,unmatched,0
+Blueberry,blueberry,exact,465
+Carrot,carrot,exact,3570
+Kiwifruit,kiwi,manual,105
+Lettuce,lettuce,exact,1152
+Bilberry,,unmatched,0
+Raisin,raisin,exact,1903
+Cauliflower,cauliflower,exact,325
+Wholewheat Bread,,unmatched,0
+Liqourice,licorice,manual,20
+Bartlett Pear,bartlett_pear,exact,23
+Sesame,sesame_seed,manual,655
+Caviar,caviar,exact,26
+Ginger,ginger,exact,3816
+Crayfish,,unmatched,0
+Broccoli,broccoli,exact,901
+Cardamom,cardamom,exact,368
+Oyster,oyster,exact,356
+Wheat,wheat,exact,20782
+Cucumber,cucumber,exact,1810
+Cherimoya,,unmatched,0
+Currant,currant,exact,241
+White Currant,,unmatched,0
+Walnut,walnut,exact,2741
+Fried Potato,,unmatched,0
+Fatty Fish,,unmatched,0
+Beetroot,beet,manual,232
+Coriander,coriander,exact,1514
+Brazil Nut,,unmatched,0
+Dill,dill,exact,1108
+Mandarin Orange,mandarin,manual,278
+Laurel,laurel,exact,2
+Marjoram,marjoram,exact,528
+Lemon,lemon,exact,3046
+Endive,endive,exact,114
+Basmati Rice,,unmatched,0
+Basil,basil,exact,3779
+Barley,barley,exact,232
+Celery,celery,exact,3603
+Yogurt,yogurt,exact,1044
+Squid,squid,exact,228
+Leek,leek,exact,411
+Macadamia Nut,macadamia_nut,exact,102
+Elderberry,elderberry,exact,5
+Pomegranate,,unmatched,0
+Rosemary,rosemary,exact,1890
+Cabbage,cabbage,exact,938
+Nutmeg,nutmeg,exact,2512
+Popcorn,popcorn,exact,97
+Oregano,oregano,exact,3179
+Blackberry,blackberry,exact,169
+Cinnamon,cinnamon,exact,5603
+Pepper,pepper,exact,9060
+Winter savory,,unmatched,0
+Milk Fat,milk_fat,exact,947
+Lime,lime,exact,1083
+Trassi,,unmatched,0
+Mountain Papaya,,unmatched,0
+Fennel,fennel,exact,907
+Sage,sage,exact,903
+Parsley,parsley,exact,5562
+Star Anise,star_anise,exact,91
+Truffle,truffle,exact,52
+Thyme,thyme,exact,3041
+Spearmint,spearmint,exact,5
+Carom Seed,,unmatched,0
+Cumin,cumin,exact,3220
+Cassia,,unmatched,0
+Allspice,,unmatched,0
+Pistachio,pistachio,exact,219
+Peppermint,peppermint,exact,142
+Krill,,unmatched,0
+Red raspberry,,unmatched,0
+Cucurbita,,unmatched,0
+Lemon Balm,,unmatched,0
+Tarragon,tarragon,exact,476
+Paneer,,unmatched,0
+Green zucchini,zucchini,manual,1093
+Almond,almond,exact,2320
+Citrus Fruits,citrus,manual,163
+Cashew nut,cashew,manual,199
+Medlar,,unmatched,0
+Cornmint,,unmatched,0
+Cherry,cherry,exact,1084
+Yellow zucchini,,unmatched,0
+Summer savory,savory,manual,127
+Hazelnut,hazelnut,exact,288
+Japanese persimmon,,unmatched,0
+Anise,anise,exact,223
+Turmeric,turmeric,exact,1233
+Lentils,lentil,plural,250
+Chickpea,chickpea,exact,404
+Musk Melon,,unmatched,0
+Lingonberry,lingonberry,exact,9
+Parsnip,parsnip,exact,139
+Rhubarb,rhubarb,exact,169
+Brussels Sprout,brussels_sprout,exact,91
+Eggplant,,unmatched,0
+Saffron,saffron,exact,236
+Mint,mint,exact,932
+Chestnut,,unmatched,0
+Clove,clove,exact,10
+Pine,,unmatched,0
+Spinach,,unmatched,0
+Calamus,,unmatched,0
+Poppy Seed,,unmatched,0
+Ginkgo nuts,,unmatched,0
+Sunflower,,unmatched,0
+Grapefruit,grapefruit,exact,117
+Carob,carob,exact,7
+Pummelo,,unmatched,0
+Cloudberry,,unmatched,0
+Onion,onion,exact,18031
+Durian,durian,exact,1
+Litchi,litchi,exact,9
+Nigella Seed,,unmatched,0
+Artemisia,artemisia,exact,13
+Mace,mace,exact,115
+Pawpaw,,unmatched,0
+Radish,radish,exact,509
+Sapodilla,,unmatched,0
+Okra,okra,exact,100
+Buttermilk,buttermilk,exact,1633
+Turnip,turnip,exact,183
+Curry Leaf,,unmatched,0
+Japanese pumpkin,,unmatched,0
+Myrtle,,unmatched,0
+Fenugreek,fenugreek,exact,871
+Chard,,unmatched,0
+Ricotta Cheese,,manual,0
+Bakery Products,,unmatched,0
+Bittergourd,,unmatched,0
+Rye,rye_flour,manual,130
+Rutabaga,rutabaga,exact,34
+Salmon,salmon,exact,434
+Horseradish,horseradish,exact,387
+Asafoetida,,unmatched,0
+Chive,chive,exact,1315
+Shallot,shallot,exact,1187
+Fish Oil,,unmatched,0
+Garlic,garlic,exact,16893
+Wheaten Bread,wheat_bread,manual,83
+Linden,,unmatched,0
+Caraway,caraway,exact,230
+Crispbread,,unmatched,0
+Lavendar,lavender,manual,62
+Mung bean,mung_bean,exact,19
+Soursop,,unmatched,0
+Scotch Spearmint,,unmatched,0
+Roselle,,unmatched,0
+Anise Hyssop,,unmatched,0
+Cherry Pepper,,unmatched,0
+Rocket salad,,unmatched,0
+Sea Buckthorns,,unmatched,0
+Ham,ham,exact,1291
+Garden cress,,unmatched,0
+Turkey,turkey,exact,893
+Angelica,angelica,exact,1
+Dairy Products,,unmatched,0
+Sweet Potato,sweet_potato,exact,518
+Capers,,unmatched,0
+Turkey Berry,,unmatched,0
+Wasabi,wasabi,exact,103
+Allium,,unmatched,0
+Dandelion,,unmatched,0
+Bergamot,bergamot,exact,7
+Rose,rose,exact,63
+White Pepper,,unmatched,0
+White Bread,white_bread,exact,370
+Wild Cherry,,unmatched,0
+Dates,date,plural,375
+French plantain,,unmatched,0
+Bitter Cherry,,unmatched,0
+Bitter Orange,bitter_orange,exact,83
+Jasmine,jasmine,exact,7
+Chicory,chicory,exact,153
+Nuts,nut,manual,1219
+Lamb,lamb,exact,472
+Mutton,mutton,exact,3
+Naranjilla,,unmatched,0
+Woodapple,,unmatched,0

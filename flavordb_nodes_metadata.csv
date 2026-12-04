@@ -1,0 +1,2724 @@
+node_id,label,type,category,natural_source,flavor_profile
+ing_1,Bakery Products,Ingredient,Bakery,Poacceae,
+ing_2,Bread,Ingredient,Bakery,Poacceae,
+ing_3,Rye Bread,Ingredient,Bakery,Rye,
+ing_4,Wheaten Bread,Ingredient,Bakery,Wheat,
+ing_5,White Bread,Ingredient,Bakery,Wheat,
+ing_6,Wholewheat Bread,Ingredient,Bakery,Wheat,
+ing_7,Wort,Ingredient,Beverage,Barley,
+ing_8,Arrack,Ingredient,Beverage Alcoholic,Grape,
+ing_9,Beer,Ingredient,Beverage Alcoholic,Poacceae,
+ing_10,Bantu Beer,Ingredient,Beverage Alcoholic,Eragrostideae,
+ing_11,Brandy,Ingredient,Beverage Alcoholic,Vitis Vinifera,
+ing_12,Anise Brandy,Ingredient,Beverage Alcoholic,Anise,
+ing_13,Apple Brandy,Ingredient,Beverage Alcoholic,Apple,
+ing_14,Armagnac Brandy,Ingredient,Beverage Alcoholic,Vitis Vinifera,
+ing_15,Blackberry Brandy,Ingredient,Beverage Alcoholic,Blackberry,
+ing_16,Cherry Brandy,Ingredient,Beverage Alcoholic,Prunus,
+ing_17,Cognac Brandy,Ingredient,Beverage Alcoholic,Vitis,
+ing_18,Papaya Brandy,Ingredient,Beverage Alcoholic,Papaya,
+ing_19,Pear Brandy,Ingredient,Beverage Alcoholic,Pear,
+ing_20,Plum Brandy,Ingredient,Beverage Alcoholic,Damson,
+ing_21,Raspberry Brandy,Ingredient,Beverage Alcoholic,Rubus Idaeus,
+ing_22,Weinbrand Brandy,Ingredient,Beverage Alcoholic,Vitis Vinifera,
+ing_23,Gin,Ingredient,Beverage Alcoholic,Juniperus Communis,
+ing_24,Rum,Ingredient,Beverage Alcoholic,Saccharum,
+ing_25,Whisky,Ingredient,Beverage Alcoholic,Maize,
+ing_26,Bourbon Whisky,Ingredient,Beverage Alcoholic,Corn,
+ing_27,Canadian Whisky,Ingredient,Beverage Alcoholic,Corn,
+ing_28,Finnish Whisky,Ingredient,Beverage Alcoholic,Maize,
+ing_29,Japanese Whisky,Ingredient,Beverage Alcoholic,Maize,
+ing_30,Malt Whisky,Ingredient,Beverage Alcoholic,Maize,
+ing_31,Scotch Whisky,Ingredient,Beverage Alcoholic,Maize,
+ing_32,Wine,Ingredient,Beverage Alcoholic,Grape,
+ing_33,Bilberry Wine,Ingredient,Beverage Alcoholic,Vaccinium Myrtillus,
+ing_34,Botrytized Wine,Ingredient,Beverage Alcoholic,Grape,
+ing_35,Champagne,Ingredient,Beverage Alcoholic,Grape,
+ing_36,Cider,Ingredient,Beverage Alcoholic,Apple,
+ing_37,Plum Wine,Ingredient,Beverage Alcoholic,Plum,
+ing_38,Port Wine,Ingredient,Beverage Alcoholic,Vitis Vinifera,
+ing_39,Red Wine,Ingredient,Beverage Alcoholic,Grape,
+ing_40,Rose Wine,Ingredient,Beverage Alcoholic,Grape,
+ing_41,Sake,Ingredient,Beverage Alcoholic,Oryza Sativa,
+ing_42,Sherry,Ingredient,Beverage Alcoholic,Grape,
+ing_43,Sparkling Wine,Ingredient,Beverage Alcoholic,Grape,
+ing_44,Strawberry Wine,Ingredient,Beverage Alcoholic,Strawberry,
+ing_45,White Wine,Ingredient,Beverage Alcoholic,Grape,
+ing_46,Coffee,Ingredient,Beverage Caffeinated,Coffea,
+ing_47,Mate,Ingredient,Beverage Caffeinated,Yerba Mate,
+ing_48,Black Tea,Ingredient,Beverage Caffeinated,Camellia Sinensis,
+ing_49,Green Tea,Ingredient,Beverage Caffeinated,Camellia Sinensis,
+ing_50,Roibos Tea,Ingredient,Beverage Caffeinated,Aspalathus,
+ing_51,Barley,Ingredient,Cereal,Hordeum,
+ing_52,Crispbread,Ingredient,Cereal,Rye,
+ing_53,Malt,Ingredient,Cereal,Poacceae,
+ing_54,Oats,Ingredient,Cereal,Avena,
+ing_55,Rice,Ingredient,Cereal,Oryza Sativa,
+ing_56,Corn,Ingredient,Maize,Zea,
+ing_57,Corn Oil,Ingredient,Maize,Maize,
+ing_58,Popcorn,Ingredient,Maize,Maize,
+ing_59,Sweetcorn,Ingredient,Maize,Maize,
+ing_60,Butter,Ingredient,Dairy,Cattle,
+ing_61,Buttermilk,Ingredient,Dairy,Cattle,
+ing_62,Cheese,Ingredient,Dairy,Cattle,
+ing_63,Blue Cheese,Ingredient,Dairy,Penicillium,
+ing_64,Camembert Cheese,Ingredient,Dairy,Cattle,
+ing_65,Cheddar Cheese,Ingredient,Dairy,Cattle,
+ing_66,Comte Cheese,Ingredient,Dairy,Cattle,
+ing_67,Cottage Cheese,Ingredient,Dairy,Cattle,
+ing_68,Cream Cheese,Ingredient,Dairy,Cattle,
+ing_69,Domiati Cheese,Ingredient,Dairy,Water Buffalo,
+ing_70,Emmental Cheese,Ingredient,Dairy,Cattle,
+ing_71,Feta Cheese,Ingredient,Dairy,Sheep,
+ing_72,Goat Cheese,Ingredient,Dairy,Goat,
+ing_73,Gruyere Cheese,Ingredient,Dairy,Cattle,
+ing_74,Limburger Cheese,Ingredient,Dairy,Cattle,
+ing_75,Mozzarella Cheese,Ingredient,Dairy,Italian Buffalo,
+ing_76,Munster Cheese,Ingredient,Dairy,Cattle,
+ing_77,Other Cheeses,Ingredient,Dairy,Cattle,
+ing_78,Parmesan Cheese,Ingredient,Dairy,Cattle,
+ing_79,Provolone Cheese,Ingredient,Dairy,Cattle,
+ing_80,Romano Cheese,Ingredient,Dairy,Cattle,
+ing_81,Roquefort Cheese,Ingredient,Dairy,Sheep,
+ing_82,Russian Cheese,Ingredient,Dairy,Cattle,
+ing_83,Sheep Cheese,Ingredient,Dairy,Sheep,
+ing_84,Swiss Cheese,Ingredient,Dairy,Cattle,
+ing_85,Tilsit Cheese,Ingredient,Dairy,Cattle,
+ing_86,Dairy Products,Ingredient,Dairy,Water Buffalo,
+ing_87,Ghee,Ingredient,Dairy,Cattle,
+ing_88,Milk,Ingredient,Dairy,Cattle,
+ing_89,Milk Fat,Ingredient,Dairy,Cattle,
+ing_90,Goat Milk,Ingredient,Dairy,Goat,
+ing_91,Milk Powder,Ingredient,Dairy,Cattle,
+ing_92,Sheep Milk,Ingredient,Dairy,Sheep,
+ing_93,Skimmed Milk,Ingredient,Dairy,Cattle,
+ing_94,Yogurt,Ingredient,Dairy,Cattle,
+ing_95,Achilleas,Ingredient,Essential Oil,Achillea,
+ing_96,Arar,Ingredient,Essential Oil,Juniperus Phoenicea,
+ing_97,Buchu,Ingredient,Essential Oil,Agathosma,
+ing_98,Cajeput,Ingredient,Essential Oil,Melaleuca,
+ing_99,Camphor,Ingredient,Essential Oil,Cinnamomum,
+ing_100,Cascarilla,Ingredient,Essential Oil,Croton,
+ing_101,Cedar,Ingredient,Essential Oil,Cedrus,
+ing_102,Chamomile,Ingredient,Essential Oil,Chamaemelum,
+ing_103,Citronella,Ingredient,Essential Oil,Cymbopogon,
+ing_104,Citrus Peel Oil,Ingredient,Essential Oil,Citrus,
+ing_105,Eucalyptus,Ingredient,Essential Oil,Eucalyptus,
+ing_106,Fir,Ingredient,Essential Oil,Abies,
+ing_107,Geranium,Ingredient,Essential Oil,Geranium,
+ing_108,Grapefruit Peel Oil,Ingredient,Essential Oil,Citrus,
+ing_109,Grass,Ingredient,Essential Oil,Andropogon,
+ing_110,Hops Oil,Ingredient,Essential Oil,Humulus Lupulus,
+ing_111,Hyacinth,Ingredient,Essential Oil,Hyacinthus Orientalis,
+ing_112,Hyssop Oil,Ingredient,Essential Oil,Hyssopus Officinalis,
+ing_113,Lemon Grass,Ingredient,Essential Oil,Cymbopogon Citratus,
+ing_114,Lemon Peel Oil,Ingredient,Essential Oil,Citrus,
+ing_115,Lime Peel Oil,Ingredient,Essential Oil,Citrus Ã— Aurantiifolia,
+ing_116,Lovage,Ingredient,Essential Oil,Levisticum Officinale,
+ing_117,Mandarin Orange Peel Oil,Ingredient,Essential Oil,Citrus,
+ing_118,Mastic Gum,Ingredient,Essential Oil,Pistacia Lentiscus,
+ing_119,Mentha Oil,Ingredient,Essential Oil,Mentha Spicata L.,
+ing_120,Myrrh,Ingredient,Essential Oil,Commiphora,
+ing_121,Neroli Oil,Ingredient,Essential Oil,Bitter Orange,
+ing_122,Orange Oil,Ingredient,Essential Oil,Citrus,
+ing_123,Orris,Ingredient,Essential Oil,Iris Germanica,
+ing_124,Clary Sage,Ingredient,Essential Oil,Salvia,
+ing_125,Red Sage,Ingredient,Essential Oil,Lantana,
+ing_126,Spanish Sage,Ingredient,Essential Oil,Salvia,
+ing_127,Sandalwood,Ingredient,Essential Oil,Santalum,
+ing_128,Sea Buckthorns,Ingredient,Berry,Hippophae Rhamnoides,
+ing_129,Sweet Grass,Ingredient,Essential Oil,Hierochloe Odorata,
+ing_130,Valerian,Ingredient,Essential Oil,Valeriana officinalis,
+ing_131,Wattle,Ingredient,Essential Oil,Vachellia,
+ing_132,Yarrow,Ingredient,Essential Oil,Achillea,
+ing_133,Ylang-Ylang,Ingredient,Essential Oil,Cananga,
+ing_134,Clam,Ingredient,Seafood,Mollusca,
+ing_135,Crab,Ingredient,Seafood,Crustacean,
+ing_136,Crayfish,Ingredient,Seafood,Crustacean,
+ing_137,Kelp,Ingredient,Seafood,Kelp,
+ing_138,Krill,Ingredient,Seafood,Crustacean,
+ing_139,Lobster,Ingredient,Seafood,Crustacean,
+ing_140,Mollusc,Ingredient,Seafood,Mollusca,
+ing_141,Oyster,Ingredient,Seafood,Mollusca,
+ing_142,Prawn,Ingredient,Seafood,Crustacean,
+ing_143,Scallop,Ingredient,Seafood,Mollusca,
+ing_144,Shellfish,Ingredient,Seafood,Mollusca,
+ing_145,Shrimp,Ingredient,Seafood,Crustacean,
+ing_146,Trassi,Ingredient,Seafood,Crustacean,
+ing_147,Squid,Ingredient,Seafood,Cephalopod,
+ing_148,Bonito,Ingredient,Fish,Skipjack Tuna,
+ing_149,Caviar,Ingredient,Fish,Fish,
+ing_150,Codfish,Ingredient,Fish,Gadus,
+ing_151,Fish,Ingredient,Fish,Fish,
+ing_152,Fatty Fish,Ingredient,Fish,Fish,
+ing_153,Lean Fish,Ingredient,Fish,Fish,
+ing_154,Fish Oil,Ingredient,Fish,Fish,
+ing_155,Smoked Fish,Ingredient,Fish,Fish,
+ing_156,Salmon,Ingredient,Fish,Ray Finned Fish,
+ing_157,Artichoke,Ingredient,Flower,Cynara,
+ing_158,Champaca,Ingredient,Flower,Magnolia,
+ing_159,Jasmine,Ingredient,Flower,Jasminum Officinale,
+ing_160,Lavendar,Ingredient,Flower,Lavandula Angustifolia,
+ing_161,Rose,Ingredient,Flower,Rosa,
+ing_162,Apple,Ingredient,Fruit,Malus,
+ing_163,Apple Sauce,Ingredient,Fruit,Malus,
+ing_164,Apricot,Ingredient,Fruit,Prunus,
+ing_165,Avocado,Ingredient,Fruit,Persea,
+ing_166,Babaco,Ingredient,Fruit,Vasconcellea,
+ing_167,Banana,Ingredient,Fruit,Musa,
+ing_168,Beli,Ingredient,Fruit,Aegle Marmelos,
+ing_169,Byrsonima crassifolia,Ingredient,Fruit,Byrsonima,
+ing_170,Cashew Apple,Ingredient,Fruit,Anacardium,
+ing_171,Cherimoya,Ingredient,Fruit,Annona,
+ing_172,Coconut,Ingredient,Fruit,Cocos Nucifera,
+ing_173,Currant,Ingredient,Fruit,Ribes,
+ing_174,Black Currant,Ingredient,Fruit,Ribes,
+ing_175,Red Currant,Ingredient,Fruit,Ribes,
+ing_176,White Currant,Ingredient,Fruit,Ribes,
+ing_177,Dates,Ingredient,Fruit,Date Palm,
+ing_178,Durian,Ingredient,Fruit,Durio,
+ing_179,Elderberry,Ingredient,Fruit-Berry,Sambucus Nigra,
+ing_180,Feijoa,Ingredient,Fruit,Acca Sellowiana,
+ing_181,Fig,Ingredient,Fruit,Ficus Carica,
+ing_182,Grape,Ingredient,Fruit,Vitis,
+ing_183,Guava,Ingredient,Fruit,Psidium Guajava,
+ing_184,Hogplum,Ingredient,Fruit,Spondias,
+ing_185,Jackfruit,Ingredient,Fruit,Artocarpus,
+ing_186,Kiwifruit,Ingredient,Fruit,Actinidia,
+ing_187,Litchi,Ingredient,Fruit,Litchi,
+ing_188,Loquat,Ingredient,Fruit,Eriobotrya,
+ing_189,Malay Apple,Ingredient,Fruit,Syzygium Malaccense,
+ing_190,Mango,Ingredient,Fruit,Mangifera,
+ing_191,Melon,Ingredient,Fruit,Cucurbitaceae,
+ing_192,Musk Melon,Ingredient,Fruit,Cucumis,
+ing_193,Naranjilla,Ingredient,Fruit,Solanum,
+ing_194,Orange,Ingredient,Fruit,Citrus,
+ing_195,Bitter Orange,Ingredient,Fruit,Citrus,
+ing_196,Papaya,Ingredient,Fruit,Carica,
+ing_197,Mountain Papaya,Ingredient,Fruit,Vasconcellea,
+ing_198,Passionfruit,Ingredient,Fruit,Passiflora,
+ing_199,Yellow Passionfruit,Ingredient,Fruit,Passiflora,
+ing_200,Pawpaw,Ingredient,Fruit,Asiminia,
+ing_201,Peach,Ingredient,Fruit,Prunus,
+ing_202,Pear,Ingredient,Fruit,Pyrus,
+ing_203,Bartlett Pear,Ingredient,Fruit,Pyrus Communis,
+ing_204,Prickly Pear,Ingredient,Fruit,Opuntia,
+ing_205,Pepino,Ingredient,Fruit,Solanum,
+ing_206,Pineapple,Ingredient,Fruit,Ananas,
+ing_207,Plum,Ingredient,Fruit,Prunus,
+ing_208,Plumcot,Ingredient,Fruit,Prunus,
+ing_209,Pumpkin,Ingredient,Fruit,Cucurbita Pepo,
+ing_210,Quince,Ingredient,Fruit,Cydonia,
+ing_211,Chinese Quince,Ingredient,Fruit,Pseudocydonia,
+ing_212,Raisin,Ingredient,Fruit,Vitis Vinifera,
+ing_213,Roseapple,Ingredient,Fruit,Syzygium,
+ing_214,Sapodilla,Ingredient,Fruit,Manilkara Zapota,
+ing_215,Soursop,Ingredient,Fruit,Annona Muricata,
+ing_216,Spineless Monkey Orange,Ingredient,Fruit,Strychnos,
+ing_217,Starfruit,Ingredient,Fruit,Averrhoa Carambola,
+ing_218,Tamarind,Ingredient,Fruit,Tamarind,
+ing_219,Woodapple,Ingredient,Fruit,Aegle Marmelos,
+ing_220,Berry,Ingredient,Berry,Eudicots,
+ing_221,Bilberry,Ingredient,Berry,Vaccinium,
+ing_222,Blackberry,Ingredient,Berry,Rubus,
+ing_223,Blueberry,Ingredient,Berry,Vaccinium,
+ing_224,Cherry,Ingredient,Berry,Prunus,
+ing_225,Bitter Cherry,Ingredient,Berry,Prunus,
+ing_226,Sour Cherry,Ingredient,Berry,Prunus,
+ing_227,Wild Cherry,Ingredient,Berry,Prunus,
+ing_228,Cloudberry,Ingredient,Berry,Rubus,
+ing_229,Cranberry,Ingredient,Berry,Vaccinium,
+ing_230,Gooseberry,Ingredient,Berry,Ribes,
+ing_231,Lingonberry,Ingredient,Berry,Vaccinium,
+ing_232,Loganberry,Ingredient,Berry,Rubus Ã— Loganobaccus,
+ing_233,Raspberry,Ingredient,Berry,Rubus,
+ing_234,Strawberry,Ingredient,Berry,Fragaria,
+ing_235,Strawberry Jam,Ingredient,Berry,Fragaria,
+ing_236,Bergamot,Ingredient,Fruit Citrus,Citrus,
+ing_237,Citrus Fruits,Ingredient,Fruit Citrus,Citrus,
+ing_238,Grapefruit,Ingredient,Fruit Citrus,Citrus,
+ing_239,Kumquat,Ingredient,Fruit Citrus,Citrus,
+ing_240,Lemon,Ingredient,Fruit Citrus,Citrus,
+ing_241,Lime,Ingredient,Fruit Citrus,Citrus Ã— Aurantiifolia,
+ing_242,Mandarin Orange,Ingredient,Fruit Citrus,Citrus,
+ing_243,Satsuma Orange,Ingredient,Fruit Citrus,Citrus Unshiu,
+ing_244,Tangerine,Ingredient,Fruit Citrus,Citrus Tangerina,
+ing_245,Vanilla,Ingredient,Fruit Essence,Vanilla,
+ing_246,Mushroom,Ingredient,Fungus,Agaricus Bisporus,
+ing_247,Truffle,Ingredient,Fungus,Ascomycota,
+ing_248,Angelica,Ingredient,Herb,Angelica,
+ing_249,Artemisia,Ingredient,Herb,Artemisia,
+ing_250,Basil,Ingredient,Herb,Ocimum,
+ing_251,Buckwheat,Ingredient,Herb,Fagopyrum,
+ing_252,Calamus,Ingredient,Herb,Acorus,
+ing_253,Chervil,Ingredient,Herb,Anthriscus,
+ing_254,Coriander,Ingredient,Herb,Coriandrum Sativum,
+ing_255,Cornmint,Ingredient,Herb,Mentha,
+ing_256,Dill,Ingredient,Herb,Apiaceae,
+ing_257,Fennel,Ingredient,Herb,Foeniculum Vulgare,
+ing_258,Fenugreek,Ingredient,Herb,Trigonella Foenum-Graecum,
+ing_259,Garlic,Ingredient,Herb,Allium,
+ing_260,Lemon Balm,Ingredient,Herb,Melissa Officinalis,
+ing_261,Liqourice,Ingredient,Herb,Glycyrrhiza Glabra,
+ing_262,Mint,Ingredient,Herb,Lamiaceae,
+ing_263,Rhubarb,Ingredient,Herb,Rheum,
+ing_264,Rosemary,Ingredient,Herb,Rosmarinus,
+ing_265,Sage,Ingredient,Herb,Salvia,
+ing_266,Spearmint,Ingredient,Herb,Mentha,
+ing_267,Scotch Spearmint,Ingredient,Herb,Scotch Spearmint,
+ing_268,Tarragon,Ingredient,Herb,Artemisia,
+ing_269,Thyme,Ingredient,Herb,Thymus,
+ing_270,Beef,Ingredient,Meat,Cattle,
+ing_271,Beef Processed,Ingredient,Meat,Cattle,
+ing_272,Chicken,Ingredient,Meat,Fowl,
+ing_273,Frankfurter Sausage,Ingredient,Dish,Domestic Pig,
+ing_274,Ham,Ingredient,Meat,Domestic Pig,
+ing_275,Lamb,Ingredient,Meat,Sheep,
+ing_276,Meat,Ingredient,Meat,Mammal,
+ing_277,Mutton,Ingredient,Meat,Sheep,
+ing_278,Pork,Ingredient,Meat,Domestic Pig,
+ing_279,Sukiyaki,Ingredient,Meat,Cattle,
+ing_280,Turkey,Ingredient,Meat,Domesticate Turkey,
+ing_281,Almond,Ingredient,Nut,Prunus,
+ing_282,Brazil Nut,Ingredient,Nut,Bertholletia Excelsa,
+ing_283,Cocoa,Ingredient,Seed,Theobroma,
+ing_284,Beans,Ingredient,Legume,Fabaceae,
+ing_285,Lima Beans,Ingredient,Legume,Phaseolus Lunatus,
+ing_286,Kidney Beans,Ingredient,Legume,Phaseolus Vulgaris,
+ing_287,Peanut,Ingredient,Nut,Arachis,
+ing_288,Peas,Ingredient,Legume,Pisum Sativum,
+ing_289,Soybean,Ingredient,Legume,Glycine,
+ing_290,Soybean Oil,Ingredient,Legume,Glycine,
+ing_291,Soybean Sauce,Ingredient,Plant Derivative,Glycine,
+ing_292,Filbert,Ingredient,Nut,Corylus,
+ing_293,Hazelnut,Ingredient,Nut,Hazel,
+ing_294,Macadamia Nut,Ingredient,Nut,Macadamia,
+ing_295,Nuts,Ingredient,Nut,Fagaceae,
+ing_296,Pecans,Ingredient,Nut,Hickory,
+ing_297,Walnut,Ingredient,Nut,Juglans,
+ing_298,Muskmallow,Ingredient,Seed,Abelmoschus,
+ing_299,Sesame,Ingredient,Seed,Sesamum,
+ing_300,Allium,Ingredient,Plant,Allium,
+ing_301,Alpinia,Ingredient,Plant,Alpinia,
+ing_302,Ceriman,Ingredient,Plant,Monstera,
+ing_303,Chicory,Ingredient,Plant,Cichorium,
+ing_304,Hops,Ingredient,Plant,Humulus Lupulus,
+ing_305,Laurel,Ingredient,Plant,Laurus,
+ing_306,Myrtle,Ingredient,Plant,Myrtus,
+ing_307,Olive,Ingredient,Plant,Olea,
+ing_308,Pine,Ingredient,Plant,Pinus,
+ing_309,Sassafras,Ingredient,Plant,Sassafras,
+ing_310,Tea,Ingredient,Plant,Camellia Sinensis,
+ing_311,Fermented Tea,Ingredient,Plant Derivative,Camellia Sinensis,
+ing_312,Tobacco,Ingredient,Plant,Nicotiana,
+ing_313,Watercress,Ingredient,Plant,Nasturtium,
+ing_314,Creosote,Ingredient,Plant Derivative,Archaeopteris,
+ing_315,Honey,Ingredient,Plant Derivative,Bees,
+ing_316,Macaroni,Ingredient,Plant Derivative,Drurum,
+ing_317,Mustard Oil,Ingredient,Plant Derivative,Brassica,
+ing_318,Peanut Butter,Ingredient,Plant Derivative,Arachis,
+ing_319,Peanut Oil,Ingredient,Plant Derivative,Arachis,
+ing_320,Rye,Ingredient,Cereal,Secale Cereale,
+ing_321,Storax,Ingredient,Plant Derivative,Liquidambar Orientalis,
+ing_322,Vinegar,Ingredient,Plant Derivative,Apple,
+ing_323,Anise,Ingredient,Spice,Pimpinella,
+ing_324,Anise Hyssop,Ingredient,Spice,Agastache,
+ing_325,Star Anise,Ingredient,Spice,Illicium,
+ing_326,Caraway,Ingredient,Spice,Carum,
+ing_327,Cardamom,Ingredient,Spice,Elattaria,
+ing_328,Cassia,Ingredient,Spice,Cinnamomum,
+ing_329,Celery,Ingredient,Spice,Apium,
+ing_330,Cinnamon,Ingredient,Spice,Cinnamomum,
+ing_331,Clove,Ingredient,Spice,Syzygium,
+ing_332,Cumin,Ingredient,Spice,Cuminum,
+ing_333,Ginger,Ingredient,Spice,Zingiber,
+ing_334,Mace,Ingredient,Spice,Myristica,
+ing_335,Marjoram,Ingredient,Spice,Origanum Majorana,
+ing_336,Nutmeg,Ingredient,Spice,Myristica,
+ing_337,Oregano,Ingredient,Spice,Origanum Vulgare,
+ing_338,Parsley,Ingredient,Spice,Petroselinum,
+ing_339,Pepper,Ingredient,Spice,Piper,
+ing_340,Saffron,Ingredient,Spice,Crocus Sativus,
+ing_341,Turmeric,Ingredient,Spice,Curcuma,
+ing_342,Green Beans,Ingredient,Vegetable,Phaseolus Vulgaris,
+ing_343,Chive,Ingredient,Vegetable,Allium,
+ing_344,Endive,Ingredient,Vegetable,Cichorium,
+ing_345,Leek,Ingredient,Vegetable,Allium Ampeloprasum,
+ing_346,Lettuce,Ingredient,Vegetable,Lettuce,
+ing_347,Okra,Ingredient,Vegetable,Abelmosch,
+ing_348,Onion,Ingredient,Vegetable,Allium,
+ing_349,Shallot,Ingredient,Vegetable,Allium,
+ing_350,Peppermint,Ingredient,Herb,Mentha,
+ing_351,Broccoli,Ingredient,Cabbage,Brassica Oleracea,
+ing_352,Brussels Sprout,Ingredient,Cabbage,Brassica Oleracea,
+ing_353,Cabbage,Ingredient,Cabbage,Brassicaceae,
+ing_354,Cauliflower,Ingredient,Cabbage,Brassica Oleracea,
+ing_355,Horseradish,Ingredient,Cabbage,Armoracia Rusticana,
+ing_356,Mustard,Ingredient,Cabbage,Brassica,
+ing_357,Radish,Ingredient,Vegetable Root,Raphanus,
+ing_358,Turnip,Ingredient,Vegetable Root,Brassica,
+ing_359,Kohlrabi,Ingredient,Cabbage,Brassica Oleracea,
+ing_360,Rutabaga,Ingredient,Vegetable Root,Brassica Napus,
+ing_361,Wasabi,Ingredient,Cabbage,Wasabi,
+ing_362,Capsicum,Ingredient,Vegetable Fruit,Capsicum Annuum,
+ing_363,Cherry Pepper,Ingredient,Vegetable Fruit,Capsicum Annuum,
+ing_364,Tomato,Ingredient,Vegetable Fruit,Solanum,
+ing_365,Chayote,Ingredient,Gourd,Sechium,
+ing_366,Cucumber,Ingredient,Gourd,Cucumis,
+ing_367,Beetroot,Ingredient,Vegetable Root,Beta Vulgaris,
+ing_368,Carrot,Ingredient,Vegetable Root,Daucus,
+ing_369,Parsnip,Ingredient,Vegetable Root,Pastinaca,
+ing_370,Sweet Potato,Ingredient,Vegetable Root,Ipomoea,
+ing_371,Asparagus,Ingredient,Vegetable Stem,Asparagus,
+ing_372,Cassava,Ingredient,Vegetable Tuber,Manihot,
+ing_373,Potato,Ingredient,Vegetable Tuber,Solanum,
+ing_374,Fried Potato,Ingredient,Bakery,Solanum,
+ing_375,Allspice,Ingredient,Spice,Pimenta,
+ing_376,Asafoetida,Ingredient,Spice,Ferula,
+ing_377,Ashgourd,Ingredient,Gourd,Benincasa,
+ing_378,Bittergourd,Ingredient,Gourd,Momordica,
+ing_379,Bottlegourd,Ingredient,Gourd,Lagenaria,
+ing_380,Canola Oil,Ingredient,Essential Oil,Brassicaceae,
+ing_381,Carom Seed,Ingredient,Spice,Ajwain,
+ing_382,Chard,Ingredient,Vegetable,Sea Beet,
+ing_383,Apple Cider Vinegar,Ingredient,Plant Derivative,Apple,
+ing_384,Colocasia,Ingredient,Vegetable,Araceae,
+ing_385,Curry Leaf,Ingredient,Herb,Murraya,
+ing_386,Drumstick Leaf,Ingredient,Vegetable,Moringa,
+ing_387,Eggplant,Ingredient,Vegetable,Solanum,
+ing_388,Flaxseed,Ingredient,Seed,Linum,
+ing_389,Jalapeno,Ingredient,Spice,Capsicum annuum,
+ing_390,Kenaf,Ingredient,Essential Oil,Hibiscus cannabinus,
+ing_391,Lotus,Ingredient,Essential Oil,Nelumbo nucifera,
+ing_392,Nigella Seed,Ingredient,Seed,Nigella,
+ing_393,Kewda,Ingredient,Essential Oil,Pandanus,
+ing_394,Pomegranate,Ingredient,Fruit,Punica,
+ing_395,Poppy Seed,Ingredient,Spice,Papaver,
+ing_396,Spinach,Ingredient,Vegetable,Spinacia,
+ing_397,Turkey Berry,Ingredient,Vegetable Fruit,Solanum,
+ing_398,Water Chestnut,Ingredient,Fruit,Trapa natans,
+ing_399,White Pepper,Ingredient,Spice,Piper,
+ing_400,Garcinia Indica,Ingredient,Fruit,Garnicia,
+ing_401,Cluster Bean,Ingredient,Legume,Cyamopsis,
+ing_402,Paneer,Ingredient,Dairy,Cattle,
+ing_403,Pigeon Pea,Ingredient,Legume,Cajanus,
+ing_404,Basmati Rice,Ingredient,Cereal,Oryza,
+ing_405,Ricotta Cheese,Ingredient,Dairy,Cattle,
+ing_408,Silver linden,Ingredient,Herb,Malvaceae,
+ing_409,redskin onion,Ingredient,Vegetable,Allium,
+ing_410,Lemon verbena,Ingredient,Herb,Aloyisa,
+ing_411,Cashew nut,Ingredient,Nut,Anacardium,
+ing_412,Burdock,Ingredient,Vegetable,Arcticum,
+ing_413,Borage,Ingredient,Herb,Borago,
+ing_414,Capers,Ingredient,Herb,Capparis,
+ing_415,Safflower,Ingredient,Herb,Carthamus,
+ing_416,Chestnut,Ingredient,Nut,Chestnut,
+ing_417,Chickpea,Ingredient,Legume,Cicer,
+ing_418,Pummelo,Ingredient,Fruit Citrus,Citrus,
+ing_419,Arabica coffee,Ingredient,Beverage Caffeinated,Coffee,
+ing_421,Japanese persimmon,Ingredient,Fruit,Diospyros,
+ing_422,Black crowberry,Ingredient,Berry,Empetrum,
+ing_423,Rocket salad,Ingredient,Herb,Eruca,
+ing_424,Tartary buckwheat,Ingredient,Cereal,Fagopyrum,
+ing_425,Black huckleberry,Ingredient,Berry,Gaylussacia,
+ing_426,Sunflower,Ingredient,Flower,Helianthus,
+ing_427,Swamp cabbage,Ingredient,Cabbage,Ipomoea,
+ing_428,Grass pea,Ingredient,Legume,Lathyrus,
+ing_429,Lentils,Ingredient,Legume,Lens,
+ing_430,Garden cress,Ingredient,Herb,Lepidium,
+ing_431,Mexican oregano,Ingredient,Herb,Lippia,
+ing_432,Lupine,Ingredient,Plant,Lupinus,
+ing_433,Medlar,Ingredient,Fruit,Mespilus,
+ing_434,Mulberry,Ingredient,Berry,Morus,
+ing_435,Black mulberry,Ingredient,Berry,Morus,
+ing_436,Evening primrose,Ingredient,Herb,Oenothera,
+ing_437,Millet,Ingredient,Legume,Poaceae,
+ing_438,Scarlet bean,Ingredient,Legume,Phaseolus,
+ing_439,Pistachio,Ingredient,Nut,Pistacia,
+ing_440,Purslane,Ingredient,Plant,Portulaca,
+ing_441,Red raspberry,Ingredient,Berry,Rubus,
+ing_442,Black raspberry,Ingredient,Berry,Rubus,
+ing_443,Sorrel,Ingredient,Herb,Rumex,
+ing_444,Summer savory,Ingredient,Herb,Satureja,
+ing_445,Winter savory,Ingredient,Herb,Satureja,
+ing_446,Cherry tomato,Ingredient,Berry,Solanum,
+ing_447,Rowanberry,Ingredient,Berry,Sorbus,
+ing_448,Sorghum,Ingredient,Cereal,Sorghum,
+ing_449,Dandelion,Ingredient,Flower,Taraxacum,
+ing_450,Linden,Ingredient,Herb,Tilia,
+ing_451,Small leaf linden,Ingredient,Plant,Tilia,
+ing_452,Wheat,Ingredient,Cereal,Triticum,
+ing_453,Sparkleberry,Ingredient,Berry,Vaccinium,
+ing_454,Common verbena,Ingredient,Herb,Verbena,
+ing_455,Adzuki bean,Ingredient,Legume,Vigna,
+ing_456,Gram bean,Ingredient,Legume,Vigna,
+ing_457,Mung bean,Ingredient,Legume,Vigna,
+ing_458,Climbing bean,Ingredient,Legume,Vigna,
+ing_459,Muscadine grape,Ingredient,Fruit,Vitis,
+ing_460,Bayberry,Ingredient,Berry,Myrica,
+ing_461,Elliott's blueberry,Ingredient,Berry,Vaccinium,
+ing_462,Canada blueberry,Ingredient,Berry,Vaccinium,
+ing_463,Buffalo currant,Ingredient,Fruit,Ribes,
+ing_464,Deerberry,Ingredient,Berry,Vaccinium,
+ing_465,Ginseng,Ingredient,Vegetable Root,Panax,
+ing_466,Longan,Ingredient,Plant,Dimocarpus,
+ing_467,Pepper C. baccatum,Ingredient,Vegetable,Capsicum Baccatum,
+ing_468,Pepper C. chinense,Ingredient,Vegetable,Capsicum chinense,
+ing_469,Rambutan,Ingredient,Fruit,Nephelium,
+ing_470,Red rice,Ingredient,Cereal,Oryza,
+ing_471,Annual wild rice,Ingredient,Cereal,Zizania,
+ing_472,Welsh onion,Ingredient,Vegetable,Allium fistulosum,
+ing_473,Hard wheat,Ingredient,Cereal,Triticum durum,
+ing_474,Triticale,Ingredient,Cereal,Triticosecale,
+ing_475,Komatsuna,Ingredient,Cabbage,Brassica rapa,
+ing_476,Pak choy,Ingredient,Cabbage,Brassica rapa,
+ing_477,Jostaberry,Ingredient,Berry,Ribes,
+ing_478,Kai lan,Ingredient,Cabbage,Brassica oleracea,
+ing_480,Pineappple sage,Ingredient,Herb,Salvia,
+ing_481,Skunk currant,Ingredient,Fruit,Ribes,
+ing_482,Breakfast cereal,Ingredient,Cereal,Wheat,
+ing_484,Pasta,Ingredient,Bakery,Durum,
+ing_485,Biscuit,Ingredient,Bakery,Unknown,
+ing_486,Sourdough,Ingredient,Cereal,Unknown,
+ing_487,Spirit,Ingredient,Beverage Alcoholic,Plant,
+ing_488,Beverage alcolohic other,Ingredient,Beverage Alcoholic,Unknown,
+ing_489,Abalone,Ingredient,Fungus,Haliotis,
+ing_490,Abiyuch,Ingredient,Plant,Crateva,
+ing_491,Acerola,Ingredient,Berry,Malpighia,
+ing_492,Acorn,Ingredient,Nut,Fagaceae,
+ing_493,Winter squash,Ingredient,Fruit,Cucurbita,
+ing_494,Agar,Ingredient,Additive,Algae,
+ing_495,Red king crab,Ingredient,Seafood,King crab,
+ing_496,Alfalfa,Ingredient,Herb,Medicago,
+ing_497,Amaranth,Ingredient,Herb,Amaranthus,
+ing_498,Arrowhead,Ingredient,Vegetable Tuber,Sagittaria,
+ing_499,Arrowroot,Ingredient,Vegetable Tuber,Maranta,
+ing_500,Atlantic herring,Ingredient,Fish,Clupea,
+ing_501,Atlantic mackerel,Ingredient,Fish,Scomber,
+ing_502,Painted comber,Ingredient,Fish,Serranus,
+ing_503,Atlantic pollock,Ingredient,Fish,Pollachius,
+ing_504,Atlantic wolffish,Ingredient,Fish,Anarhichas,
+ing_505,Bamboo shoots,Ingredient,Plant,Bamboo,
+ing_506,Striped bass,Ingredient,Fish,Morone,
+ing_507,Beaver,Ingredient,Meat,Castor,
+ing_508,Beech nut,Ingredient,Nut,Fagaceae,
+ing_509,Beluga whale,Ingredient,Fish,Monodontidae,
+ing_510,Bison,Ingredient,Meat,Bison,
+ing_511,Black bear,Ingredient,Meat,Ursus,
+ing_512,Alaska blackfish,Ingredient,Fish,Dallia,
+ing_513,Northern bluefin tuna,Ingredient,Fish,Thunnus,
+ing_514,Bluefish,Ingredient,Fish,Pomatomidae,
+ing_515,Wild boar,Ingredient,Meat,Sus,
+ing_516,Bowhead whale,Ingredient,Fish,Balaena,
+ing_517,Breadfruit,Ingredient,Fruit,Artocarpus,
+ing_518,Breadnut tree seed,Ingredient,Plant Derivative,Brosimum,
+ing_519,Rapini,Ingredient,Cabbage,Brassica rapa,
+ing_520,Brown bear,Ingredient,Meat,Ursus,
+ing_521,Buffalo,Ingredient,Meat,Bubalus,
+ing_522,Burbot,Ingredient,Fish,Lota,
+ing_523,Giant butterbur,Ingredient,Plant,Petasites,
+ing_524,American butterfish,Ingredient,Fish,Peprilus,
+ing_525,Butternut,Ingredient,Nut,Juglans,
+ing_526,Butternut squash,Ingredient,Fruit,Cucurbita,
+ing_527,Cardoon,Ingredient,Plant,Cynara,
+ing_528,Caribou,Ingredient,Meat,Reindeer,
+ing_529,Natal plum,Ingredient,Fruit,Carissa,
+ing_530,Carob,Ingredient,Plant,Ceratonia,
+ing_531,Common carp,Ingredient,Fish,Cyprinus,
+ing_532,Channel catfish,Ingredient,Fish,Catfish,
+ing_533,Chia,Ingredient,Herb,Salvia,
+ing_534,Chinese chestnut,Ingredient,Nut,Castanea,
+ing_535,Garland chrysanthemum,Ingredient,Flower,Glebionis,
+ing_536,Cisco,Ingredient,Fish,Coregonus,
+ing_537,Nuttall cockle,Ingredient,Fish,Clinocardium,
+ing_538,Common octopus,Ingredient,Seafood,Octopus,
+ing_539,Corn salad,Ingredient,Vegetable,Valerianella,
+ing_540,Cottonseed,Ingredient,Plant Derivative,Cotton,
+ing_541,Catjang pea,Ingredient,Legume,Vigna,
+ing_542,Squashberry,Ingredient,Berry,Viburnum,
+ing_543,Atlantic croaker,Ingredient,Fish,Micropogonias,
+ing_544,Cusk,Ingredient,Fish,Lotidae,
+ing_545,Cuttlefish,Ingredient,Fish,Cephalopoda,
+ing_546,Mule deer,Ingredient,Meat,Odocoileus,
+ing_547,Devilfish,Ingredient,Fish,Mobula mobular,
+ing_548,Dock,Ingredient,Herb,Rumex,
+ing_549,Dolphin fish,Ingredient,Fish,Coryphaena,
+ing_550,Freshwater drum,Ingredient,Fish,Sciaenidae,
+ing_551,Mallard duck,Ingredient,Meat,Anas,
+ing_552,Freshwater eel,Ingredient,Fish,Anguillidae,
+ing_553,Elk,Ingredient,Meat,Cervus,
+ing_554,Emu,Ingredient,Meat,Dromaius,
+ing_555,Oregon yampah,Ingredient,Plant,Perideridia,
+ing_556,European anchovy,Ingredient,Fish,Engraulis,
+ing_557,European chestnut,Ingredient,Nut,Castanea,
+ing_558,Turbot,Ingredient,Fish,Scophthalmus,
+ing_559,Fireweed,Ingredient,Herb,Chamaenerion,
+ing_560,Florida pompano,Ingredient,Fish,Pompano,
+ing_561,Ginkgo nuts,Ingredient,Nut,Ginkgo,
+ing_562,Greylag goose,Ingredient,Meat,Anser,
+ing_563,Greenland halibut,Ingredient,Fish,Reinhardtius,
+ing_564,Groundcherry,Ingredient,Berry,Physalis,
+ing_565,Grouper,Ingredient,Fish,Epinephelus,
+ing_566,Haddock,Ingredient,Fish,Gadidae,
+ing_567,Hippoglossus,Ingredient,Fish,Hippoglossus,
+ing_568,Horse,Ingredient,Meat,Equus,
+ing_569,Hyacinth bean,Ingredient,Legume,Lablab,
+ing_570,Irish moss,Ingredient,Seafood,Red algae,
+ing_571,Pacific jack mackerel,Ingredient,Fish,Trachurus,
+ing_572,Japanese chestnut,Ingredient,Nut,Castanea,
+ing_573,Jerusalem artichoke,Ingredient,Vegetable Tuber,Helianthus,
+ing_574,Jujube,Ingredient,Fruit,Ziziphus,
+ing_575,Jute,Ingredient,Plant Derivative,Corchorus,
+ing_576,Kale,Ingredient,Cabbage,Brassica oleracea,
+ing_577,King mackerel,Ingredient,Fish,Scomberomorus,
+ing_578,Lambsquarters,Ingredient,Plant,Chenopodium,
+ing_579,Leather chiton,Ingredient,Seafood,Katharina,
+ing_580,Common ling,Ingredient,Fish,Molva,
+ing_581,Lingcod,Ingredient,Fish,Hexagrammidae,
+ing_582,White lupine,Ingredient,Plant,Lupinus,
+ing_583,Malabar spinach,Ingredient,Vegetable,Basella,
+ing_584,Mammee apple,Ingredient,Fruit,Mammea,
+ing_585,Purple mangosteen,Ingredient,Fruit,Garcinia,
+ing_586,Alpine sweetvetch,Ingredient,Plant,Hedysarum,
+ing_587,Milkfish,Ingredient,Fish,Chanidae,
+ing_588,Monkfish,Ingredient,Fish,Lophius,
+ing_589,Moose,Ingredient,Meat,Capreolinae,
+ing_590,Moth bean,Ingredient,Legume,Vigna,
+ing_591,Mountain yam,Ingredient,Vegetable Tuber,Dioscorea,
+ing_592,Striped mullet,Ingredient,Fish,Mugil,
+ing_593,Muskrat,Ingredient,Meat,Arvicolinae,
+ing_594,New Zealand spinach,Ingredient,Vegetable,Tetragonia,
+ing_595,Nopal,Ingredient,Plant,Opuntia,
+ing_596,Ocean pout,Ingredient,Fish,Zoarces,
+ing_597,North Pacific giant octopus,Ingredient,Seafood,Enteroctopus,
+ing_598,Ohelo berry,Ingredient,Berry,Vaccinium,
+ing_600,Opossum,Ingredient,Meat,Marsupial,
+ing_601,Ostrich,Ingredient,Meat,Struthio,
+ing_602,Spotted seal,Ingredient,Seafood,Phoca,
+ing_603,Pacific herring,Ingredient,Fish,Clupea,
+ing_604,Pacific rockfish,Ingredient,Fish,Lotella,
+ing_606,Common persimmon,Ingredient,Fruit,Diospyros,
+ing_607,Pheasant,Ingredient,Meat,Phasianus,
+ing_608,Northern pike,Ingredient,Fish,Esox,
+ing_609,Pili nut,Ingredient,Nut,Canarium,
+ing_610,Colorado pinyon,Ingredient,Plant,Pinus,
+ing_611,Pitanga,Ingredient,Berry,Eugenia,
+ing_612,French plantain,Ingredient,Plant,Musa × paradisiaca,
+ing_613,American pokeweed,Ingredient,Herb,Phytolacca,
+ing_614,Polar bear,Ingredient,Meat,Ursus,
+ing_615,Prairie turnip,Ingredient,Cabbage,Psoralea,
+ing_616,Quinoa,Ingredient,Cereal,Chenopodium,
+ing_617,European rabbit,Ingredient,Meat,Leporidae,
+ing_618,Raccoon,Ingredient,Meat,Procyon,
+ing_619,Rainbow smelt,Ingredient,Fish,Osmerus,
+ing_620,Rainbow trout,Ingredient,Fish,Oncorhynchus,
+ing_621,Malabar plum,Ingredient,Fruit,Syzygium,
+ing_622,Rose hip,Ingredient,Fruit,Rose,
+ing_623,Roselle,Ingredient,Herb,Hibiscus,
+ing_624,Orange roughy,Ingredient,Fish,Hoplostethus,
+ing_625,Sablefish,Ingredient,Fish,Anoplopomatidae,
+ing_626,Pink salmon,Ingredient,Fish,Oncorhynchus,
+ing_627,Chum salmon,Ingredient,Fish,Oncorhynchus,
+ing_628,Coho salmon,Ingredient,Fish,Oncorhynchus,
+ing_629,Sockeye salmon,Ingredient,Fish,Oncorhynchus,
+ing_630,Chinook salmon,Ingredient,Fish,Oncorhynchus,
+ing_631,Atlantic salmon,Ingredient,Fish,Salmo,
+ing_632,Salmonberry,Ingredient,Berry,Rubus,
+ing_633,Common salsify,Ingredient,Plant,Tragopogon,
+ing_634,Spanish mackerel,Ingredient,Fish,Scomberomorus,
+ing_635,Pacific sardine,Ingredient,Fish,Sardine,
+ing_636,Scup,Ingredient,Fish,Sparidae,
+ing_637,Sea cucumber,Ingredient,Seafood,Echinozoa,
+ing_638,Steller sea lion,Ingredient,Seafood,Otariidae,
+ing_639,Bearded seal,Ingredient,Seafood,Phocidae,
+ing_640,Ringed seal,Ingredient,Seafood,Pusa,
+ing_641,Sea trout,Ingredient,Fish,Salmo,
+ing_642,Sesbania flower,Ingredient,Flower,Sesbania,
+ing_643,American shad,Ingredient,Fish,Alosa,
+ing_644,Shark,Ingredient,Fish,Shark,
+ing_645,Sheefish,Ingredient,Fish,Stenodus,
+ing_646,Sheepshead,Ingredient,Fish,Archosargus,
+ing_647,Hedge mustard,Ingredient,Cabbage,Sisymbrium,
+ing_648,Snapper,Ingredient,Fish,Lutjanidae,
+ing_649,Spelt,Ingredient,Cereal,Wheat,
+ing_650,Spirulina,Ingredient,Additive,Cyanobacteria,
+ing_651,Squab,Ingredient,Meat,Domestic pigeon,
+ing_652,Squirrel,Ingredient,Meat,Sciuridae,
+ing_653,Greater sturgeon,Ingredient,Fish,Acipenser,
+ing_654,White sucker,Ingredient,Fish,Catostomus,
+ing_655,Pumpkinseed sunfish,Ingredient,Fish,Lepomis,
+ing_656,Swordfish,Ingredient,Fish,Perciformes,
+ing_657,Taro,Ingredient,Vegetable Tuber,Colocasia esculenta,
+ing_658,Teff,Ingredient,Herb,Eragrostis,
+ing_659,Tilefish,Ingredient,Fish,Lopholatilus,
+ing_660,Mexican groundcherry,Ingredient,Berry,Physalis,
+ing_661,Towel gourd,Ingredient,Gourd,Cucurbitaceae,
+ing_662,Salmonidae,Ingredient,Fish,Salmonidae,
+ing_663,Walleye,Ingredient,Fish,Sander,
+ing_664,Alaska pollock,Ingredient,Fish,Gadus,
+ing_665,Whelk,Ingredient,Seafood,Sea snail,
+ing_667,Broad whitefish,Ingredient,Fish,Coregonus,
+ing_668,Whitefish,Ingredient,Fish,Coregonus,
+ing_669,Whiting,Ingredient,Fish,Gadidae,
+ing_670,Wild rice,Ingredient,Cereal,Zizania,
+ing_671,Tea leaf willow,Ingredient,Herb,Willow,
+ing_672,Winged bean,Ingredient,Legume,Psophocarpus,
+ing_673,Yam,Ingredient,Vegetable Tuber,Dioscorea,
+ing_674,Jicama,Ingredient,Vegetable Tuber,Pachyrhizus,
+ing_675,Yautia,Ingredient,Plant,Xanthosoma,
+ing_676,Yellowfin tuna,Ingredient,Fish,Tuna,
+ing_677,Yellowtail amberjack,Ingredient,Fish,Seriola,
+ing_678,Pollock,Ingredient,Fish,Gadidae,
+ing_679,Albacore tuna,Ingredient,Fish,Tuna,
+ing_680,Atlantic halibut,Ingredient,Fish,Flatfish,
+ing_682,Smelt,Ingredient,Fish,Osmeriformes,
+ing_683,Clupeinae,Ingredient,Fish,Clupeidae,
+ing_684,Spiny lobster,Ingredient,Seafood,Unknown,
+ing_685,Black-eyed pea,Ingredient,Legume,Vigna unguiculata,
+ing_686,Deer,Ingredient,Meat,Cervidae,
+ing_687,Percoidei,Ingredient,Fish,Percoidei,
+ing_688,Perciformes,Ingredient,Fish,Acanthopterygii,
+ing_690,Rabbit,Ingredient,Meat,Leporidae,
+ing_691,Beefalo,Ingredient,Meat,Cattle,
+ing_693,Bivalvia,Ingredient,Seafood,Mollusca,
+ing_694,Flatfish,Ingredient,Fish,Acanthopterygii,
+ing_695,Walrus,Ingredient,Seafood,Odobenidae,
+ing_696,Alaska wild rhubarb,Ingredient,Plant,Aconogonon,
+ing_697,Oriental wheat,Ingredient,Cereal,Wheat,
+ing_698,Yardlong bean,Ingredient,Legume,Cowpea,
+ing_699,Great horned owl,Ingredient,Meat,Horned owl,
+ing_700,Quail,Ingredient,Meat,Phasianidae,
+ing_701,Boysenberry,Ingredient,Berry,Rubus,
+ing_702,Rowal,Ingredient,Plant,Pangium,
+ing_703,Jew's ear,Ingredient,Fungus,Auricularia,
+ing_704,Shiitake,Ingredient,Fungus,Lentinula,
+ing_705,Purple laver,Ingredient,Seafood,Seaweed,
+ing_706,Wakame,Ingredient,Seafood,Edible seaweed,
+ing_707,Enokitake,Ingredient,Fungus,Flammulina,
+ing_708,Epazote,Ingredient,Herb,Dysphania,
+ing_709,Oyster mushroom,Ingredient,Fungus,Pleurotaceae,
+ing_710,Cloud ear fungus,Ingredient,Fungus,Jelly fungus,
+ing_711,Maitake,Ingredient,Fungus,Grifola,
+ing_712,Ostrich fern,Ingredient,Plant,Fern,
+ing_713,Spot croaker,Ingredient,Fish,Leiostomus,
+ing_714,Sourdock,Ingredient,Herb,Rumex,
+ing_715,Tinda,Ingredient,Gourd,Cucurbitaceae,
+ing_716,Atlantic menhaden,Ingredient,Fish,Menhaden,
+ing_717,Agave,Ingredient,Plant,Agavoideae,
+ing_718,Narrowleaf cattail,Ingredient,Herb,Typha,
+ing_719,Jellyfish,Ingredient,Seafood,Medusozoa,
+ing_720,Anchovy,Ingredient,Fish,Clupeiformes,
+ing_721,Blue whiting,Ingredient,Fish,Micromesistius,
+ing_722,Carp bream,Ingredient,Fish,Cyprinidae,
+ing_723,Chanterelle,Ingredient,Fungus,Cantharellus,
+ing_724,Sturgeon,Ingredient,Fish,Acipenseriformes,
+ing_725,Charr,Ingredient,Fish,Salmon,
+ing_726,Common dab,Ingredient,Fish,Flatfish,
+ing_727,Spiny dogfish,Ingredient,Fish,Spurdog,
+ing_728,Anatidae,Ingredient,Meat,Antidea,
+ing_729,Anguilliformes,Ingredient,Fish,Elopomorpha,
+ing_730,True frog,Ingredient,Meat,Frog,
+ing_731,Garfish,Ingredient,Fish,Belone,
+ing_732,Gadiformes,Ingredient,Fish,Unknown,
+ing_733,Mountain hare,Ingredient,Meat,Hare,
+ing_734,Lake trout,Ingredient,Fish,Salvelinus,
+ing_735,Lemon sole,Ingredient,Fish,Flatfish,
+ing_736,Lumpsucker,Ingredient,Fish,Scorpaeniformes,
+ing_737,Scombridae,Ingredient,Fish,Unknown,
+ing_738,Norway haddock,Ingredient,Fish,Sebastes,
+ing_739,Norway pout,Ingredient,Fish,Trisopterus,
+ing_740,Oil palm,Ingredient,Plant,Elaeis,
+ing_741,Sago palm,Ingredient,Plant,Metroxylon,
+ing_742,Persimmon,Ingredient,Fruit,Diospyros,
+ing_743,Pikeperch,Ingredient,Fish,Percidae,
+ing_744,Pleuronectidae,Ingredient,Fish,Pleuronectidae,
+ing_745,Rock ptarmigan,Ingredient,Meat,Lagopus,
+ing_746,Pacific ocean perch,Ingredient,Fish,Sebastes,
+ing_747,Black salsify,Ingredient,Plant,Scorzonera,
+ing_748,True seal,Ingredient,Seafood,Phocoidea,
+ing_749,Red algae,Ingredient,Seafood,Eukaryote,
+ing_750,Kombu,Ingredient,Seafood,Saccharina japonica,
+ing_751,Snail,Ingredient,Meat,Gastropoda,
+ing_752,True sole,Ingredient,Fish,Flatfish,
+ing_753,Catfish,Ingredient,Fish,Ostariophysi,
+ing_754,Thistle,Ingredient,Plant,Asteraceae,
+ing_755,Common Tuna,Ingredient,Fish,Thunnus,
+ing_756,Cetacea,Ingredient,Fish,Cetacea,
+ing_757,Columbidae,Ingredient,Meat,Columbidae,
+ing_758,Conch,Ingredient,Fish,Strombus,
+ing_759,Berry wine,Ingredient,Beverage Alcoholic,Flowering plant,
+ing_762,Vodka,Ingredient,Beverage Alcoholic,Cereal Grains,
+ing_763,Ice cream,Ingredient,Dish,Unknown,
+ing_764,Vermouth,Ingredient,Beverage Alcoholic,Grape,
+ing_765,Madeira wine,Ingredient,Beverage Alcoholic,Grape,
+ing_766,Nougat,Ingredient,Dish,Unknown,
+ing_767,Toffee,Ingredient,Dish,Unknown,
+ing_768,Cake,Ingredient,Dish,Unknown,
+ing_769,Pizza,Ingredient,Dish,Unknown,
+ing_770,Ymer,Ingredient,Dairy,Unknown,
+ing_771,Other snack food,Ingredient,Dish,Unknown,
+ing_772,Pastry,Ingredient,Dish,Unknown,
+ing_773,Dragée,Ingredient,Dish,Unknown,
+ing_774,Chewing gum,Ingredient,Dish,Unknown,
+ing_775,Marzipan,Ingredient,Dish,Unknown,
+ing_776,Salad dressing,Ingredient,Dish,Unknown,
+ing_777,Sauce,Ingredient,Additive,Unknown,
+ing_778,Salt,Ingredient,Additive,Unknown,
+ing_780,Cream,Ingredient,Dairy,Cattle,
+ing_781,Sugar,Ingredient,Additive,Unknown,
+ing_782,Sausage,Ingredient,Dish,Unknown,
+ing_783,Meatball,Ingredient,Dish,Unknown,
+ing_784,Pate,Ingredient,Dish,Unknown,
+ing_785,Sugar substitute,Ingredient,Additive,Unknown,
+ing_786,Meat bouillon,Ingredient,Dish,Unknown,
+ing_787,Other meat product,Ingredient,Meat,Animalia,
+ing_788,Whey,Ingredient,Dairy,Cattle,
+ing_789,Casein,Ingredient,Additive,Unknown,
+ing_790,Fruit preserve,Ingredient,Additive,Unknown,
+ing_791,Leavening agent,Ingredient,Additive,Unknown,
+ing_792,Marshmallow,Ingredient,Bakery,Maize,
+ing_793,Gelatin,Ingredient,Additive,Unknown,
+ing_794,Water,Ingredient,Additive,Unknown,
+ing_795,Other fish product,Ingredient,Fish,Unknown,
+ing_796,Milk Human,Ingredient,Dairy,Human,
+ing_799,Dumpling,Ingredient,Dish,Unknown,
+ing_800,Soup,Ingredient,Dish,Unknown,
+ing_803,Syrup,Ingredient,Additive,Unknown,
+ing_805,Remoulade,Ingredient,Dish,Unknown,
+ing_806,Chocolate spread,Ingredient,Plant Derivative,Theobroma,
+ing_807,Fruit gum,Ingredient,Dish,Unknown,
+ing_810,Meringue,Ingredient,Bakery,Unknown,
+ing_814,Cocoa butter,Ingredient,Plant Derivative,Theobroma,
+ing_815,Cocoa powder,Ingredient,Plant Derivative,Theobroma,
+ing_817,Chocolate,Ingredient,Plant Derivative,Theobroma,
+ing_818,Hot chocolate,Ingredient,Beverage,Theobroma,
+ing_820,Kefir,Ingredient,Dairy,Cattle,
+ing_821,Other fermented milk,Ingredient,Dairy,Cattle,
+ing_822,Miso,Ingredient,Additive,Unknown,
+ing_823,Tofu,Ingredient,Plant Derivative,Glycine,
+ing_824,Zwieback,Ingredient,Dish,Unknown,
+ing_825,Roe,Ingredient,Fish,Unknown,
+ing_826,Cichlidae,Ingredient,Fish,Cichlid,
+ing_827,Icing,Ingredient,Additive,Unknown,
+ing_828,Snack bar,Ingredient,Dish,Unknown,
+ing_829,Green turtle,Ingredient,Meat,Cheloniidae,
+ing_830,Energy drink,Ingredient,Beverage,Unknown,
+ing_831,Burrito,Ingredient,Dish,Unknown,
+ing_832,Hamburger,Ingredient,Dish,Unknown,
+ing_833,Chili,Ingredient,Dish,Unknown,
+ing_834,Taco,Ingredient,Dish,Unknown,
+ing_835,Tortilla,Ingredient,Dish,Unknown,
+ing_836,Nachos,Ingredient,Dish,Unknown,
+ing_837,Salad,Ingredient,Dish,Unknown,
+ing_839,Dulce de leche,Ingredient,Dairy,Cattle,
+ing_840,Topping,Ingredient,Additive,Unknown,
+ing_841,Sweet custard,Ingredient,Dairy,Cattle,
+ing_842,Egg roll,Ingredient,Dish,Unknown,
+ing_843,Heart of palm,Ingredient,Vegetable,Arecaceae,
+ing_845,Potato chip,Ingredient,Bakery,Unknown,
+ing_846,Tortilla chip,Ingredient,Bakery,Unknown,
+ing_847,Corn chip,Ingredient,Bakery,Unknown,
+ing_848,Hibiscus tea,Ingredient,Beverage,Roselle,
+ing_849,Stew,Ingredient,Dish,Unknown,
+ing_850,Gelatin dessert,Ingredient,Additive,Unknown,
+ing_851,Junket,Ingredient,Dairy,Cattle,
+ing_852,Falafel,Ingredient,Dish,Unknown,
+ing_853,Frybread,Ingredient,Dish,Unknown,
+ing_854,Other frozen dessert,Ingredient,Dish,Unknown,
+ing_855,Lasagna,Ingredient,Dish,Unknown,
+ing_856,Morchella,Ingredient,Fungus,Ascomycota,
+ing_857,Pancake,Ingredient,Dish,Unknown,
+ing_858,Pectin,Ingredient,Additive,Unknown,
+ing_859,Pudding,Ingredient,Dish,Unknown,
+ing_860,Waffle,Ingredient,Dish,Unknown,
+ing_861,Soy milk,Ingredient,Beverage,Glycine,
+ing_862,Meatloaf,Ingredient,Dish,Unknown,
+ing_863,Cocktail,Ingredient,Beverage,Unknown,
+ing_864,Couscous,Ingredient,Dish,Unknown,
+ing_865,Bulgur,Ingredient,Cereal,Unknown,
+ing_867,Coffee mocha,Ingredient,Beverage Caffeinated,Unknown,
+ing_868,Chimichanga,Ingredient,Dish,Unknown,
+ing_869,Semolina,Ingredient,Cereal,Unknown,
+ing_870,Tapioca pearl,Ingredient,Vegetable Tuber,Cassava,
+ing_871,Tostada,Ingredient,Dish,Unknown,
+ing_872,Quesadilla,Ingredient,Dish,Unknown,
+ing_873,Baked potato,Ingredient,Dish,Unknown,
+ing_874,Hot dog,Ingredient,Dish,Unknown,
+ing_875,Spread,Ingredient,Additive,Unknown,
+ing_876,Enchilada,Ingredient,Dish,Unknown,
+ing_878,Nutritional drink,Ingredient,Beverage,Unknown,
+ing_879,Other sandwich,Ingredient,Dish,Unknown,
+ing_880,Ketchup,Ingredient,Additive,Unknown,
+ing_881,Breakfast sandwich,Ingredient,Dish,Unknown,
+ing_882,Adobo,Ingredient,Dish,Unknown,
+ing_883,Macaroni and cheese,Ingredient,Dish,Unknown,
+ing_884,Horned melon,Ingredient,Fruit,Unknown,
+ing_885,Hushpuppy,Ingredient,Dish,Unknown,
+ing_886,Fruit juice,Ingredient,Beverage,Fruits,
+ing_887,Relish,Ingredient,Dish,Unknown,
+ing_889,Fruit salad,Ingredient,Dish,Fruits,
+ing_890,Soy yogurt,Ingredient,Plant Derivative,Glycine,
+ing_891,Vegetarian food,Ingredient,Dish,Unknown,
+ing_893,Cold cut,Ingredient,Dish,Unknown,
+ing_894,Mixed nuts,Ingredient,Nut,Unknown,
+ing_895,Babassu palm,Ingredient,Plant,Attalea (palm),
+ing_896,Cupuau,Ingredient,Fruit,Theobroma grandiflorum,
+ing_897,Shea tree,Ingredient,Plant,Sapotaceae,
+ing_898,Oil-seed Camellia,Ingredient,Plant,Camellia,
+ing_899,Ucuhuba,Ingredient,Plant,Virola surinamensis,
+ing_900,Phyllo dough,Ingredient,Bakery,Unknown,
+ing_901,Cooking oil,Ingredient,Additive,Unknown,
+ing_902,Pie crust,Ingredient,Bakery,Unknown,
+ing_904,Pie,Ingredient,Dish,Unknown,
+ing_905,Shortening,Ingredient,Additive,Unknown,
+ing_906,Soy cream,Ingredient,Dish,Unknown,
+ing_907,Ice cream cone,Ingredient,Dish,Unknown,
+ing_908,Molasses,Ingredient,Additive,Sugar,
+ing_909,Nance,Ingredient,Fruit,Byrsonima,
+ing_911,Natto,Ingredient,Dish,Unknown,
+ing_912,Ravioli,Ingredient,Dish,Unknown,
+ing_913,Scrapple,Ingredient,Dish,Unknown,
+ing_914,Other pasta dish,Ingredient,Dish,Unknown,
+ing_915,Succotash,Ingredient,Dish,Unknown,
+ing_916,Tamale,Ingredient,Dish,Unknown,
+ing_917,Rice cake,Ingredient,Dish,Unknown,
+ing_918,Tree fern,Ingredient,Plant,Tree fern,
+ing_919,Evaporated milk,Ingredient,Dairy,Cattle,
+ing_920,Flour,Ingredient,Cereal,Unknown,
+ing_921,Akutaq,Ingredient,Dish,Unknown,
+ing_923,Pita bread,Ingredient,Bakery,Poacceae,
+ing_924,Focaccia,Ingredient,Bakery,Poacceae,
+ing_925,Bagel,Ingredient,Bakery,Poacceae,
+ing_926,Other bread product,Ingredient,Bakery,Poacceae,
+ing_927,Piki bread,Ingredient,Bakery,Poacceae,
+ing_928,French toast,Ingredient,Bakery,Poacceae,
+ing_929,Oat bread,Ingredient,Bakery,Poacceae,
+ing_930,Potato bread,Ingredient,Bakery,Poacceae,
+ing_931,Cornbread,Ingredient,Maize,Corn,
+ing_932,Corn grits,Ingredient,Maize,Corn,
+ing_933,Multigrain bread,Ingredient,Bakery,Poacceae,
+ing_934,Rice bread,Ingredient,Bakery,Poacceae,
+ing_935,Pan dulce,Ingredient,Bakery,Poacceae,
+ing_936,Raisin bread,Ingredient,Bakery,Poacceae,
+ing_937,Wonton wrapper,Ingredient,Bakery,Poacceae,
+ing_938,Trail mix,Ingredient,Dish,Unknown,
+ing_939,Greenthread tea,Ingredient,Beverage,Unknown,
+ing_941,Vegetable juice,Ingredient,Beverage,Vegetables,
+ing_942,Horchata,Ingredient,Beverage,Unknown,
+ing_943,Soft drink,Ingredient,Beverage,Unknown,
+ing_944,Milkshake,Ingredient,Beverage,Unknown,
+ing_945,Chocolate mousse,Ingredient,Bakery,Theobroma,
+ing_947,Pupusa,Ingredient,Dish,Unknown,
+ing_948,Empanada,Ingredient,Dish,Unknown,
+ing_949,Arepa,Ingredient,Dish,Unknown,
+ing_950,Ascidians,Ingredient,Seafood,Tunicate,
+ing_951,Gefilte fish,Ingredient,Dish,Unknown,
+ing_952,Yellow pond lily,Ingredient,Plant,Nuphar,
+ing_953,Fish burger,Ingredient,Dish,Unknown,
+ing_954,Other dish,Ingredient,Dish,Unknown,
+ing_955,Pot pie,Ingredient,Dish,Unknown,
+ing_956,Stuffing,Ingredient,Additive,Unknown,
+ing_958,Fudge,Ingredient,Bakery,Cattle,
+ing_959,Candy bar,Ingredient,Bakery,Theobroma,
+ing_960,Condensed milk,Ingredient,Dairy,Cattle,
+ing_961,Margarine,Ingredient,Additive,Vegetable oil,
+ing_962,Margarine like spread,Ingredient,Additive,Unknown,
+ing_963,Hummus,Ingredient,Dish,Unknown,
+ing_964,Potato puffs,Ingredient,Dish,Unknown,
+ing_965,Potato gratin,Ingredient,Dish,Potato,
+ing_967,Chinese bayberry,Ingredient,Berry,Myrica,
+ing_968,Green zucchini,Ingredient,Vegetable,Cucurbita_pepo,
+ing_969,Yellow zucchini,Ingredient,Vegetable,Cucurbita_pepo,
+ing_970,Saskatoon berry,Ingredient,Berry,Amelanchier,
+ing_971,Nanking cherry,Ingredient,Berry,Prunus cerasus,
+ing_972,Japanese pumpkin,Ingredient,Fruit,Winter squash,
+ing_977,Guinea hen,Ingredient,Meat,Galliformes,
+ing_978,Cucurbita,Ingredient,Gourd,cucurbita,
+mol_22201,"2,3-Dimethylpyrazine",Molecule,Compound,,butter@caramel@nut@peanut butter@meat@leather@coffee@cocoa@peanut@nutty@almond@walnut
+mol_31252,"2,5-Dimethylpyrazine",Molecule,Compound,,roast beef@roasted nuts@grass@medical@cocoa@woody@medicine@roasted nut@medicinal
+mol_26331,2-Ethylpyrazine,Molecule,Compound,,butter@peanut@musty@cocoa@nutty@wood@roasted@woody@bitter@peanut butter
+mol_27457,2-Ethyl-3-Methylpyrazine,Molecule,Compound,,raw@hazelnut@roast@sweat@potato@bread@musty@earthy@peanut@nutty@corn
+mol_7976,2-Methylpyrazine,Molecule,Compound,,chocolate@roasted@cocoa@peanut@nutty@popcorn@green
+mol_26808,"2,3,5-Trimethylpyrazine",Molecule,Compound,,hazelnut@roast@roasted@powdery@potato@must@musty@earthy@cocoa@peanut@nutty
+mol_323,coumarin,Molecule,Compound,,sweet@new mown hay@green@tonka@bitter
+mol_7150,Methyl Benzoate,Molecule,Compound,,prune@cananga@floral@wintergreen@lettuce@sweet@almond@herb@phenolic
+mol_11509,3-Hexanone,Molecule,Compound,,ether@waxy@grape@sweet@rum@fruity
+mol_637566,Geraniol,Molecule,Compound,,citrus@rose@waxy@floral@sweet@fruity@geranium
+mol_439341,alpha-Maltose,Molecule,Compound,,odorless@sweet
+mol_33931,2-Ethyl-4-hydroxy-5-methyl-3(2H)-furanone,Molecule,Compound,,butterscotch@caramel@sweet@candy
+mol_9261,Pyrazine,Molecule,Compound,,hazelnut@roasted@barley@sweet corn@pungent
+mol_6072,Phlorizin,Molecule,Compound,,bitter
+mol_12587,4-Methylpentanoic Acid,Molecule,Compound,,pungent@cheese
+mol_878,methanethiol,Molecule,Compound,,sulfur@garlic@gasoline@decomposing cabbage
+mol_5281708,daidzein,Molecule,Compound,,bitter
+mol_240,benzaldehyde,Molecule,Compound,,cherry@almond@sweet@burnt sugar@sharp@strong@bitter
+mol_244,benzyl alcohol,Molecule,Compound,,berry@balsamic@rose@floral@walnut@sweet@cherry@phenolic@flower@grapefruit
+mol_441484,alpha-L-Sorbopyranose,Molecule,Compound,,sweet@bitter
+mol_1889,DL-Liquiritigenin,Molecule,Compound,,bitter
+mol_4788,phloretin,Molecule,Compound,,odorless@bitter
+mol_6184,Hexanal,Molecule,Compound,,leafy@grass@sweaty@tallow@fat@fresh@fatty@fruity@aldehydic@green
+mol_11128,Linamarin,Molecule,Compound,,bitter
+mol_8723,2-Methyl-1-Butanol,Molecule,Compound,,roasted@onion@malt@wine@fruity
+mol_12756,gamma-Caprolactone,Molecule,Compound,,coconut@tobacco@coumarin@herbal@sweet
+mol_8094,Heptanoic Acid,Molecule,Compound,,sour@cheesy@sweat@rancid@cheese
+mol_338,salicylic acid,Molecule,Compound,,nutty@faint@phenolic
+mol_11005,Tetradecanoic acid,Molecule,Compound,,fatty@soapy@waxy@coconut
+mol_1183,vanillin,Molecule,Compound,,vanilla@chocolate@sweet@creamy
+mol_12232,Dimethyl disulfide,Molecule,Compound,,citrus@cabbage@sulfurous@putrid@wine_like@onion@vegetable@fatty@floral@earthy@woody@fruity@herbaceous@nutty@meaty@spicy@green
+mol_5280511,(Z)-cinnamyl alcohol,Molecule,Compound,,oil@powdery@cinnamic@bitter@sweet@balsam@hyacinth@spicy@green
+mol_5315892,cinnamyl alcohol,Molecule,Compound,,hyacinth@spicy@powdery@sweet@cinnamic@balsam@green@bitter
+mol_15394,Ethyl Vinyl Ketone,Molecule,Compound,,peppery@mustard@garlic@onion@fish@pungent
+mol_784,hydrogen peroxide,Molecule,Compound,,bitter
+mol_14286,2-Acetylpyridine,Molecule,Compound,,tobacco@oily@fatty@heavy@popcorn@corn@chip
+mol_8892,Hexanoic Acid,Molecule,Compound,,fatty@sour@sweat@cheese
+mol_853433,Isoeugenol,Molecule,Compound,,carnation@clove@floral@sweet@woody@flower@spicy@phenolic
+mol_247,betaine,Molecule,Compound,,bland
+mol_7654,Phenethyl acetate,Molecule,Compound,,tobacco@rose@floral@sweet@honey@fruity@tropical
+mol_702,ethanol,Molecule,Compound,,alcoholic@ethereal@medical@sweet@strong
+mol_999,Phenylacetic Acid,Molecule,Compound,,honeysuckle@sour@waxy@floral@sweet@honey@civet@flower
+mol_643941,cis-3-Hexenal,Molecule,Compound,,apple@fatty@fruity@leaf@grassy@weedy@green
+mol_637511,cinnamaldehyde,Molecule,Compound,,spice@warm@red hots@paint@clove@sweet@candy@cinnamon
+mol_8063,Pentanal,Molecule,Compound,,bready@fermented@berry@malt@pungent@fruity@nutty@almond
+mol_637775,Sinapic Acid,Molecule,Compound,,odorless
+mol_8452,Cyclopentanone,Molecule,Compound,,minty
+mol_6986,2-Isopropyl-5-methylcyclohexanone,Molecule,Compound,,mint@fresh@peppermint@sweet@cool@minty@green
+mol_6054,2-Phenylethanol,Molecule,Compound,,lilac@rose@rose water@honey@rose flower@floral@spice@bitter@rose dried
+mol_439263,(+)-Neomenthol,Molecule,Compound,,camphoraceous@minty@sweet@mentholic
+mol_7937,"2,6-Dimethylpyridine",Molecule,Compound,,bready@oily@woody@cocoa@nutty@amine
+mol_1110,succinic acid,Molecule,Compound,,sour@odorless
+mol_5284639,NSC5112,Molecule,Compound,,bitter
+mol_31289,Nonanal,Molecule,Compound,,citrus@lime@orange peel@rose@fat@green@fishy@waxy@fresh@fatty@peely@aldehydic@orris@grapefruit
+mol_5280443,apigenin,Molecule,Compound,,bitter
+mol_998,phenylacetaldehyde,Molecule,Compound,,hyacinth@honey@clover@sweet@hawthorne@cocoa@grapefruit@green@peanut@floral@bitter
+mol_5318042,trans-2-Hexen-1-Ol,Molecule,Compound,,leafy@alcohol@pepper@wine@green@fresh@fruit@unripe banana@fruity@leaf@walnut
+mol_3893,lauric acid,Molecule,Compound,,coconut@mild@fatty@metal@bay oil
+mol_379,octanoic acid,Molecule,Compound,,cheesy@sweat@vegetable@waxy@fatty@rancid@oily@cheese
+mol_12097,5-Methylfurfural,Molecule,Compound,,caramel@spice@burnt sugar@maple@almond
+mol_1130,thiamine,Molecule,Compound,,bitter
+mol_31260,3-Methyl-1-butanol,Molecule,Compound,,oil@alcoholic@burnt@whiskey@malt@banana@fusel@fruity
+mol_107,3-Phenylpropanoic acid,Molecule,Compound,,balsamic@rose@fatty@sweet@musk@cinnamon
+mol_527,Propionaldehyde,Molecule,Compound,,solvent@alcohol@whiskey@wine@earthy@cocoa@pungent@nutty
+mol_10393,2-(4-Hydroxyphenyl)ethanol,Molecule,Compound,,floral@sweet@fruity@mild
+mol_7847,Acrolein,Molecule,Compound,,cherry@almond
+mol_441005,(+)-delta-Cadinene,Molecule,Compound,,herbal@woody@thyme@wood@medicine@dry
+mol_798,indole,Molecule,Compound,,burnt@jasmine@mothball@animal@fishy@floral@moth ball@naphthelene@honey@fecal
+mol_6050,Tributyrin,Molecule,Compound,,waxy@bitter@fatty@cheese@creamy
+mol_10797,2-Methylfuran,Molecule,Compound,,ethereal@acetone@chocolate
+mol_13144,calcium lactate,Molecule,Compound,,odorless
+mol_650,"2,3-butanedione",Molecule,Compound,,butter@caramel@oily@creamy@sweet@pungent@strong
+mol_638278,isoliquiritigenin,Molecule,Compound,,bitter
+mol_444539,Cinnamic Acid,Molecule,Compound,,storax@sweet@honey@balsam
+mol_5280598,Farnesal,Molecule,Compound,,floral@minty
+mol_8768,"3,4-Dihydroxybenzaldehyde",Molecule,Compound,,almond@medical@bitter@dry
+mol_1032,propionic acid,Molecule,Compound,,cheesy@soy@acidic@vinegar@rancid@pungent
+mol_11552,3-Methylbutanal,Molecule,Compound,,peach@sour@chocolate@ethereal@malt@fatty@aldehydic
+mol_445070,farnesol,Molecule,Compound,,orange@linden@mild@clove@fresh@waxy@floral@muguet@sweet@anise@lily@balsam@angelica@pear@grapefruit
+mol_107971,Daidzin,Molecule,Compound,,bitter
+mol_7284,2-Methylbutyraldehyde,Molecule,Compound,,musty@coffee@cocoa@nutty@almond
+mol_10448,3-methylthiopropanol,Molecule,Compound,,sulfurous@potato@onion@vegetable@sweet@soup
+mol_638011,Citral,Molecule,Compound,,lemon@citrus@bitter@sweet@sharp@mint
+mol_6560,2-Methyl-1-propanol,Molecule,Compound,,solvent@ether@wine@bitter
+mol_284,formic acid,Molecule,Compound,,pungent@vinegar@formyl
+mol_985,palmitic acid,Molecule,Compound,,fatty@slightly waxy
+mol_6590,Isobutyric Acid,Molecule,Compound,,rancid@butter@strawberry@cheese
+mol_6584,Methyl Acetate,Molecule,Compound,,sweet@bitter@ether@fruity
+mol_5367719,Methyl jasmonate,Molecule,Compound,,magnolia@jasmine@fresh@waxy@floral@oily@melon@petal
+mol_72,"3,4-Dihydroxybenzoic Acid",Molecule,Compound,,phenolic@balsamic@mild
+mol_89594,nicotine,Molecule,Compound,,bitter
+mol_5280863,kaempferol,Molecule,Compound,,bitter
+mol_8103,1-Hexanol,Molecule,Compound,,oil@alcoholic@ethereal@resin@fusel@sweet@fruity@flower@green
+mol_402,hydrogen sulfide,Molecule,Compound,,egg@rotten
+mol_10430,Isovaleric Acid,Molecule,Compound,,sour@sweat@acid@stinky@sweaty@animal@rancid@tropical@feet@cheese
+mol_644104,CID 644104,Molecule,Compound,,grassy@very mild
+mol_439533,Taxifolin,Molecule,Compound,,bitter
+mol_6251,D-mannitol,Molecule,Compound,,odorless@sweet
+mol_7895,2-Pentanone,Molecule,Compound,,potato@alcohol@ether@ethereal@wine@banana@fishy@fruit@sweet@woody@fruity
+mol_802,indole-3-acetic acid,Molecule,Compound,,sour@odorless@mild
+mol_49,3-Methyl-2-oxobutanoic acid,Molecule,Compound,,fruity
+mol_79803,1-Pyrroline,Molecule,Compound,,shrimp@ammoniacal
+mol_8868,ethyl acetoacetate,Molecule,Compound,,apple@fresh@fatty@fruity@green
+mol_26447,Menthone,Molecule,Compound,,menthol@camphor@peppermint@deep@herbal@raspberry@bitter@camphoraceous
+mol_1549026,Geranyl Acetate,Molecule,Compound,,waxy@rose@lavender@green@floral@bitter
+mol_5363388,cis-3-Hexenyl acetate,Molecule,Compound,,apple@fresh@banana@sweet@fruity@grassy@green
+mol_30914,Acetylpyrazine,Molecule,Compound,,tomato@coffee@corn@chocolate@nutty@bread crust@roast@hazelnut@popcorn@bitter@chip
+mol_7858,Allyl Alcohol,Molecule,Compound,,mustard@pungent
+mol_31268,Pyrrolidine,Molecule,Compound,,alkaline@egg@animal@ammoniacal@amine
+mol_439246,naringenin,Molecule,Compound,,bitter
+mol_6561,Isobutyraldehyde,Molecule,Compound,,malt@fresh@floral@pungent@aldehydic@green
+mol_9862,6-Methyl-5-Hepten-2-One,Molecule,Compound,,pepper@apple@mushroom@citrus@musty@rubber@nutty@green@hazelnut@bitter@lemongrass
+mol_18635,3-(Methylthio)propionaldehyde,Molecule,Compound,,potato@vegetable@tomato@fishy@musty@earthy@creamy@peanut@cooked potato@beef
+mol_454,Octanal,Molecule,Compound,,lemon@citrus@soap@orange peel@fat@waxy@fatty@aldehydic@green
+mol_6202,Thiamine Hydrochloride,Molecule,Compound,,mild@sour@bitter
+mol_768,hydrogen cyanide,Molecule,Compound,,bitter
+mol_2345,Benzyl Benzoate,Molecule,Compound,,oil@pineapple@balsamic@herbal@strawberry@oily@faint@sweet@balsam@cherry@almond@herb@cheese
+mol_5284503,trans-3-Hexen-1-ol,Molecule,Compound,,moss@bitter@fresh@fatty@earthy@intensely@green
+mol_8857,Ethyl Acetate,Molecule,Compound,,pineapple@ethereal@sweet@anise@fruity@balsam@weedy@green
+mol_5365811,4-Hexen-3-One,Molecule,Compound,,ethereal@pungent@tropical@metallic@spicy@green
+mol_643779,Neral,Molecule,Compound,,lemon@lemon peel@sweet@citral
+mol_2969,Decanoic acid,Molecule,Compound,,sour@citrus@fat@rancid@fatty@unpleasant
+mol_7362,2-Furaldehyde,Molecule,Compound,,fragrant@bread@woody@sweet@baked@almond
+mol_61020,3-Methyl-2-butenal,Molecule,Compound,,brown@sweet@pungent@fruity@cherry@nutty@almond
+mol_7288,3-Pentanone,Molecule,Compound,,ethereal@acetone@ether
+mol_85730,14400-67-0,Molecule,Compound,,caramel@ester@fruity
+mol_1031,1-propanol,Molecule,Compound,,alcoholic@fermented@alcohol@musty@fusel@pungent@peanut
+mol_19602,2-Pentylfuran,Molecule,Compound,,butter@green bean@vegetable@earthy@beany@fruity@metallic@green
+mol_8130,Heptanal,Molecule,Compound,,citrus@ozone@fat@herbal@fresh@wine-lee@rancid@fatty@aldehydic@green
+mol_180,acetone,Molecule,Compound,,solvent@apple@pear@ethereal
+mol_6569,2-Butanone,Molecule,Compound,,ethereal@ether@fruity@acetone@camphor
+mol_61503,D-Lactic acid,Molecule,Compound,,acidic@odorless
+mol_126,4-hydroxybenzaldehyde,Molecule,Compound,,woody@sweet@balsam@nutty@almond
+mol_5280445,luteolin,Molecule,Compound,,bitter
+mol_637542,p-coumaric acid,Molecule,Compound,,balsam@balsamic
+mol_12209,2-Methylbutyl Acetate,Molecule,Compound,,overripe fruit@banana@fruit@sweet@peanut@juicy
+mol_5372954,cis-Cinnamic acid,Molecule,Compound,,sweet@honey@balsam@storax@cinnamon
+mol_8468,Vanillic acid,Molecule,Compound,,powdery@vanilla@bean@milky@sweet@creamy@dairy
+mol_643731,Violet leaf aldehyde,Molecule,Compound,,wax@fatty@cucumber@dry@leaf@violet@green
+mol_7344,Ethyl Lactate,Molecule,Compound,,butterscotch@butter@tart@sharp@fruit@fruity@buttery
+mol_5366074,Damascenone,Molecule,Compound,,apple@tobacco@rose@smoky@sweet@honey
+mol_25915,2-Ethyl-5-Methylpyrazine,Molecule,Compound,,bean@fruit@sweet@coffee
+mol_460,guaiacol,Molecule,Compound,,spice@vanilla@smoky@sweet@woody@phenolic@medicine@medicinal@smoke
+mol_7824,Methyl Hexanoate,Molecule,Compound,,pineapple@ether@fresh@fruit@sweet@fruity
+mol_31276,Isoamyl Acetate,Molecule,Compound,,bitter@solvent@banana@fruity@sweet
+mol_332,2-Methoxy-4-vinylphenol,Molecule,Compound,,curry@smoky@clove@peanut@spicy
+mol_7997,Propyl acetate,Molecule,Compound,,solvent@fusel@pear@celery@raspberry@bitter@fruity
+mol_1049,Pyridine,Molecule,Compound,,sour@putrid@fishy@rancid@sickening@amine
+mol_8369,Maltol,Molecule,Compound,,caramel@jam@bread@cotton@sweet@fruity@baked@candy
+mol_32065,23747-48-0,Molecule,Compound,,roast@nut@roasted@potato@earthy@baked@peanut
+mol_12020,1-Penten-3-Ol,Molecule,Compound,,butter@pungent@tropical@horseradish@green@vegetable@bitter@fruity
+mol_12366,Ethyl Palmitate,Molecule,Compound,,mild@wax@milky@waxy@creamy@fruity@balsam
+mol_8158,Nonanoic Acid,Molecule,Compound,,cultured dairy@fat@waxy@green@dirty@cheese
+mol_8908,Hexyl acetate,Molecule,Compound,,apple@sweet@banana@fruit@green@herb@bitter@fruity
+mol_19309,3658-77-3,Molecule,Compound,,caramel@strawberry@grape@cotton@sweet@sugar@candy@almond
+mol_263034,Difurfuryl ether,Molecule,Compound,,nutty@coffee
+mol_8163,2-Undecanone,Molecule,Compound,,orange@waxy@fresh@fatty@floral@iris@creamy@fruity@orris@green
+mol_8164,Octyl acetate,Molecule,Compound,,herbal@waxy@earthy@mushroom@green
+mol_12170,Furfuryl acetate,Molecule,Compound,,horseradish@sweet@fruity@banana
+mol_228583,2-Furylacetone,Molecule,Compound,,radish@spicy
+mol_9589,3-Acetylpyridine,Molecule,Compound,,dry@sweet@woody@hawthorn@nutty@popcorn@phenolic
+mol_637564,"2,4-Hexadienal",Molecule,Compound,,citrus@floral@sweet@spicy@green
+mol_19310,Dimethyl trisulfide,Molecule,Compound,,sulfur@cabbage@sulfurous@onion@fish@savory@meaty@cooked
+mol_7711,2-Phenylethyl formate,Molecule,Compound,,hyacinth@rose@green@herbal@watercress@bitter
+mol_880,methylglyoxal,Molecule,Compound,,brown@ethereal@acidic@sweet@rum
+mol_8027,Pyrrole,Molecule,Compound,,ethereal@nutty@sweet@warm
+mol_11747,"2,3-Pentanedione",Molecule,Compound,,butter@cream@caramel@sweet@pungent@creamy@nutty@cheese
+mol_996,phenol,Molecule,Compound,,phenol@plastic@rubber@phenolic
+mol_7958,"2,6-Dimethyl-4-heptanone",Molecule,Compound,,pineapple@banana@fruity@metallic@green
+mol_5365891,2-Octen-4-one,Molecule,Compound,,
+mol_1060,Pyruvic acid,Molecule,Compound,,acetic@sour@sharp@caramellic
+mol_6915,2-Ethylbutyric Acid,Molecule,Compound,,sour@caramel@berry@acidic@whiskey@fruity@dry
+mol_61303,2-Pentadecanone,Molecule,Compound,,jasmin@fresh@celery
+mol_26334,"2-Ethyl-3,5-Dimethylpyrazine",Molecule,Compound,,roast@burnt almonds@roasted nuts@potato@coffee
+mol_31251,Ethyl Nonanoate,Molecule,Compound,,rose@wine@waxy@rum@fruity@tropical@natural
+mol_7359,2-Ethylbutanal,Molecule,Compound,,ethereal@cocoa@sweet@fruity@green
+mol_8082,Piperidine,Molecule,Compound,,floral@sweet@heavy@bitter@animal
+mol_1146,trimethylamine,Molecule,Compound,,sweaty@fish@fishy@oily@rancid@fruity
+mol_7921,gamma-Valerolactone,Molecule,Compound,,tobacco@warm@herbal@cocoa@sweet@woody
+mol_22386,2-Pentanol,Molecule,Compound,,oil@fermented@mild@fusel@green
+mol_11173,3-Methyl-2-Buten-1-Ol,Molecule,Compound,,lavender@fruity@herb@green
+mol_10883,Ethyl Levulinate,Molecule,Compound,,berry@pineapple@floral@sweet@fruity@rhubarb@green
+mol_11559,alpha-Angelica lactone,Molecule,Compound,,
+mol_7361,Furfuryl Alcohol,Molecule,Compound,,coffee@alcoholic@bitter@musty@chemical@caramel@sweet@burnt@bread
+mol_994,Dl-Phenylalanine,Molecule,Compound,,odorless
+mol_5960,L-aspartic acid,Molecule,Compound,,odorless
+mol_6140,L-phenylalanine,Molecule,Compound,,odorless@bitter
+mol_7909,4-Methyl-2-pentanone,Molecule,Compound,,solvent@spice@herbal@sharp@fruity@dairy@green
+mol_18522,2-Methyltetrahydrofuran-3-One,Molecule,Compound,,solvent@bread@buttery@sweet@nutty
+mol_12327,Ethyl Undecanoate,Molecule,Compound,,coconut@waxy@fatty@soapy@cognac
+mol_36822,"5,6,7,8-Tetrahydroquinoxaline",Molecule,Compound,,nut@roasted@bean@musty@cheese@cereal@corn@chip
+mol_65064,(-)-Epigallocatechin gallate,Molecule,Compound,,bitter
+mol_107905,(-)-Epicatechin gallate,Molecule,Compound,,bitter
+mol_5283324,trans-2-Octenal,Molecule,Compound,,nut@fat@herbal@fresh@green@fatty@banana@waxy@leaf@cucumber
+mol_18827,1-Octen-3-Ol,Molecule,Compound,,raw@fishy@oily@earthy@fungal@chicken@mushroom@green
+mol_612,lactic acid,Molecule,Compound,,odorless
+mol_5364752,trans-2-Pentenal,Molecule,Compound,,apple@orange@tomato@strawberry@fruit@pungent@fruity@green
+mol_957,1-octanol,Molecule,Compound,,burnt@orange@rose@waxy@chemical@metal@aldehydic@mushroom@green
+mol_14296,"2,3,5,6-Tetramethylpyrazine",Molecule,Compound,,chocolate@burnt@lard@musty@coffee@cocoa@soybean@nutty
+mol_3776,isopropanol,Molecule,Compound,,woody@bitter@musty@alcohol
+mol_179,acetoin,Molecule,Compound,,butter@cream@milky@fatty@creamy@sweet@dairy@buttery
+mol_13187,2-Nonanone,Molecule,Compound,,soap@herbal@fresh@fishy@hot milk@earthy@sweet@soapy@weedy@green
+mol_10931,"3,3-Dimethylacrylic acid",Molecule,Compound,,alcohol@dairy@phenolic@green
+mol_61209,"3-Methylcyclopentane-1,2-dione",Molecule,Compound,,
+mol_11579,Levulinic Acid,Molecule,Compound,,caramel@acetoin@acidic@sweet@buttery
+mol_8194,Dodecanal,Molecule,Compound,,citrus@fat@waxy@floral@lily@aldehydic@soapy@green
+mol_5283335,trans-2-Nonenal,Molecule,Compound,,waxy@green@fatty@paper@melon@cucumber
+mol_72277,(-)-Epigallocatechin,Molecule,Compound,,bitter
+mol_15037,1-Furfurylpyrrole,Molecule,Compound,,vegetable@waxy@plastic@coffee@fruity@green
+mol_8093,Octan-2-one,Molecule,Compound,,natural@earthy@gasoline@weedy@herbal@woody@bitter@soap
+mol_9064,Cianidanol,Molecule,Compound,,bitter
+mol_31245,2-Methylpentanal,Molecule,Compound,,ethereal@fruity@green
+mol_7710,gamma-Nonanolactone,Molecule,Compound,,peach@coconut@waxy@oily@creamy@sweet@buttery
+mol_8314,2-Methylbutanoic acid,Molecule,Compound,,sour@sweat@acid@strawberry@roquefort cheese@pungent@cheese
+mol_5283329,"(2E,4E)-Octa-2,4-dienal",Molecule,Compound,,green@fatty@melon@pear@seaweed@cucumber
+mol_8038,Isobutyl Acetate,Molecule,Compound,,apple@sweet@fruity@tropical@fruit@ethereal@bitter@banana
+mol_1068,dimethyl sulfide,Molecule,Compound,,sulfur@sulfurous@cabbage@onion@gasoline@vegetable@sulfury@sweet corn@tomato@radish@wild@green
+mol_5283339,"trans,trans-2,4-Nonadienal",Molecule,Compound,,
+mol_14079,2-Acetylpyrrole,Molecule,Compound,,nut@licorice@coumarin@bread@musty@nutty@walnut
+mol_8914,1-Nonanol,Molecule,Compound,,fatty@dusty@rose@fat@floral@green@clean@wet@orange@fresh@bitter@oily
+mol_637920,Methyl propenyl ketone,Molecule,Compound,,acetone@fishy@fruity@phenolic
+mol_10957,Isobutyl Formate,Molecule,Compound,,ether@sweet@fruity@chemical
+mol_7894,Isoamylamine,Molecule,Compound,,unpleasant@ammonia
+mol_61663,13679-70-4,Molecule,Compound,,sulfur@acetophenone@sweet@woody@cherry@almond@furfural
+mol_65084,Gallocatechin,Molecule,Compound,,bitter
+mol_72276,(-)-Epicatechin,Molecule,Compound,,bitter
+mol_62131,Furfuryl methyl disulfide,Molecule,Compound,,roasted@sulfury@fishy@coffee@meaty@alliaceous@smoke
+mol_8785,Benzyl Acetate,Molecule,Compound,,apple@bitter@apricot@plum@jasmine@boiled vegetable@cherry@sweet@floral@fresh@jasmin@fruity
+mol_5352905,"4-Propenyl-2,6-dimethoxyphenol",Molecule,Compound,,sweet@spicy
+mol_5281,stearic acid,Molecule,Compound,,fatty@odorless@mild
+mol_8180,Undecanoic Acid,Molecule,Compound,,oil@coconut@waxy@fatty@creamy@cheese
+mol_62453,4-Vinylphenol,Molecule,Compound,,medical@chemical@almond shell@sweet@phenolic
+mol_11622,2-Tridecanone,Molecule,Compound,,coconut@herbal@milky@waxy@fatty@earthy@dairy@nutty
+mol_5370602,5-Methyl-2-phenyl-2-hexenal,Molecule,Compound,,chocolate@bitter@butyric@cocoa@sweet@fruity@aldehydic@nut skin@green
+mol_12748,4-Methylthiazole,Molecule,Compound,,vegetable@tomato@nutty@roasted meat@green
+mol_7151,Methyl Nicotinate,Molecule,Compound,,tobacco@herbal@warm
+mol_5282726,4-Decenoic acid,Molecule,Compound,,
+mol_7144,2-Methoxy-4-Methylphenol,Molecule,Compound,,phenolic@clove@leather@smoky@bacon@medical@mesquite@carnation@medicinal@bitter@vanilla@spice
+mol_5321950,Tiglic aldehyde,Molecule,Compound,,ethereal@anisic@fruit@pungent@fruity@nutty@green
+mol_5284507,Nerolidol,Molecule,Compound,,citrus@wax@waxy@floral@woody@wood@flower@green
+mol_9256,Thiazole,Molecule,Compound,,nutty@pyridine@meaty
+mol_8091,Methyl octanoate,Molecule,Compound,,orange@vegetable@herbal@waxy@sweet@aldehydic@green
+mol_135,4-Hydroxybenzoic Acid,Molecule,Compound,,nutty@phenolic
+mol_5283316,(E)-Hept-2-enal,Molecule,Compound,,soap@vegetable@fat@fresh@fatty@pungent@almond@green
+mol_61712,4-Ethylsyringol,Molecule,Compound,,
+mol_15606,Methyl Nonanoate,Molecule,Compound,,coconut@wine@waxy@sweet@fruity@tropical@pear
+mol_445639,oleic acid,Molecule,Compound,,lard@fat@waxy@fatty@fried@faint
+mol_7469,4'-Hydroxyacetophenone,Molecule,Compound,,mild@sweet@balsam@hawthorn@mimosa
+mol_17100,alpha-TERPINEOL,Molecule,Compound,,
+mol_643820,nerol,Molecule,Compound,,neroli@natural@citrus@sweet@magnolia@bitter
+mol_5284421,Methyl Linoleate,Molecule,Compound,,
+mol_31249,Diethyl Succinate,Molecule,Compound,,peach@chocolate@apple@apricot@mild@wine@grape@musty@fruit@fruity@cranberry@pear@ylang@cooked
+mol_5367531,"(2E,4E)-Undeca-2,4-dienal",Molecule,Compound,,caramellic@spicy
+mol_7795,Isoamyl butyrate,Molecule,Compound,,hop_oil@apricot@whiskey@banana@tropica@papaya@melon@fruity@pear@green
+mol_20083,Octan-2-ol,Molecule,Compound,,fat@herbal@fresh@earthy@woody@mushroom@spicy@green
+mol_10558,Isobutyl mercaptan,Molecule,Compound,,mustard@vegetable@cooked
+mol_16617,Isopentyl hexanoate,Molecule,Compound,,apple@pineapple@banana@fruity@green
+mol_222656,L-Malic acid,Molecule,Compound,,odorless
+mol_5283349,"(2E,4E)-deca-2,4-dienal",Molecule,Compound,,citrus@orange@nut@wax@meat@fat@fresh@fatty@oily@cucumber@sweet@melon@pumpkin@fried@green
+mol_7799,Ethyl Octanoate,Molecule,Compound,,apricot@fat@wine@waxy@banana@brandy@fruit@sweet@fruity@pear
+mol_61030,Octyl butyrate,Molecule,Compound,,jasmin@waxy@fresh@oily@earthy@creamy@fruity@natural@green
+mol_12613,Isoamyl Isovalerate,Molecule,Compound,,apple@jammy@ripe@sweet@fruity@tropical@mango@green
+mol_7193,Isopentyl benzoate,Molecule,Compound,,sweet@waxy@balsamic@green
+mol_8025,Ethyl Formate,Molecule,Compound,,alcohol@rose@pungent@cognac@green@ethereal@bitter
+mol_17525,Hexyl Butyrate,Molecule,Compound,,apple@apple peel@waxy@sweet@fruity@soapy@green
+mol_16821,gamma-Dodecalactone,Molecule,Compound,,peach@fatty@musty@fruit@sweet@fruity@metallic@flower
+mol_8052,Isopentyl formate,Molecule,Compound,,blackcurrant@ethereal@vinous@green@earthy@fruit@plum@dry
+mol_264,butyric acid,Molecule,Compound,,butter@sweat@acetic@sharp@rancid@fruit@cheese
+mol_753,glycerol,Molecule,Compound,,odorless@sweet
+mol_5362583,Ethyl trans-4-decenoate,Molecule,Compound,,cognac@fruity@waxy@green
+mol_639665,Xanthohumol,Molecule,Compound,,bitter
+mol_3314,eugenol,Molecule,Compound,,clove@sweet@woody@honey@spicy@cinnamon
+mol_8129,1-Heptanol,Molecule,Compound,,leafy@coconut@herbal@peony@strawberry@chemical@musty@sweet@woody@violet@green
+mol_7945,Ethyl Isovalerate,Molecule,Compound,,apple@pineapple@tutti frutti@fruit@sweet@fruity
+mol_10976,2-Heptanol,Molecule,Compound,,lemon@mushroom@sweet@floral@green@herbal@fresh@grass@bitter@fruity
+mol_643139,3-Hexenal,Molecule,Compound,,leafy@apple@stem@tomato@melon@fruity@natural@green
+mol_7655,Phenethyl isobutyrate,Molecule,Compound,,peach@rose@pastry@tea@floral@bitter@fruity
+mol_7707,3-Phenylpropanal,Molecule,Compound,,chocolate@cortex@clove@foliage@strawberry@fresh@green@honey@balsam@leaf@hyacinth@storax@cinnamon
+mol_8842,Citronellol,Molecule,Compound,,waxy@bitter@citrus@rose@leather@geranium@floral@rose bud
+mol_75515,S-Methyl hexanethioate,Molecule,Compound,,ethereal@tropical@fruity@green
+mol_18698,Delta-Nonalactone,Molecule,Compound,,coconut@coumarin@milky@creamy@sweet
+mol_61592,Ethyl 3-(methylthio)propionate,Molecule,Compound,,pineapple@tomato@sulfury@ripe@fruity@pulpy@metallic
+mol_61386,Isoamyl laurate,Molecule,Compound,,peach@wine@brandy@waxy@oily@fatty@rum@beer
+mol_12813,gamma-Decalactone,Molecule,Compound,,peach@coconut@caramel@fat@waxy@fresh@oily@fatty@sweet@fruity@strong@buttery
+mol_1491,"2,4-dihydroxybenzoic acid",Molecule,Compound,,phenolic@mild
+mol_7742,gamma-Heptalactone,Molecule,Compound,,coconut@caramel@nut@fat@hay@fruit@sweet@nutty@tonka
+mol_7762,Ethyl Butyrate,Molecule,Compound,,apple@pineapple@banana@fruit@fruity@juicy@cognac
+mol_445154,resveratrol,Molecule,Compound,,bitter
+mol_7915,Isopropyl Acetate,Molecule,Compound,,ethereal@chemical@banana@sweet@fruity
+mol_7848,1-Propanethiol,Molecule,Compound,,cabbage@onion@sweet@gassy@natural
+mol_8792,Phenylethyl isovalerate,Molecule,Compound,,rose@peach@apricot@sweet@floral@bitter@fruity
+mol_24115,Acetyl isobutyryl,Molecule,Compound,,fatty@sweet@creamy@fruity@buttery
+mol_7460,Alpha-Phellandrene,Molecule,Compound,,mint@citrus@peppery@spice@herbal@turpentine@woody@terpene@green
+mol_529496,2-Heptyl butanoate,Molecule,Compound,,vegetable@fruity@green
+mol_5282708,trans-3-Hexenoic acid,Molecule,Compound,,
+mol_19707,"2,3-Hexanedione",Molecule,Compound,,butter@caramel@oily@fatty@sweet@creamy@fruity@phenolic@dry
+mol_5362622,Ethyl 3-Hexenoate,Molecule,Compound,,
+mol_8159,Heptyl acetate,Molecule,Compound,,apricot@fresh@ripe@fruit@woody@rum@pear@green
+mol_8432,1-Phenylethyl propionate,Molecule,Compound,,gardenia@rose@fresh@floral@sweet@weedy@green
+mol_8169,Heptyl formate,Molecule,Compound,,apple@herbal@waxy@floral@cucumber@plum@green
+mol_62484,3-Hydroxy-2-Pentanone,Molecule,Compound,,truffle@herbal@herb
+mol_1001,Phenethylamine,Molecule,Compound,,ammoniacal@fishy
+mol_73750,S-Methyl thioacetate,Molecule,Compound,,sulfurous@cabbage@vegetable@egg@dairy@cheese
+mol_636687,"2,6-Nonadienal",Molecule,Compound,,citrus@fresh@green@melon@cucumber
+mol_8186,Undecanal,Molecule,Compound,,oil@laundry@citrus@waxy@fresh@floral@fatty@sweet@pungent@aldehydic@soapy@green
+mol_10886,Pentyl Hexanoate,Molecule,Compound,,apple@pineapple@fatty@estery@sweet@fruity@pear@green
+mol_7797,Ethyl Heptanoate,Molecule,Compound,,pineapple@wine@fruit@plum@fruity@melon@rum@cognac
+mol_8655,Syringaldehyde,Molecule,Compound,,mild@sweet@woody@tonka@plastic
+mol_8175,Decanal,Molecule,Compound,,citrus@soap@orange peel@tallow@waxy@floral@sweet@aldehydic
+mol_6998,Salicylaldehyde,Molecule,Compound,,cooling@medical@wintergreen@spicy@cinnamon
+mol_16255,Isopentyl octanoate,Molecule,Compound,,coconut@pineapple@oily@sweet@fruity@soapy@green
+mol_61384,2-Phenylethyl hexanoate,Molecule,Compound,,pineapple@sweaty@waxy@banana@floral@woody@sweet@honey@green
+mol_7800,Ethyl dodecanoate,Molecule,Compound,,waxy@floral@sweet@clean@leaf@soapy
+mol_8007,Butylamine,Molecule,Compound,,ammonia@fishy
+mol_62465,4-Ethyl-2-methoxyphenol,Molecule,Compound,,spice@smoky@clove@bacon@spicy@phenolic
+mol_7658,Phenethyl butyrate,Molecule,Compound,,yeast@strawberry@floral@musty@sweet
+mol_31283,Ethyl tetradecanoate,Molecule,Compound,,ether@waxy@sweet@soapy@orris@violet
+mol_5281168,trans-2-Hexenal,Molecule,Compound,,leafy@apple@cheesy@vegetable@fat@banana@rancid@fatty@sweet@plum@fruity@aldehydic@almond@green
+mol_8193,1-Dodecanol,Molecule,Compound,,coconut@wax@fat@waxy@fatty@earthy@honey@soapy
+mol_7775,Isobutyl hexanoate,Molecule,Compound,,peach@pineapple@sweet@fruity@tropical@green
+mol_679,dimethyl sulfoxide,Molecule,Compound,,fatty@mushroom@cheesy@garlic@bitter@oily
+mol_21057,1-Hepten-3-Ol,Molecule,Compound,,acrylate@tomato@oily@metallic@spicy@green
+mol_9609,Diethyl sulfide,Molecule,Compound,,ethereal@sulfurous
+mol_31291,Tetradecanal,Molecule,Compound,,citrus peel@incense@amber@wax@waxy@fatty@musk@flower@dry
+mol_229888,2-Phenylethyl octanoate,Molecule,Compound,,waxy@cocoa@sweet@fruity@green
+mol_146586,Prenylthiol,Molecule,Compound,,sulfurous@leek@onion@amine@smoke
+mol_8051,2-Heptanone,Molecule,Compound,,coconut@soap@herbal@sweet@woody@fruity@spicy@cinnamon
+mol_88290,19872-52-7,Molecule,Compound,,box tree@sulfurous@blackcurrant@cat-urine@meaty
+mol_5280343,quercetin,Molecule,Compound,,bitter
+mol_16872,Hexyl isobutyrate,Molecule,Compound,,apple@berry@wine@grape@ripe@sweet@fruity@pear@green
+mol_7772,Isoamyl propionate,Molecule,Compound,,tomato@ripe@sweet@fruity@tropical@fruit@pineapple@bitter@banana
+mol_9017,Citronellyl acetate,Molecule,Compound,,lemon@citrus@rose@floral@fruit@woody@fruity@tropical@dust@green
+mol_342,m-cresol,Molecule,Compound,,medical@leather@woody@fecal@phenolic@medicinal@plastic
+mol_520108,2-Acetylthiazole,Molecule,Compound,,sulfur@roast@chocolate@hazelnut@nut@nutty@popcorn@roasted peanuts
+mol_61171,S-Ethyl ethanethioate,Molecule,Compound,,garlic@onion@sulfury@coffee@fruity@meaty
+mol_85519,3-(Methylthio)propyl acetate,Molecule,Compound,,fatty@ester
+mol_5463238,2-Hepten-4-One,Molecule,Compound,,ethereal
+mol_58,2-oxobutanoic acid,Molecule,Compound,,brown@caramel@lactonic@sweet@creamy
+mol_8174,1-Decanol,Molecule,Compound,,orange@rose@fat@waxy@fatty@floral@sweet@clean@watery
+mol_12367,2-Nonanol,Molecule,Compound,,citrus@orange@waxy@cucumber@creamy@fruity@cheese@green
+mol_964,3-Hydroxypyruvic acid,Molecule,Compound,,sour@cabbage@radish
+mol_1549018,cis-Jasmone,Molecule,Compound,,jasmine@jasmin@herbal@floral@woody@celery@spicy
+mol_10925,Isoamyl mercaptan,Molecule,Compound,,glue@onion
+mol_7342,Ethyl Isobutyrate,Molecule,Compound,,rubber@alcoholic@ethereal@strawberry@sweet@fusel@fruity@rummy
+mol_569214,1-Phenylethyl isobutyrate,Molecule,Compound,,jasmin@tropical@fruity@mango@green
+mol_519786,Isopentyl isobutyrate,Molecule,Compound,,pineapple@apricot@waxy@banana@fruity@green
+mol_7222,Benzothiazole,Molecule,Compound,,rubber@vegetable@gasoline@sulfury@meat@rubbery@coffee@nutty@cooked
+mol_513197,Isoxanthohumol,Molecule,Compound,,bitter
+mol_14505,2-Acetylfuran,Molecule,Compound,,caramel@tobacco@balsamic@potato@coffee@sweet@cocoa@peanut@balsam@almond@beef
+mol_7302,gamma-Butyrolactone,Molecule,Compound,,caramel@oily@fatty@sweet@creamy
+mol_7646,Benzyl isobutyrate,Molecule,Compound,,jasmine@jasmin@rose@oily@sweet@fruity@tropical
+mol_5054,resorcinol,Molecule,Compound,,musty@creamy@hawthorn@nutty@phenolic
+mol_31253,Myrcene,Molecule,Compound,,peppery@spice@balsamic@must@balsam@terpene@spicy@plastic
+mol_8918,Nonyl Acetate,Molecule,Compound,,waxy@gardenia@soapy@tropical@fruit@green@clean@sweet@bitter@fruity
+mol_61048,Isobutyl benzoate,Molecule,Compound,,powdery@musty@sweet@fruity@balsam
+mol_61664,13679-85-1,Molecule,Compound,,sulfur@cabbage@berry@must@onion@fruity@others
+mol_14514,2-Acetyl-5-Methylfuran,Molecule,Compound,,coconut@coumarin@milky@musty@hay@strong@nutty
+mol_31225,2-Phenylethyl propionate,Molecule,Compound,,red rose@floral@fruity@balsam@honey@styrax
+mol_61743,9-Decenoic acid,Molecule,Compound,,waxy@fatty@fruity@soapy@green
+mol_7749,Ethyl Propionate,Molecule,Compound,,pineapple@grape@fruit@sweet@rum@fruity@juicy
+mol_15406,Fenchol,Molecule,Compound,,dry@lemon@borneol@sweet@pine@camphor@woody@bitter
+mol_240925,"2,6-Dimethoxy-4-methylphenol",Molecule,Compound,,caramel@spice@woody@root@phenolic@eugenol@medicinal@smoke
+mol_5319754,2-Methyl-2-Pentenal,Molecule,Compound,,
+mol_31242,4-Ethylphenol,Molecule,Compound,,smoke@castoreum@spice@alcohol@guaiacol@phenol@medicinal@phenolic
+mol_6086514,Geranyl isobutyrate,Molecule,Compound,,peach@apricot@rose@floral@sweet@fruity@green
+mol_638122,2-Pentenoic Acid,Molecule,Compound,,
+mol_442428,naringin,Molecule,Compound,,bitter
+mol_10823,3-Ethylpyridine,Molecule,Compound,,caramel@citrus@tobacco@wine_like@smoky@vegetable@leather@oakmoss@fatty@floral@musty@woody@earthy@fruity@peanut@herbaceous@nutty@meaty@spicy@green
+mol_14228,Hexyl octanoate,Molecule,Compound,,oil@apple@berry@waxy@ester@fruity@herb@green
+mol_62835,28664-35-9,Molecule,Compound,,maple@caramel@cotton candy@tobacco@spice@burnt@smoky@fennel@coffee@sugar@extremely sweet@celery@strong@seedy
+mol_522676,Isoamyl nonanoate,Molecule,Compound,,oily@floral@fruity@apricot
+mol_65285,S-Methyl 2-methylbutanethioate,Molecule,Compound,,
+mol_7147,1-Phenyl-1-propanol,Molecule,Compound,,floral@sweet@balsam
+mol_31284,Methyl tetradecanoate,Molecule,Compound,,fatty@orris@waxy@petal
+mol_6354,Oxirane,Molecule,Compound,,
+mol_20653,2-Methylhexanoic Acid,Molecule,Compound,,lard@oily@fatty@fruity@cheese
+mol_5364399,Ethyl 2-octenoate,Molecule,Compound,,oil@must@waxy@fruit@pungent@fruity@tropical@green
+mol_8073,Propyl Formate,Molecule,Compound,,rum@sweet@green@berry@ethereal@bitter@fruity
+mol_263,1-butanol,Molecule,Compound,,oil@vanilla@fruit@fusel@sweet@balsam@medicine@medicinal
+mol_61814,"2,4-Dimethylbenzaldehyde",Molecule,Compound,,spice@vanilla@naphthyl@cherry@almond
+mol_1136,4-Methyl-5-Thiazoleethanol,Molecule,Compound,,sulfur@cooked beef juice@fatty
+mol_326,4-isopropylbenzaldehyde,Molecule,Compound,,spicy@acid@herbal@sharp@oily@cumin@green
+mol_11508,3-Methyl-1-Pentanol,Molecule,Compound,,wine@fusel@cocoa@fruity@cognac@green
+mol_11902,Methyl 2-furoate,Molecule,Compound,,tobacco@fungal@sweet@fruity@mushroom
+mol_637758,Ethyl Cinnamate,Molecule,Compound,,
+mol_5364231,cis-3-Hexenyl lactate,Molecule,Compound,,leafy@waxy@sweet@melon@tropical@leaf@fruity@violet@green
+mol_31265,Ethyl caproate,Molecule,Compound,,pineapple@apple peel@waxy@banana@fruit@sweet@fruity@green
+mol_7501,Styrene,Molecule,Compound,,balsamic@gasoline@floral@sweet@balsam@plastic
+mol_10885,Isobutyl butyrate,Molecule,Compound,,apple@berry@pineapple@sweet@rum@fruity
+mol_7165,Ethyl Benzoate,Molecule,Compound,,dry@celery@wintergreen@grape@cherry@fruity@sweet@plum@anise@musty@camomile@balsam@strawberry@fruit@minty@berry@cranberry@raspberry@bitter@banana@flower
+mol_7761,Diethyl Malonate,Molecule,Compound,,apple@sweet@fruity@green
+mol_9895,beta-Cyclocitral,Molecule,Compound,,mint@saffron@tobacco@herbal@damascone@sweet@tropical@clean@fruity@rose oxide@minty
+mol_8748,Beta-Terpineol,Molecule,Compound,,must@earthy@pungent@woody
+mol_638014,Beta-Ionone,Molecule,Compound,,violet@orange@powdery@jam@seaweed@floral@woody@orris@raspberry@flower@dry
+mol_83036,13002-09-0,Molecule,Compound,,alcoholic@fermented@ethereal@fruity@green
+mol_5281167,(Z)-Hex-3-en-1-ol,Molecule,Compound,,leafy@grass@foliage@vegetable@herbal@fresh@cut grass@oily@green
+mol_5364778,Ethyl hex-2-enoate,Molecule,Compound,,vegetable@sweet@rum@fruity@juicy@green
+mol_177,acetaldehyde,Molecule,Compound,,ethereal@ether@whiskey@pungent@fruity@aldehydic
+mol_110664,Cycloionone,Molecule,Compound,,
+mol_170833,Isopulegol,Molecule,Compound,,cooling@minty@woody@medicinal
+mol_11527,3-Octanol,Molecule,Compound,,citrus@nut@moss@herbal@earthy@woody@melon@minty@mushroom@spicy
+mol_12041,Ethyl Pyruvate,Molecule,Compound,,
+mol_7957,"2,6-Dimethyl-4-heptanol",Molecule,Compound,,fermented@mild@ethereal@fresh@yeasty
+mol_61275,Nerol oxide,Molecule,Compound,,oil@diphenyl oxide@cortex@herbal@narcissus@celery@weedy@flower@green
+mol_24020,Ethyl 2-methylbutyrate,Molecule,Compound,,apple@sharp@sweet@plum@fruity@green
+mol_24516,Isobutyl heptanoate,Molecule,Compound,,herbal@fruity@green
+mol_5324489,cis-2-Hexen-1-ol,Molecule,Compound,,
+mol_7409,1-Phenylethanol,Molecule,Compound,,acetophenone@gardenia@fresh@sweet@hyacinth
+mol_7590,Ethyl Phenylacetate,Molecule,Compound,,grapefruit@balsam@rose@anise@chocolate@honey@melon@fruit@sweet@floral@raspberry@bitter@cocoa
+mol_61665,13679-86-2,Molecule,Compound,,spice@herbal@rosemary@minty@phenolic@green
+mol_12729,Ethyl 10-Undecenoate,Molecule,Compound,,waxy@musty@creamy@clean@fruity@soapy@cognac
+mol_61293,Ethyl 3-hydroxyhexanoate,Molecule,Compound,,citrus@pineapple@smoky@grape@fresh@fruity
+mol_8048,Ethyl Decanoate,Molecule,Compound,,apple@brandy@waxy@grape@oily@sweet@fruity@pear
+mol_8122,Ethyl Stearate,Molecule,Compound,,waxy@mild
+mol_11520,3-Heptanol,Molecule,Compound,,herbal@powerful@bitter@herb
+mol_12178,3-Hexanol,Molecule,Compound,,alcoholic@alcohol@ether@medicinal
+mol_5364941,trans-2-Nonen-1-ol,Molecule,Compound,,violet@melon@waxy@green
+mol_8139,Methyl Dodecanoate,Molecule,Compound,,coconut@fat@waxy@creamy@soapy@mushroom
+mol_12293,Propyl Hexanoate,Molecule,Compound,,pineapple@fruit@sweet@fruity@tropical@juicy@green
+mol_8738,Butyl Lactate,Molecule,Compound,,fermented@waxy@creamy@fruity@mushroom
+mol_10362,Carvomenthone,Molecule,Compound,,minty@spearmint@herbal
+mol_1550470,Ethyl Sorbate,Molecule,Compound,,
+mol_17739,2-Methoxy-4-Propylphenol,Molecule,Compound,,powdery@allspice@clove@pepper@sharp@fishy@phenol@sweet@anise@balsam@soapy@spicy@phenolic
+mol_8500,4'-Methylacetophenone,Molecule,Compound,,hawthorne@acetophenone@coumarin@sweet@bitter almond@hawthorn@cherry@mimosa
+mol_7043,"1,2-Dimethoxybenzene",Molecule,Compound,,vanilla@musty@creamy@sweet@phenolic
+mol_7765,Acetal,Molecule,Compound,,cream@nut@tart@ether@vegetable@earthy@fruit@sweet@honey@green
+mol_246728,3-Octanone,Molecule,Compound,,butter@herbal@resin@fresh@mushroom@sweet@lavender@herb
+mol_10795,"1,1-Dimethoxyethane",Molecule,Compound,,alcohol@ether@sharp@new mown hay@sweet@green
+mol_7720,2-Ethylhexan-1-ol,Molecule,Compound,,citrus@rose@fresh@floral@oily@sweet@green
+mol_14529,2-(4-methylphenyl)propan-2-ol,Molecule,Compound,,citrus@coumarin@must@floral@sweet@fruity@cherry@camphor
+mol_1549778,Geranylacetone,Molecule,Compound,,magnolia@rose@fresh@floral@aldehydic@fruity@leaf@green
+mol_98497,Campholenic aldehyde,Molecule,Compound,,leafy@amber@herbal@woody@green
+mol_4133,methyl salicylate,Molecule,Compound,,mint@wintergreen@peppermint
+mol_102667,Pinocarveol,Molecule,Compound,,herbal@woody@balsam@pine@camphor
+mol_5318599,trans-2-Octen-1-Ol,Molecule,Compound,,citrus@soap@green@plastic
+mol_520326,3-Methylbutyl 2-methylbutanoate,Molecule,Compound,,citrus@apple@sweet@blueberry@fruity@cherry
+mol_15448,2-Undecanol,Molecule,Compound,,waxy@cotton@fresh@sarsaparilla@clean cloth
+mol_11468,1-Terpineol,Molecule,Compound,,must@woody@musty@dry
+mol_12529,Pentyl formate,Molecule,Compound,,ethereal@powerful@earthy@unripe banana@fruity@green
+mol_24197,Diethyl Malate,Molecule,Compound,,
+mol_62900,Whiskey lactone,Molecule,Compound,,coconut@burnt@coumarin@toasted@celery@nutty@tonka
+mol_61586,4-(Ethoxymethyl)-2-methoxyphenol,Molecule,Compound,,alcoholic@chocolate@vanilla@smoky@sweet@rum@creamy@nutmeg@spicy
+mol_8167,Decyl Acetate,Molecule,Compound,,oil@citrus@orange@pineapple@rose@waxy@fresh@clean@laundered cloths@soapy
+mol_6321405,Isoborneol,Molecule,Compound,,must@herbal@woody@balsam@camphor
+mol_10582,Myrtenol,Molecule,Compound,,mint@medical@woody@sweet@balsam@pine
+mol_7559,Methyl Phenylacetate,Molecule,Compound,,spice@waxy@floral@sweet@honey@almond
+mol_5282108,Alpha-Ionone,Molecule,Compound,,floral@sweet@woody@tropical@fruity@wood@orris@raspberry@violet
+mol_15654,4-Methyl-5-Vinylthiazole,Molecule,Compound,,vegetable@musty@cocoa@root@nutty
+mol_325,4-isopropylbenzyl alcohol,Molecule,Compound,,spicy@herb@herbal@leather@caraway@strong@wood@cumin
+mol_62374,1125-21-9,Molecule,Compound,,tobacco@musty@woody@sweet@leaf@tea
+mol_12508,Isopropyl Propionate,Molecule,Compound,,banana@sweet@ether@pineapple@bitter@fruity
+mol_5463485,"2,4-Decadienoic acid methyl ester",Molecule,Compound,,
+mol_31272,Butyl acetate,Molecule,Compound,,solvent@ethereal@banana@fruity@pear
+mol_5362592,"Propyl 2,4-decadienoate",Molecule,Compound,,fatty@pear@melon@green
+mol_5463904,Ethyl trans-2-decenoate,Molecule,Compound,,apple@waxy@fruity@pear@green
+mol_5281162,3025-30-7,Molecule,Compound,,apple@waxy@creamy@sweet@fruity@tropical@pear@green
+mol_11124,Methyl Propionate,Molecule,Compound,,harsh@apple@strawberry@fresh@rum@fruity
+mol_637520,Methyl cinnamate,Molecule,Compound,,balsam@sweet@cherry@strawberry
+mol_8184,1-Undecanol,Molecule,Compound,,citrus@clean clothes@rose@waxy@fresh@mandarin@floral@soapy
+mol_16237,Ethyl 3-phenylpropionate,Molecule,Compound,,rose@rum@fruity@honey@hyacinth@flower
+mol_8042,Isopropyl Myristate,Molecule,Compound,,oily@fatty@faint@cinnamon
+mol_8365,Ethyl salicylate,Molecule,Compound,,mint@floral@wintergreen@sweet@balsam@minty@spicy
+mol_7802,3-Heptanone,Molecule,Compound,,fatty@powerful@fruity@green
+mol_12257,Isopropyl Formate,Molecule,Compound,,ethereal@cocoa@tropical@solvent
+mol_5366038,"2-Butenoic acid, hexyl ester",Molecule,Compound,,
+mol_5363817,alpha-Ionol,Molecule,Compound,,ionone@floral@sweet@woody@tropical@violet
+mol_1119,sulfur dioxide,Molecule,Compound,,bitter
+mol_77932,Diisopropyl disulfide,Molecule,Compound,,cabbage@sulfurous@onion@alliaceous@meaty
+mol_6654,Alpha-Pinene,Molecule,Compound,,harsh@turpentine@minty@fresh@earthy@sweet@woody@terpene@pine@camphor
+mol_8294,Linalyl Acetate,Molecule,Compound,,citrus@fruit@sweet@woody@bergamot@lavender@green
+mol_14896,Beta-Pinene,Molecule,Compound,,resinous@resin@turpentine@green@hay@woody@pine@dry
+mol_22873,Hexyl Hexanoate,Molecule,Compound,,peach@vegetable@herbal@apple peel@fresh@cut grass@fruity
+mol_12810,Delta-Decalactone,Molecule,Compound,,peach@butter@coconut@apricot@fresh@oily@creamy@plum@sweet@fruity@dairy
+mol_62572,Ethyl 3-hydroxybutyrate,Molecule,Compound,,marshmallow@apple skin@grape@tropical@fruity@green
+mol_11335,"2,6-Dimethylphenol",Molecule,Compound,,rooty@coffee@sweet@medicinal@phenolic
+mol_12230,Ethyl methyl sulfide,Molecule,Compound,,sulfur@garlic@vegetable@sulfury@fatty@earthy@woody@nutty@wine_like@meaty@spicy@citrus@sulfurous@coffee@herbaceous@green@cabbage@pyridine@tomato@fishy@floral@fruity
+mol_1549521,3-(2-Furyl)acrolein,Molecule,Compound,,
+mol_7938,"2,6-Dimethylpyrazine",Molecule,Compound,,roast beef@roasted nuts@coffee@cocoa@roasted nut
+mol_8858,Mesityl Oxide,Molecule,Compound,,acrylic@vegetable@chemical@earthy@sweet@pungent
+mol_61400,"3,4-Dimethoxystyrene",Molecule,Compound,,cortex@floral@fruity@weedy@green
+mol_7770,Propyl butyrate,Molecule,Compound,,solvent@pineapple@apricot@sweaty@rancid@sweet@fruity
+mol_429065,Ethyl Crotonate,Molecule,Compound,,
+mol_12580,4-Propylphenol,Molecule,Compound,,medicinal@phenolic
+mol_60983,"2,3-Heptanedione",Molecule,Compound,,oily@butter@cheese
+mol_7462,Alpha-Terpinene,Molecule,Compound,,lemon@citrus@terpene@medicinal@herbal@woody@bitter@camphoraceous
+mol_16666,l-Menthol,Molecule,Compound,,cooling@tobacco@mentholic@peppermint@camphoraceous@minty
+mol_7803,Propyl Propionate,Molecule,Compound,,sweet@pungent@chemical@pineapple@sharp@bitter@fruity
+mol_10895,Isobutyl propionate,Molecule,Compound,,banana@tutti frutti@sweet@fruity@green@bitter@ether
+mol_2879,P-Cresol,Molecule,Compound,,smoke@animal@narcissus@phenol@mimosa@medicine@medicinal@phenolic
+mol_7341,2-Methylpentanoic acid,Molecule,Compound,,sour@cheese
+mol_335,o-cresol,Molecule,Compound,,phenol@musty@medicinal@phenolic
+mol_6874,Isoamyl salicylate,Molecule,Compound,,wintergreen@tobacco@metallic@floral@soapy@herbal@woody@bitter@orchid
+mol_735940,623-15-4,Molecule,Compound,,
+mol_61450,Ethyl 3-(2-furyl)propionate,Molecule,Compound,,pineapple@sweet@fruity@balsam
+mol_31226,3-Phenylpropyl acetate,Molecule,Compound,,spicy@sweet@balsam@storax@cinnamon@bitter
+mol_62092,p-Tolyl isovalerate,Molecule,Compound,,tobacco@herbal@animal@sweet
+mol_12266,"2,5-Dimethylfuran",Molecule,Compound,,roast@ethereal@bacon@chemical@gravy@beef@meaty
+mol_18686,Ethyl cyclohexanecarboxylate,Molecule,Compound,,winey@fruit@fruity@cheese
+mol_10882,Ethyl pentanoate,Molecule,Compound,,yeast@apple@pineapple@fruit@sweet@fruity@tropical@green
+mol_7755,3-Methylvaleric acid,Molecule,Compound,,cheesy@sweaty@acidic@sharp@animal@fruity@green
+mol_229377,Propyl heptanoate,Molecule,Compound,,apple@pineapple@wine@grape@ripe@strawberry@sweet@fruity@pear@green
+mol_12777,delta-Octanolactone,Molecule,Compound,,peach@coconut@fatty@sweet@tropical@dairy@tonka
+mol_7095,Biphenyl,Molecule,Compound,,geranium@rose@pungent@green
+mol_60979,Ethyl 4-methoxybenzoate,Molecule,Compound,,aniseed@anise@fruity@balsam@tarragon
+mol_6549,Linalool,Molecule,Compound,,lemon@citrus@orange@floral@sweet@woody@blueberry@bois de rose@lavender@flower@green
+mol_31234,3-Phenylpropan-1-ol,Molecule,Compound,,mignonette@cinnamyl@fruit@sweet@anise@balsam@hyacinth@spicy@cinnamon
+mol_62445,2-Methylbutyl isovalerate,Molecule,Compound,,apple@herbal@green@earthy@fruity@soapy@cheese
+mol_61137,Butyl pentanoate,Molecule,Compound,,apple@pineapple@sweet@fruity@tropical@raspberry@green
+mol_7351,Isobutyl isobutyrate,Molecule,Compound,,tropical@pineapple@grape skin
+mol_7728,5-Ethyl-2-methylpyridine,Molecule,Compound,,raw@roasted@potato@earthy@strong@nutty
+mol_61015,Butyl laurate,Molecule,Compound,,oil@waxy@oily@fruity@peanut@soapy
+mol_7047,Quinoline,Molecule,Compound,,rubber@tobacco@medical@musty@earthy
+mol_7059,6-Methylquinoline,Molecule,Compound,,tobacco@castoreum@leather@fecal@civet@tonka
+mol_6943,2-Isopropylphenol,Molecule,Compound,,phenolic@medicinal@creosote
+mol_61185,Amyl octanoate,Molecule,Compound,,orris@sweet@wine
+mol_7267,"2,5-Dimethylphenol",Molecule,Compound,,bacon@sweet@naphthyl@phenolic@smoke
+mol_5365069,53398-85-9,Molecule,Compound,,apple@fresh@sweet@fruity@pear@herb@green
+mol_8375,2'-Hydroxyacetophenone,Molecule,Compound,,tobacco@hawthorne@herbal@sweet@honey@hawthorn@phenolic
+mol_16220110,cis-3-Hexenyl crotonate,Molecule,Compound,,vegetable@green
+mol_6985,"2',4'-Dimethylacetophenone",Molecule,Compound,,floral@woody@sweet@minty@mimosa
+mol_102550,Lavender lactone,Molecule,Compound,,minty@fruity
+mol_602,Dl-Alanine,Molecule,Compound,,odorless
+mol_5280804,Isoquercitrin,Molecule,Compound,,odorless
+mol_8635,Methyl Anthranilate,Molecule,Compound,,neroli@flower@lemon@honey@strawberry@orange flower@grapefruit@medicinal@grape@bitter@fruity@lime
+mol_6544,Isophorone,Molecule,Compound,,cooling@tobacco@cedarwood@leather@musty@woody@sweet@fruity@camphoraceous@camphor@green
+mol_6440397,caftaric acid,Molecule,Compound,,odorless
+mol_18467,2-Methoxypyrazine,Molecule,Compound,,nutty@sweet@cocoa
+mol_12206,Methyl Valerate,Molecule,Compound,,apple@pineapple@sweet@fruity@nutty@green
+mol_68077,Tangeretin,Molecule,Compound,,bitter
+mol_5275520,Geranic Acid,Molecule,Compound,,lemon@moldy@feet@acidic@dry@woody@weedy@green
+mol_6428929,3-hydroxy-4-phenylbutan-2-one,Molecule,Compound,,creamy@fruity@sweet
+mol_11732,3-Methyl-2-Butanol,Molecule,Compound,,fruity
+mol_5281654,Isorhamnetin,Molecule,Compound,,bitter
+mol_5366264,Hotrienol,Molecule,Compound,,mouldy
+mol_7456,Methyl 4-hydroxybenzoate,Molecule,Compound,,odorless
+mol_61455,Hexyl isovalerate,Molecule,Compound,,apple skin@strawberry@sweet@fruity@unripe fruit@green
+mol_5791138,4-[(Z)-prop-1-enyl]phenol,Molecule,Compound,,
+mol_20861,4-Ethylbenzaldehyde,Molecule,Compound,,sweet@almond@bitter
+mol_61346,1-Octen-3-One,Molecule,Compound,,herbal@earthy@metal@musty@mushroom@dirty
+mol_875,DL-Tartaric acid,Molecule,Compound,,caramellic@very mild
+mol_595928,"4-Methyl-2-phenyl-1,3-dioxolane",Molecule,Compound,,naphthalic@bitter@narcissus@sweet@woody
+mol_5273467,Isopentyl cinnamate,Molecule,Compound,,amber@floral@musty@cocoa@orchid
+mol_226486,"4-Allyl-2,6-dimethoxyphenol",Molecule,Compound,,burnt@roasted@bacon@smoky@sweet@flower@ham@meaty
+mol_2733294,trans-2-Hexenyl acetate,Molecule,Compound,,banana peel@apple skin@privet@fresh@waxy@sweet@green
+mol_521246,3-oxobutan-2-yl acetate,Molecule,Compound,,buttery@sweet@pungent@creamy
+mol_6993580,87-91-2,Molecule,Compound,,
+mol_25611,2-Methyl-3-Heptanone,Molecule,Compound,,leafy@fruity@green
+mol_5372813,Alpha-Methylcinnamaldehyde,Molecule,Compound,,
+mol_4,1-Aminopropan-2-ol,Molecule,Compound,,fishy
+mol_32594,2-Isobutyl-3-Methoxypyrazine,Molecule,Compound,,spice@pepper@green pepper@bell@earth@galbanum@pea@green
+mol_8438,Piperonal,Molecule,Compound,,coconut@heliotrope@powdery@sweet@vanilla@flower@violet@bitter
+mol_11614,Butyl Formate,Molecule,Compound,,brandy@plum@fruity@rum
+mol_7476,4'-Methoxyacetophenone,Molecule,Compound,,butter@anisic@powdery@sweet@balsamic@hawthorn@caramel@acacia@bitter@vanilla
+mol_520098,24168-70-5,Molecule,Compound,,pepper@musty@bell@earth@galbanum@carrot@pea@green
+mol_17898,2-Methoxy-3-Methylpyrazine,Molecule,Compound,,
+mol_61184,Isopropyl butyrate,Molecule,Compound,,pineapple@ether@ripe@fruit@sweet@pungent@fruity@estery
+mol_61325,4077-47-8,Molecule,Compound,,caramel@moldy@potato@grape@sweet@fruity@maple@mildew@mossy@mushroom
+mol_61641,Methyl 3-(methylthio)propionate,Molecule,Compound,,sulfurous@garlic@onion@vegetable@tomato@sweet
+mol_6989,Thymol,Molecule,Compound,,herbal@thyme@camphor@medicinal@phenolic
+mol_7002,1-Methylnaphthalene,Molecule,Compound,,naphthyl@medicinal@chemical@camphor
+mol_249494,"3,7-Dimethyloctane-1,7-diol",Molecule,Compound,,mild@peony@floral@lily@clean@green
+mol_5363229,3-Octen-2-One,Molecule,Compound,,crushed bug@nut@herbal@earthy@hay@sweet@blueberry@mushroom@spicy
+mol_17000,"2,2,6-Trimethylcyclohexanone",Molecule,Compound,,pungent@honey@cistus@labdanum@thujone
+mol_243,benzoic acid,Molecule,Compound,,balsam@urine@faint
+mol_24838,Hexyl 2-methylbutanoate,Molecule,Compound,,apple@waxy@strawberry@fruity@tropical@spicy@green
+mol_229387,Decyl butyrate,Molecule,Compound,,slightly rose@sweet@fruity@waxy
+mol_33166,2-Isopropyl-3-Methoxypyrazine,Molecule,Compound,,earthy@beany@pea@earth
+mol_12180,Methyl butyrate,Molecule,Compound,,apple@pineapple@ether@banana@fruit@sweet@fruity
+mol_5282707,trans-2-Hexenoic acid,Molecule,Compound,,
+mol_27866,Rose oxide,Molecule,Compound,,red rose@fresh@geranium@spicy@green
+mol_106441,2-isopropyl-6-methoxypyrazine,Molecule,Compound,,
+mol_61953,Theaspirane,Molecule,Compound,,tobacco@wet@metallic@herbal@woody@leaf@tea@spicy@green
+mol_5282109,Geranyl formate,Molecule,Compound,,neroli@tea@green@rose@fresh@bitter
+mol_7826,Methyl Heptanoate,Molecule,Compound,,berry@waxy@floral@fruit@sweet@orris@green
+mol_261,butyraldehyde,Molecule,Compound,,bready@chocolate@creamy@pear@vegetable@fatty@earthy@woody@pungent@nutty@wine_like@meaty@spicy@citrus@herbaceous@green@apple@floral@musty@cocoa@fruity@malty
+mol_522514,Linaloyl oxide,Molecule,Compound,,
+mol_11514,Isobutyl Isovalerate,Molecule,Compound,,apple@banana@sweet@fruity@raspberry@green
+mol_70,4-Methyl-2-oxovaleric acid,Molecule,Compound,,fruity
+mol_5363526,Ocimene quintoxide,Molecule,Compound,,
+mol_8499,Methyl 4-Methoxybenzoate,Molecule,Compound,,herbal@sweet@anise@melon@balsam
+mol_1549025,Neryl acetate,Molecule,Compound,,citrus@lime@dewy@rose@floral@fruit@pear@blossom@soapy@grapefruit
+mol_6506,Triethyl Citrate,Molecule,Compound,,odorless@mild@bitter@fruity@wine
+mol_7249,"3,4-Dimethylphenol",Molecule,Compound,,flat@dry
+mol_7520,Thioanisole,Molecule,Compound,,solvent@toluene@woody@spicy
+mol_7363,Furfuryl mercaptan,Molecule,Compound,,roast@chocolate@burnt@sulfurous@roasted@smoky@sulfury@fishy@oily@fatty@coffee
+mol_61260,2-Propionylpyrrole,Molecule,Compound,,roast@popcorn
+mol_6430892,"1-Butanol, 3-mercapto-2-methyl-",Molecule,Compound,,
+mol_62539,"3,4-Hexanedione",Molecule,Compound,,caramel@toasted@buttery@nutty@almond
+mol_61988,2-Acetyl-1-ethylpyrrole,Molecule,Compound,,nutty
+mol_18554,2-Ethylfuran,Molecule,Compound,,earthy@sweet@burnt@malty
+mol_31246,4-Heptanone,Molecule,Compound,,pineapple@strawberry@sweet@fruity@peanut@cognac@cheese
+mol_61661,2-(Methoxymethyl)furan,Molecule,Compound,,coffee@roasted
+mol_104620,"4,5-Dimethyl-2-propyloxazole",Molecule,Compound,,burnt@roasted
+mol_30215,"2,4,5-Trimethyloxazole",Molecule,Compound,,wasabi@roasted@mustard@shellfish@vegetable@nut skin@nutty
+mol_62069,"2-Ethyl-4,5-dimethyloxazole",Molecule,Compound,,vegetable@earthy@creamy@green
+mol_6428802,"6,7-Dihydro-2,3-Dimethyl-5H-Cyclopentapyrazine",Molecule,Compound,,
+mol_61199,698-10-2,Molecule,Compound,,caramel@spice@sweet@fruity@maple
+mol_3017596,"2,5-Dimethyl-4-ethoxy-3(2H)-furanone",Molecule,Compound,,caramellic@brandy@fruity
+mol_3321360,"3-Methylcyclohexane-1,2-dione",Molecule,Compound,,
+mol_77837,"2,5-Dimethylthiazole",Molecule,Compound,,nutty@roasted
+mol_6429333,2-Phenyl-2-Butenal,Molecule,Compound,,cortex@radish@narcissus@sweet@beany@honey@cocoa@nutty
+mol_17016,"2,3,6-Trimethylphenol",Molecule,Compound,,
+mol_36225,"2,5-Diethyl-3-Methylpyrazine",Molecule,Compound,,hazelnut@toasted@meaty
+mol_61527,"3-Acetyl-2,5-dimethylfuran",Molecule,Compound,,leather@earthy@musty@sweet@cocoa@nutty@corn
+mol_65427,5-Ethyl-2-hydroxy-3-methylcyclopent-2-en-1-one,Molecule,Compound,,
+mol_61658,Furfuryl isovalerate,Molecule,Compound,,berry@grape@ripe@plum@fruity
+mol_7148,Propiophenone,Molecule,Compound,,lilac@hawthorn
+mol_14511,3-Methyl-2-Cyclohexen-1-One,Molecule,Compound,,cherry@caramel@nut@phenolic
+mol_7360,Tetrahydrofurfuryl Alcohol,Molecule,Compound,,caramel@warm@cauliflower@vegetable@oily@faint
+mol_102611,6-methyl-2-(oxiran-2-yl)hept-5-en-2-ol,Molecule,Compound,,herbal@floral@earthy@wood@flower@green
+mol_121694,"2,5-Dimethyl-4-ethyloxazole",Molecule,Compound,,burnt@roasted
+mol_61261,2-(Methylthio)phenol,Molecule,Compound,,sulfurous@garlic@onion@egg@meaty
+mol_7708,Benzyl formate,Molecule,Compound,,pineapple@apricot@floral@fruity@cranberry@almond@black tea@spicy
+mol_61240,2-Acetyl-1-methylpyrrole,Molecule,Compound,,earthy
+mol_521300,1-Hydroxybutan-2-one,Molecule,Compound,,butterscotch@malt@musty@coffee@sweet@grain
+mol_2734646,"2,3-Dimethylbenzofuran",Molecule,Compound,,tobacco@smoke@smoky@fennel@chemical@phenolic
+mol_8712,2-Methylbenzenethiol,Molecule,Compound,,rubber@sulfurous@garlic@onion@egg@meaty
+mol_26204,"5-Methylhexane-2,3-dione",Molecule,Compound,,brown@butter@sharp@sweet@creamy@fruity
+mol_26335,2-Methyl-5-Vinylpyrazine,Molecule,Compound,,coffee
+mol_61252,Tetrahydrothiophen-3-one,Molecule,Compound,,butter@garlic@vegetable@clam@buttery@meaty@green
+mol_61166,Furfuryl propionate,Molecule,Compound,,banana@oily@coffee@sweet@fruity@spicy@green
+mol_525358,ethyl methyl trisulfide,Molecule,Compound,,garlic@onion@green
+mol_28905,"2,3-Diethyl-5-Methylpyrazine",Molecule,Compound,,roast@citrus@hazelnut@roasted@wine_like@potato@vegetable@meat@fatty@floral@earthy@woody@musty@fruity@herbaceous@nutty@meaty@spicy@green
+mol_12570,2-Propylphenol,Molecule,Compound,,smoky@medicinal@phenolic
+mol_23642,2-Methoxybenzenethiol,Molecule,Compound,,spicy@sulfurous@powdery@smoked@sweet@sausage@meaty@phenolic
+mol_26333,2-Isobutyl-3-Methylpyrazine,Molecule,Compound,,syrup@sugar@herbal@green
+mol_123388,Ethyl methyl disulfide,Molecule,Compound,,truffle@sulfurous
+mol_34286,2-Methyl-3-furanthiol,Molecule,Compound,,coconut@meat@sulfury@fishy@metallic@meaty
+mol_20499,Difurfuryl Disulfide,Molecule,Compound,,roasted@cabbage@onion@sulfury@coffee@chicken@meaty
+mol_520682,3-Mercapto-3-methyl-1-butanol,Molecule,Compound,,roasted@vegetable@sweet@meat broth@spicy
+mol_7509,Benzyl Mercaptan,Molecule,Compound,,mint@sulfurous@garlic@onion@sharp@coffee@horseradish@alliaceous
+mol_62510,"4,5-Dimethylthiazole",Molecule,Compound,,roast@roasted@boiled shrimp@green@fishy@nutty@smoke
+mol_61670,5-Methylquinoxaline,Molecule,Compound,,burnt@roasted@toasted@coffee@nutty@corn
+mol_11160,Methyl isovalerate,Molecule,Compound,,strong@pineapple@apple@fruity
+mol_87466,2-Propylpyrazine,Molecule,Compound,,nutty@vegetable@green
+mol_61657,2-Methyl-5-(methylthio)furan,Molecule,Compound,,mustard@garlic@onion@sulfury@coffee@horseradish
+mol_2519,caffeine,Molecule,Compound,,odorless@bitter
+mol_61700,2-Isopropyl-5-methylpyrazine,Molecule,Compound,,sweat@earthy@coffee@nutty@green
+mol_10341,2(5H)-Furanone,Molecule,Compound,,buttery
+mol_526487,3-Mercapto-3-methylbutyl formate,Molecule,Compound,,roast@roasted@sweaty@herbal@cat@fruity
+mol_61662,S-Methyl 2-furancarbothioate,Molecule,Compound,,onion@milky@creamy@fried@cooked
+mol_6736,3-Methylindole,Molecule,Compound,,very strong@mothball@animal@fecal@indole@civet
+mol_27440,2-Ethyl-4-Methylthiazole,Molecule,Compound,,nutty@pistachio@green
+mol_61634,13494-07-0,Molecule,Compound,,caramel@sweet@maple
+mol_11363,"1-Phenyl-1,2-Propanedione",Molecule,Compound,,buttery@pepper@honey@plastic
+mol_20534,2-Butylfuran,Molecule,Compound,,mild@wine@sweet@fruity@spicy
+mol_104722,"1-(3,6-dimethylpyrazin-2-yl)ethanone",Molecule,Compound,,hazelnut@popcorn@roasted
+mol_5311110,50-69-1,Molecule,Compound,,
+mol_32093,2-Acetyl-3-Methylpyrazine,Molecule,Compound,,roasted@toasted@vegetable@grain@nutty
+mol_528698,42348-12-9,Molecule,Compound,,sweet@maple
+mol_61656,1-(Methylthio)-2-butanone,Molecule,Compound,,oily@garlic@mushroom@fishy
+mol_61660,S-Furfuryl thioacetate,Molecule,Compound,,roast@burnt@roasted@sulfury@coffee@nutty
+mol_61633,"3,4-Dimethyl-1,2-cyclopentanedione",Molecule,Compound,,caramel@licorice@sweet@anise@sugar@balsam@maple@fenugreek
+mol_62385,1195-32-0,Molecule,Compound,,styrene@citrus@gasoline@clove@guaiacol@pine@spicy@phenolic
+mol_151199,2-(4-Methoxyphenoxy)propanoic acid,Molecule,Compound,,bland
+mol_61659,Difurfuryl sulfide,Molecule,Compound,,powerful@sulfury@earthy@coffee@mushroom@meaty
+mol_10887828,2-Methylthioacetaldehyde,Molecule,Compound,,mustard@sulfurous@garlic@onion@vegetable@potato@nutty
+mol_11449,"Octane-2,3-dione",Molecule,Compound,,dill@buttery@broccoli@cooked
+mol_61653,"2,4,5-Trimethylthiazole",Molecule,Compound,,hazelnut@chocolate@vegetable@musty@coffee@cocoa@earth@nutty
+mol_518937,Furfuryl methyl sulfide,Molecule,Compound,,garlic@onion@vegetable@sulfury@horseradish@pungent
+mol_519732,5-Ethyl-2-methylthiazole,Molecule,Compound,,
+mol_61041,Safranal,Molecule,Compound,,spicy@tobacco@herbal@fresh@sweet@rosemary@metallic@herb@phenolic
+mol_5283321,"trans,trans-2,4-Heptadienal",Molecule,Compound,,hazelnut@cinnamon
+mol_5352876,"3,5-Octadien-2-one",Molecule,Compound,,fat@fatty@fruit@fruity@grassy@mushroom@green
+mol_520440,1-p-Menthen-9-al,Molecule,Compound,,
+mol_6433214,Bovolide,Molecule,Compound,,minty@herbal@spicy
+mol_526624,Bis(2-methyl-3-furyl)disulfide,Molecule,Compound,,roasted@onion@sulfury@scallion@roasted meat@meaty
+mol_31209,122-40-7,Molecule,Compound,,
+mol_5352461,trans-2-Hexenyl butyrate,Molecule,Compound,,apple@banana@fruity@orchid@grassy@green
+mol_5367682,cis-3-Hexenyl pentanoate,Molecule,Compound,,kiwi@apple@unripe banana@fruity@tropical@pear@green
+mol_23235,Hexyl benzoate,Molecule,Compound,,fresh@sappy@woody@clean@balsam
+mol_5366077,alpha-Damascone,Molecule,Compound,,
+mol_102861,24851-98-7,Molecule,Compound,,lactonic@jasmin@floral@oily@tropical@natural@green
+mol_5365991,Neryl isobutyrate,Molecule,Compound,,strawberry@fresh@sweet@fruity@raspberry@green
+mol_5352463,2-Hexenyl propanoate,Molecule,Compound,,apple@pear@fruity@green
+mol_3102,Benzophenone,Molecule,Compound,,peach@powdery@apricot@rose@balsam@geranium@metallic
+mol_5365049,cis-3-Hexenyl propionate,Molecule,Compound,,leafy@apple@fresh@waxy@fruity@pear@green
+mol_642039,4-Methyl-2-pentenoic acid,Molecule,Compound,,
+mol_7650,Benzyl butyrate,Molecule,Compound,,peach@butter@berry@jasmine@apricot@jasmin@fresh@logenberry@plum@fruity@pear@cheese
+mol_5367681,cis-3-Hexenyl isovalerate,Molecule,Compound,,apple@pineapple@fresh@tropical@fruity@green
+mol_65428,6-Hydroxydihydrotheaspirane,Molecule,Compound,,
+mol_61151,Methyl 2-methoxybenzoate,Molecule,Compound,,blackcurrant@cananga@herbal@floral@fruity@hyacinth
+mol_12072,Dihydrocarveol,Molecule,Compound,,mint@spice@herbal@menthol@minty@spearmint
+mol_5916154,4-Methyl-2-Pentenal,Molecule,Compound,,
+mol_5282724,2-Decenoic acid,Molecule,Compound,,waxy@fresh@oily@sweet@fruity
+mol_16441,Perillaldehyde,Molecule,Compound,,mint@spice@fat@herbal@fresh@oily@fatty@sweet@cherry@grassy@cumin@green
+mol_5365587,cis-3-Hexenyl formate,Molecule,Compound,,vegetable@sharp@waxy@fresh@sweet@grassy@green
+mol_442495,(+)-Pulegone,Molecule,Compound,,
+mol_221691,Hexyl phenylacetate,Molecule,Compound,,rose@foliage@wine@waxy@sweet@fruity@green
+mol_10402,Citronellic acid,Molecule,Compound,,smoky@fatty@floral@grassy@green
+mol_5367706,cis-3-Hexenyl benzoate,Molecule,Compound,,fresh@floral@fatty@balsam@leaf@orchid@green
+mol_529481,"3-methylnonane-2,4-dione",Molecule,Compound,,caramel@burnt@straw@fruit@fruity
+mol_17691,3-Methyl-2-Cyclopenten-1-One,Molecule,Compound,,fatty@sweet@fruity
+mol_6435914,4-methyl-2-phenylpent-2-enal,Molecule,Compound,,
+mol_5352162,Neryl butyrate,Molecule,Compound,,apple@orange@rose@waxy@oily@fatty@fruit@sweet@fruity@tropical@leaf@raspberry@green
+mol_24834,4-Ethoxybenzaldehyde,Molecule,Compound,,floral@anisic@sweet@spicy
+mol_7583,Diphenyl oxide,Molecule,Compound,,geranium@phenolic@green@leaf
+mol_5352543,cis-3-Hexenyl hexanoate,Molecule,Compound,,pineapple@prune@waxy@winey@fruit@fruity@tropical@pear@grassy@green
+mol_35821,Dihydro-alpha-ionone,Molecule,Compound,,
+mol_5281929,Methyl jasmonate,Molecule,Compound,,
+mol_9016,"1,4-Dimethoxybenzene",Molecule,Compound,,sweet@fennel@bitter@green@new mown hay
+mol_5370101,"6-Methylhepta-3,5-dien-2-one",Molecule,Compound,,
+mol_16217806,Vitamin U,Molecule,Compound,,potato@tomato@sulfury@malty@green
+mol_13204,delta-Hexalactone,Molecule,Compound,,sweet@herbal
+mol_5363140,5-Methyl-3-Hexen-2-One,Molecule,Compound,,sweet@berry@cheese
+mol_5352626,Jasmine lactone,Molecule,Compound,,
+mol_7731,4-Methylanisole,Molecule,Compound,,powdery@cresol@naphthyl@camphoraceous@nutty@ylang@cedar
+mol_33637,2-Methylanisole,Molecule,Compound,,warm@floral@earthy@sweet@nutty@flower@walnut
+mol_13357,Methyl 2-methylbutyrate,Molecule,Compound,,apple@tutti frutti@fatty@sweet@fruity@green
+mol_309,Aconitic Acid,Molecule,Compound,,musty@nutty@very mild
+mol_6274,L-histidine,Molecule,Compound,,odorless@bitter
+mol_7704,104-50-7,Molecule,Compound,,coconut@waxy@fatty@sweet@creamy@dairy@tonka
+mol_6341,Ethanamine,Molecule,Compound,,ammonia@fishy
+mol_876,Dl-Methionine,Molecule,Compound,,acidic@sulfurous@mild
+mol_10748,7-Methoxycoumarin,Molecule,Compound,,balsam@sweet@balsamic@tonka
+mol_24261,Silica,Molecule,Compound,,odorless
+mol_8021,Diethylamine,Molecule,Compound,,ammoniacal@fishy
+mol_62897,Isopropenylpyrazine,Molecule,Compound,,nutty@caramellic@chocolate@roasted
+mol_5362696,"2,4-Decadien-1-ol",Molecule,Compound,,fatty@citrus@melon@waxy
+mol_34134,"2,6-Nonadien-1-ol",Molecule,Compound,,vegetable@green@cucumber
+mol_27458,"2,3-Diethylpyrazine",Molecule,Compound,,raw@hazelnut@pepper@nutty@green
+mol_743,Glutaric Acid,Molecule,Compound,,odorless
+mol_61808,2-Isopropyl-4-methylthiazole,Molecule,Compound,,nut@rooty@vegetable@earthy@fruit@tropical@green
+mol_5281515,Beta-Caryophyllene,Molecule,Compound,,spice@clove@sweet@woody@wood@dry
+mol_69320,2-Propylpyridine,Molecule,Compound,,tobacco@roasted@fatty@nutty@green
+mol_16800,2-Pentylpyridine,Molecule,Compound,,tallow@pepper@fat@herbal@fatty@mushroom@green
+mol_15094,"7-methyl-4-methylidene-1-propan-2-yl-2,3,4a,5,6,8a-hexahydro-1H-naphthalene",Molecule,Compound,,spice@herbal@woody@wood@herb
+mol_6428555,"(2Z,4E)-nona-2,4-dienal",Molecule,Compound,,wax@fat@fishy@fatty@leaf@nutty@violet@green
+mol_22311,Dipentene,Molecule,Compound,,lemon@citrus@orange@herbal@woody@terpene@citric@camphor
+mol_14328,"3',4'-Dimethoxyacetophenone",Molecule,Compound,,floral@sweet@woody
+mol_1030,"1,2-propanediol",Molecule,Compound,,alcoholic@very slight@odorless
+mol_3648225,STK737742,Molecule,Compound,,vanilla@bitter@very mild
+mol_6436017,1-Popc,Molecule,Compound,,bland
+mol_7714,Gamma-undecalactone,Molecule,Compound,,peach@coconut@lactonic@apricot@fatty@creamy@fruity@ketonic
+mol_61206,Farnesylacetone,Molecule,Compound,,floral@creamy@wine@fruity
+mol_6276,1-Pentanol,Molecule,Compound,,oil@balsamic@vanilla@fusel@sweet@balsam
+mol_931,naphthalene,Molecule,Compound,,dry@pungent@tarry@tar
+mol_1550884,Hexyl cinnamic aldehyde,Molecule,Compound,,jasmin@herbal@fresh@waxy@floral@green
+mol_5283361,trans-2-Dodecenal,Molecule,Compound,,citrus@orange@fat@herbal@waxy@mandarin@sweet@fruity@aldehydic@metallic@green
+mol_444212,trans-Aconitic acid,Molecule,Compound,,nut@toasted@vegetable@musty@dry
+mol_442355,AC1L9CNW,Molecule,Compound,,wood@woody@spice
+mol_12741,2-Decanone,Molecule,Compound,,floral@orange@peach@fatty
+mol_5280666,Chrysoeriol,Molecule,Compound,,bitter
+mol_25310,L-Rhamnose,Molecule,Compound,,odorless@sweet
+mol_11583,2-Hexanone,Molecule,Compound,,ethereal@ether
+mol_10408,"6,10,14-Trimethylpentadecan-2-one",Molecule,Compound,,jasmin@herbal@fat@oily@woody@celery
+mol_1213,"4a(2H)-Naphthol, octahydro-4,8a-dimethyl-",Molecule,Compound,,soil@beet@fresh@earthy@musty@earth
+mol_442501,(+)-alpha-Terpineol,Molecule,Compound,,oil@mint@citrus@lilac@floral@woody@anise@terpene@pine
+mol_2758,Eucalyptol,Molecule,Compound,,mint@pepper@herbal@eucalyptus@sweet@camphor
+mol_12297,2-Hexanol,Molecule,Compound,,chemical@winey
+mol_11265,2-Methyl-3-Pentanone,Molecule,Compound,,mint
+mol_5284656,(Z)-Ethyl cinnamate,Molecule,Compound,,spicy@berry@powdery@sweet@plum@honey@balsam@fruity@flower@cinnamon
+mol_6363,Isopropylamine,Molecule,Compound,,ammoniacal@fishy
+mol_4114,methoxsalen,Molecule,Compound,,bitter
+mol_12306047,alpha-Muurolene,Molecule,Compound,,wood@woody
+mol_4947,propyl gallate,Molecule,Compound,,bland@bitter
+mol_1713001,Nerylacetone,Molecule,Compound,,magnolia@citrus@wine_like@rose@vegetable@fresh@waxy@fatty@floral@earthy@woody@fruity@tropical@herbaceous@nutty@meaty@spicy@green
+mol_7247,"1,2,4-Trimethylbenzene",Molecule,Compound,,plastic
+mol_5962,L-lysine,Molecule,Compound,,odorless
+mol_20928,1-Hexen-3-Ol,Molecule,Compound,,ethereal@rum@green
+mol_10586,Bisabolol,Molecule,Compound,,peppery@spice@mild@floral@flower
+mol_5317319,beta-cis-farnesene,Molecule,Compound,,wood@citrus@sweet@woody
+mol_289151,Longifolene,Molecule,Compound,,rose@medical@fir needle@sweet@woody
+mol_25311,Tridecanal,Molecule,Compound,,grapefruit peel@citrus@must@fresh@waxy@sweet@clean@aldehydic@soapy@flower@petal
+mol_2214,Acetovanillone,Molecule,Compound,,vanilla@sweet@vanillin@faint
+mol_10364,Carvacrol,Molecule,Compound,,woody@thymol@spice@camphor
+mol_61177,Hexyl formate,Molecule,Compound,,unripe plum@apple@sweet@banana
+mol_526853,"1-(3,4-dihydro-2H-1,4-thiazin-5-yl)ethanone",Molecule,Compound,,nutty@roasted@cooked
+mol_6428990,2-propionyl-2-thiazoline,Molecule,Compound,,cooked@nutty@roasted@meaty
+mol_529251,2-propionyl-1-pyrroline,Molecule,Compound,,roast@roasted@fishy
+mol_169110,2-Acetyl-2-thiazoline,Molecule,Compound,,roast@taco@potato@toasted@bread@nutty@popcorn@corn@chip
+mol_16846,Propyl Benzoate,Molecule,Compound,,nutty@balsam
+mol_1616260,23726-92-3,Molecule,Compound,,
+mol_61204,delta-Undecalactone,Molecule,Compound,,peach@coconut@waxy@fatty@creamy@fruity
+mol_5362814,cis-4-Heptenal,Molecule,Compound,,cream@biscuit@milky@oily@fatty@creamy@dairy@green
+mol_118855872,"Glycerides, palm-oil mono- and di-, hydrogenated, 3-oxooctanoates",Molecule,Compound,,
+mol_92043681,"Glycerides, palm-oil mono- and di-, hydrogenated, 3-oxododecanoates",Molecule,Compound,,
+mol_641248,4-Hexen-1-Ol,Molecule,Compound,,vegetable@herbal@tomato@musty@pungent@metallic@green
+mol_12844,Delta-Dodecalactone,Molecule,Compound,,peach@butter@coconut@fresh@oily@fruit@sweet@creamy@metallic@buttery@cheese
+mol_7519,Anisole,Molecule,Compound,,butter@ethereal@alcohol@gasoline@anise@cheese@phenolic
+mol_5283345,trans-2-Decenal,Molecule,Compound,,orange@coriander@rose@tallow@waxy@oily@fatty@earthy@floral@aldehydic@mushroom@green
+mol_61235,3-Nonanone,Molecule,Compound,,jasmin@herbal@fresh@sweet@fruity@leaf@spicy
+mol_520296,delta-Tetradecalactone,Molecule,Compound,,oil@milky@waxy@fatty@creamy@sweet@dairy
+mol_13576,3-Decanone,Molecule,Compound,,citrus@orange@waxy@floral@fruity@green
+mol_560255,Ethyl 3-methylpentanoate,Molecule,Compound,,fruity@pineapple
+mol_90246,S-Methyl 3-methylbutanethioate,Molecule,Compound,,fermented@tomato@sulfury@sharp@ripe@acrid@mushroom@cheese
+mol_21108,8-Nonen-2-one,Molecule,Compound,,fruity@baked
+mol_7353,Butyl isobutyrate,Molecule,Compound,,apple@banana@sweet@fruity@tropical@green
+mol_521869,S-Methyl propanethioate,Molecule,Compound,,dairy@sulfurous@milky@alliaceous
+mol_62444,S-Methyl thiobutyrate,Molecule,Compound,,cabbage@putrid@garlic@sulfury@animal@cheese
+mol_6322,L-arginine,Molecule,Compound,,faint
+mol_7981,Butyl Isovalerate,Molecule,Compound,,peach@apple@pineapple@fruit@sweet@pear@green
+mol_93236,"2,3,5-Trithiahexane",Molecule,Compound,,strong@onion@sulfurous
+mol_16832,Isopropyl Hexanoate,Molecule,Compound,,berry@pineapple@fresh@logenberry@fruity
+mol_62089,4-Methyloctanoic acid,Molecule,Compound,,waxy@fatty@musty@creamy@dairy@mossy@milk@plastic
+mol_7983,Butyl butyrate,Molecule,Compound,,peach@apple@berry@pineapple@banana@sweet@fruity@pear
+mol_9025,"1,3-Dimethoxybenzene",Molecule,Compound,,hazelnut@coconut@acid@neroli@nutmeg@fruity
+mol_15380,Bis(methylthio)methane,Molecule,Compound,,sulfur@sulfurous@garlic@green@horseradish@mushroom@spicy@cheese
+mol_81221,"2,4-Dimethylanisole",Molecule,Compound,,herbal@spicy
+mol_8012,1-Butanethiol,Molecule,Compound,,garlic@onion@egg@sulfury@coffee
+mol_11176,Propyl Isovalerate,Molecule,Compound,,sweet@bitter@apple@fruity
+mol_11529,Butyl propionate,Molecule,Compound,,rose@banana@earthy@weak@sweet
+mol_12571,Propyl Isobutyrate,Molecule,Compound,,berry@ripe@sweet@melon@tropical@fruity
+mol_61202,1-Phenyl-2-pentanol,Molecule,Compound,,earthy@sweet@green@mild
+mol_61840,4-Ethyloctanoic acid,Molecule,Compound,,
+mol_62003,4-Methylnonanoic acid,Molecule,Compound,,
+mol_88454,Hexyl propionate,Molecule,Compound,,musty@fruit@fruity@melon@pear@rotting@green
+mol_247573,Isobornyl acetate,Molecule,Compound,,herbal@sweet@woody@balsam@camphor
+mol_473,4-Methylthio-2-oxobutanoic acid,Molecule,Compound,,
+mol_1182,DL-Valine,Molecule,Compound,,odorless
+mol_5352428,(Z)-4-Hydroxy-6-dodecenoic acid lactone,Molecule,Compound,,peach@waxy@fatty@sweet@creamy@fruity@dairy
+mol_544628,"5,6-dimethyloxan-2-one",Molecule,Compound,,minty@fruity
+mol_1123,taurine,Molecule,Compound,,bland@bitter
+mol_5283356,2-Undecenal,Molecule,Compound,,citrus@soap@orange peel@fat@fresh@sweet@fruity@green
+mol_5971,Allyl Isothiocyanate,Molecule,Compound,,mustard@pungent@garlic@sulfur@strong@bitter
+mol_8405,Isoquinoline,Molecule,Compound,,herbal@benzaldehyde@sweet@anise@balsam
+mol_107689,L-Lactic acid,Molecule,Compound,,acidic@odorless
+mol_6430188,(Z)-8-Tetradecenal,Molecule,Compound,,
+mol_5634,10-Undecenoic Acid,Molecule,Compound,,sweet@woody
+mol_5363231,7-Methyloct-3-en-2-one,Molecule,Compound,,floral@fruity
+mol_61270,.alpha.-Campholenyl acetate,Molecule,Compound,,jammy@ionone@sweet@woody@raspberry
+mol_61130,Myrtenal,Molecule,Compound,,lime@spice@jam@pepper@sweet@tonka@terpene@camphor@spicy@cinnamon
+mol_61262,Myrtenyl acetate,Molecule,Compound,,
+mol_61126,Verbenol,Molecule,Compound,,pine@fresh@ozone
+mol_65289,"4-Acetyl-1,4-dimethyl-1-cyclohexene",Molecule,Compound,,fruity
+mol_79023,Diosphenol,Molecule,Compound,,leaves@minty@buchu@blackcurrant
+mol_61982,p-Mentha-8-thiol-3-one,Molecule,Compound,,peach@berry@sulfury@buchu@fruity@tropical@minty@green
+mol_61362,d-Piperitone,Molecule,Compound,,minty@peppermint
+mol_94579,Isopulegol acetate,Molecule,Compound,,mint@peppermint@sweet@woody@tropical@leaf
+mol_21116845,UNII-3QMX06VZ0C,Molecule,Compound,,
+mol_329983,Menthofuran,Molecule,Compound,,musty@earthy@coffee@pungent@nutty
+mol_11567,3-Methylcyclohexanone,Molecule,Compound,,camphoraceous@minty@medicinal@camphor
+mol_381152,Piperitenone,Molecule,Compound,,minty@sharp@phenolic
+mol_527144,P-Menth-1-en-9-yl acetate,Molecule,Compound,,spicy@warm@herbal@fruit@fruity@herb
+mol_102024,cis-Carvyl acetate,Molecule,Compound,,
+mol_111037,Alpha-Terpinyl Acetate,Molecule,Compound,,citrus@lime@wax@herbal@sweet@bergamot@lavender@pine
+mol_7127,Methyleugenol,Molecule,Compound,,coconut@sweet@balsam@mesquite@clove@peach@anise@musty@creamy@carnation@bitter@oily@spicy@chocolate@warm@raspberry@spice@apricot@vanilla@banana@cinnamon@fresh@plum
+mol_5144,safrole,Molecule,Compound,,spice@warm@floral@sassafrass@sweet@woody@anise@spicy
+mol_11230,Terpinen-4-ol,Molecule,Compound,,must@pepper@turpentine@musty@woody@sweet@nutmeg@earth
+mol_7463,P-Cymene,Molecule,Compound,,solvent@citrus@spice@gasoline@fresh@woody@terpene
+mol_21265,Prenyl benzoate,Molecule,Compound,,chocolate@fruity@balsam@tea@ylang
+mol_1201521,D-Fenchone,Molecule,Compound,,
+mol_6427105,(-)-Isopinocamphone,Molecule,Compound,,spicy
+mol_26049,3-Carene,Molecule,Compound,,lemon@citrus@sweet@resin
+mol_18818,Sabinene,Molecule,Compound,,citrus@spice@pepper@turpentine@woody@terpene@wood@pine
+mol_7478,4-Methoxybenzoic Acid,Molecule,Compound,,putrid@sweet@faint@cadaverous
+mol_519361,"(5xi,7xi,10xi)-eudesma-4(14),11-diene",Molecule,Compound,,herbal@herb
+mol_522266,Spathulenol,Molecule,Compound,,herbal@earthy@fruit@fruity@herb
+mol_93081,beta-Cubebene,Molecule,Compound,,fruity@citrus@fruit
+mol_5352437,(E)-gamma-Bisabolene,Molecule,Compound,,citrus@myrrh@opoponax@balsam@spicy
+mol_61135,2-methylpropyl but-2-enoate,Molecule,Compound,,
+mol_6448,Bornyl Acetate,Molecule,Compound,,cedar@balsamic@spice@herbal@fresh@sweet@woody@pine needle@pine@camphor
+mol_442343,Levomenol,Molecule,Compound,,coconut@nutty@fruity@herb
+mol_86609,.alpha.-Cubebene,Molecule,Compound,,wax@herbal@waxy@herb
+mol_5322111,Caryophyllene,Molecule,Compound,,wood@woody@spicy
+mol_6508206,6753-98-6,Molecule,Compound,,wood@woody
+mol_12306048,alpha-Cadinene,Molecule,Compound,,woody@dry
+mol_403919,CHEBI:49249,Molecule,Compound,,balsamic
+mol_5364789,Butyl angelate,Molecule,Compound,,rose@wine@fruity@spicy
+mol_6616,Camphene,Molecule,Compound,,fir needle@woody@herbal@camphor
+mol_5281516,alpha-Farnesene,Molecule,Compound,,citrus@lime@neroli@herbal@myrrh@sweet@bergamot@wood@lavender@green
+mol_64685,Borneol,Molecule,Compound,,woody@pine@camphor
+mol_10819,Perilla alcohol,Molecule,Compound,,fatty@terpineol@linalool@green
+mol_5366155,Isoamyl angelate,Molecule,Compound,,floral@chamomile@fruity
+mol_1742211,Caryophyllene oxide,Molecule,Compound,,spicy@spice@fresh@sweet@woody@herb@dry
+mol_324224,.beta.-Bourbonene,Molecule,Compound,,woody@herbal@herb
+mol_125468,Tiglic Acid,Molecule,Compound,,caramel@sweet@woody@spicy@dry
+mol_5367807,Angelic Acid Isobutyl Ester,Molecule,Compound,,cooling@herbal@caraway@woody@sweet@celery@spicy@green
+mol_66654,Xanthoxylin,Molecule,Compound,,camphor@borneol
+mol_261491,alpha-Thujone,Molecule,Compound,,cedarleaf@bitter
+mol_17129,2-METHYLBUTYL 2-METHYLBUTYRATE,Molecule,Compound,,apple@berry@waxy@ester@sweet@fruity@green
+mol_8835,Citronellyl butyrate,Molecule,Compound,,rose@waxy@floral@fruit@sweet@fruity@tropical@geranium@green
+mol_60985,Citronellyl isobutyrate,Molecule,Compound,,rose@floral@fruit@sweet@fruity@tropical@geranium
+mol_7794,Citronellal,Molecule,Compound,,lemon@citrus@rose@fat@herbal@waxy@floral@sweet@aldehydic@cherry@dry
+mol_81263,Rhodinol,Molecule,Compound,,
+mol_5281553,Ocimene,Molecule,Compound,,citrus@herbal@sweet@woody@tropical@terpene@herb@green
+mol_11463,Terpinolene,Molecule,Compound,,citrus@fresh@sweet@woody@pine@plastic
+mol_5355856,Geranyl butyrate,Molecule,Compound,,
+mol_7461,Gamma-Terpinene,Molecule,Compound,,lemon@gasoline@tropical@terpene@turpentine@herbal@woody@bitter@oily@lime
+mol_7439,Carvone,Molecule,Compound,,mint@licorice@fennel@basil@minty
+mol_14104,Thymol methyl ether,Molecule,Compound,,smoky@woody@burnt
+mol_5362830,Geranyl isovalerate,Molecule,Compound,,bitter
+mol_556998,"p-Menthane-3,8-diol",Molecule,Compound,,minty@eucalyptus@herbal
+mol_578423,alpha-Terpinyl butyrate,Molecule,Compound,,sour@fruity@balsam@rosemary
+mol_7438,Carveol,Molecule,Compound,,caraway@minty@spearmint@fresh
+mol_10282,Piperitol,Molecule,Compound,,herbal@herb
+mol_10873,(Ethoxymethyl)benzene,Molecule,Compound,,pineapple@powerful@fruity
+mol_5367752,84254-89-7,Molecule,Compound,,
+mol_5365850,Geranyl valerate,Molecule,Compound,,
+mol_5367785,Geranyl tiglate,Molecule,Compound,,geranium@sweet@herbal@fruity
+mol_61093,Rhodinyl butyrate,Molecule,Compound,,berry@red rose@tropical@fruity@geranium
+mol_7778,Citronellyl formate,Molecule,Compound,,peach@apricot@rose@plum@honey@bergamot@cucumber
+mol_5362579,UNII-842I7XQG7D,Molecule,Compound,,
+mol_61092,Rhodinyl formate,Molecule,Compound,,leaf@geranium@green@floral@bitter@rose dried
+mol_62350,p-Menthan-2-ol,Molecule,Compound,,
+mol_9855795,Valencene,Molecule,Compound,,
+mol_1268142,Nootkatone,Molecule,Compound,,
+mol_5364578,3-Hepten-2-One,Molecule,Compound,,caraway@grassy@green
+mol_46779070,S-Methyl 4-methylpentanethioate,Molecule,Compound,,
+mol_5355853,Geranyl propionate,Molecule,Compound,,bitter
+mol_61096,Octyl propionate,Molecule,Compound,,jammy@floral@sweet@fruity@mushroom@raspberry@green
+mol_440917,D-Limonene,Molecule,Compound,,mint@lemon@citrus@orange@fresh@sweet
+mol_5365982,Neryl propionate,Molecule,Compound,,berry@jammy@rose@fresh@waxy@floral@bitter@fruity@tropical@green
+mol_5366844,Methyl 3-nonenoate,Molecule,Compound,,
+mol_5364532,Methyl oct-2-enoate,Molecule,Compound,,pear skin@fruity
+mol_6826,Methyl 2-(methylamino)benzoate,Molecule,Compound,,orange@powdery@neroli@wine@grape@musty@sweet@fruity@blossom@phenolic
+mol_12389,Tetradecane,Molecule,Compound,,alkane@waxy@mild
+mol_84532,Isopinocamphone,Molecule,Compound,,camphoreous@cedar
+mol_91354,Aromadendrene,Molecule,Compound,,wood@woody
+mol_8222,Eicosane,Molecule,Compound,,alkane@waxy
+mol_17868,3-Thujene,Molecule,Compound,,wood@woody@herb@green
+mol_440967,(-)-beta-Pinene,Molecule,Compound,,resinous@fresh@green@hay@woody@pine@dry
+mol_159055,D-Camphor,Molecule,Compound,,phenolic@minty@camphor@medicinal@herbal@woody@bitter
+mol_11038,Pinocamphone,Molecule,Compound,,
+mol_92780,Crypton,Molecule,Compound,,spice@herbal@caraway@woody@cumin
+mol_160799,Cedrelanol,Molecule,Compound,,earthy@odorless@balsam
+mol_6918391,Beta-Elemene,Molecule,Compound,,wax@herbal@fresh@waxy@herb
+mol_5356544,Peruviol,Molecule,Compound,,wax@floral@mild
+mol_5320250,(Z)-Beta-Ocimene,Molecule,Compound,,citrus@warm@herb@floral@sweet@flower
+mol_92138,Elemol,Molecule,Compound,,sweet@wood@woody@green
+mol_21159022,CID 21159022,Molecule,Compound,,wood@woody@green
+mol_121719,Pinocarvone,Molecule,Compound,,minty
+mol_11142,Beta-Phellandrene,Molecule,Compound,,mint@terpentine
+mol_8815,Estragole,Molecule,Compound,,licorice@spice@vanilla@alcohol@herbal@fennel@sassafrass@sweet@anise@minty@green
+mol_92116,"(4R,4aR)-1,1,4,7-tetramethyl-1a,2,3,4,4a,5,6,7b-octahydrocyclopropa[e]azulene",Molecule,Compound,,balsam@wood@balsamic
+mol_6432404,(+)-gamma-cadinene,Molecule,Compound,,wood
+mol_27209,"4,4,7a-Trimethyl-5,6,7,7a-tetrahydrobenzofuran-2(4H)-one",Molecule,Compound,,red fruit@coumarin@woody@musk@ripe apricot
+mol_101750,p-Camphorene,Molecule,Compound,,solvent@low@diterpene
+mol_443158,(-)-Linalool,Molecule,Compound,,fresh@floral@woody@natural@lavender@deep
+mol_20745,6-Methylhept-5-en-2-ol,Molecule,Compound,,oily@coriander@sweet@green
+mol_61435,Linalyl octanoate,Molecule,Compound,,herbal@dry@sweet@fruity@natural@green
+mol_61016,"2,6-Dimethyl-5-heptenal",Molecule,Compound,,lemon@peach@cantaloupe@clean@ozone@vegetable@fatty@earthy@woody@melon@nutty@wine_like@meaty@spicy@citrus@fruit@herbaceous@green@cucumber@fresh air@floral@watermelon@sweet@fruity@grapefruit
+mol_61780,Perillyl acetate,Molecule,Compound,,herbal@spicy
+mol_27892,1-Octen-3-yl butyrate,Molecule,Compound,,butter@animal@fishy@fruity@mushroom
+mol_8205,Dodecyl Acetate,Molecule,Compound,,waxy@fresh@sweet@clean@laundered cloths
+mol_61098,Linalyl propionate,Molecule,Compound,,rose@fresh@woody@lily@rum@bergamot
+mol_7792,"3,7-Dimethyl-1-octanol",Molecule,Compound,,waxy@citrus@aldehydic@musty@green@soapy@bitter@leathery
+mol_5352438,16491-36-4,Molecule,Compound,,apple@wine@fresh@fruity@metallic@buttery@green
+mol_6949,Guaiene,Molecule,Compound,,guaiacwood@powdery@spice@sweet@woody@wood@spicy@dry
+mol_10106,"1,4-Cineole",Molecule,Compound,,cooling@spice@green@terpene@minty@pine@camphor
+mol_61040,Linalyl formate,Molecule,Compound,,coriander@citrus@rose@green@bergamot@herbal@bitter@fruity
+mol_643915,Angelic acid,Molecule,Compound,,spicy
+mol_642376,Butylidenephthalide,Molecule,Compound,,lovage@herbal@celery
+mol_61361,Butylphthalide,Molecule,Compound,,herbal@celery
+mol_5373603,3-Propylidenephthalide,Molecule,Compound,,
+mol_60968,Bornyl Isovalerate,Molecule,Compound,,
+mol_173843,Sedanenolide,Molecule,Compound,,herbal
+mol_5354833,cis-2-Nonenal,Molecule,Compound,,citrus@fat@waxy@fatty@cucumber@aldehydic@orris@green
+mol_5317309,Falcarindiol,Molecule,Compound,,bitter
+mol_4276,Myristicin,Molecule,Compound,,balsamic@spice@warm@woody@balsam
+mol_10659,Apiole,Molecule,Compound,,parsley@faint
+mol_92139,Curcumene,Molecule,Compound,,herb
+mol_637563,trans-Anethole,Molecule,Compound,,licorice@sweet@anise@balsam@mimosa
+mol_5281535,beta-Sinensal,Molecule,Compound,,
+mol_62367,Sabinene hydrate,Molecule,Compound,,minty@eucalyptus@terpene@green
+mol_8419,"3,4-Dimethoxybenzaldehyde",Molecule,Compound,,caramel@vanilla@creamy@sweet@woody@cherry@minty
+mol_5362623,Ethyl (Z)hex-3-enoate,Molecule,Compound,,apple@pineapple@fresh@sweet@fruity@metallic@pear@green
+mol_637776,Methylisoeugenol,Molecule,Compound,,bitter
+mol_107217,Fenchyl acetate,Molecule,Compound,,fir@citrus@herbal@fresh@sweet@pine
+mol_17121,1-Octen-3-yl acetate,Molecule,Compound,,herbal@fresh@oily@fruity@lavender@green
+mol_34645,Isopulegone,Molecule,Compound,,herbal@fresh@peppermint
+mol_521238,3-Octyl acetate,Molecule,Compound,,
+mol_30248,Dihydrocarvyl acetate,Molecule,Compound,,mint@cuminseed@rose@floral@sweet@minty@medicine@medicinal@camphor
+mol_6877,Ethyl 2-aminobenzoate,Molecule,Compound,,grape@floral@wintergreen@sweet@blossom@orange blossom
+mol_7194,Phenethyl benzoate,Molecule,Compound,,soft@rose@floral@honey@balsam
+mol_5371002,alpha-Irone,Molecule,Compound,,berry@powdery@floral@woody@orris@violet
+mol_107166,3738-00-9,Molecule,Compound,,ambergris@old paper@sweet@labdanum@dry
+mol_929262,Sclareolide,Molecule,Compound,,
+mol_21648,4-(4-Hydroxyphenyl)-2-butanone,Molecule,Compound,,berry@jam@ripe@floral@sweet@raspberry
+mol_446925,Lycopene,Molecule,Compound,,oriental@balsam
+mol_642793,UNII-847O2V0IOA,Molecule,Compound,,
+mol_100031,4-Isopropenyl-1-methyl-7-oxabicyclo[4.1.0]heptan-2-one,Molecule,Compound,,minty@spearmint
+mol_3085213,Eugenyl isovalerate,Molecule,Compound,,clove@fruity
+mol_518472,Bornyl formate,Molecule,Compound,,herbal@medical@green@earthy@musty@woody@earth@balsam@pine@camphor
+mol_527498,"1(2H)-Naphthalenone, octahydro-7.alpha.-isopropyl-4a.beta.,8a.beta.-dimethyl-, (+)-",Molecule,Compound,,
+mol_31244,4-Methoxybenzaldehyde,Molecule,Compound,,mimosa@hawthorn@cherry@powdery@bitter@vanilla@anise@hawthorne@chocolate@balsam@creamy@minty@berry@sweet@floral@mint@almond@cinnamon
+mol_577126,Dehydrodihydroionone,Molecule,Compound,,floral
+mol_14489,Prenyl acetate,Molecule,Compound,,jasmin@banana@fresh@ripe@heliotrope@sweet@fruity@balsam@lavender
+mol_637796,Isosafrole,Molecule,Compound,,
+mol_31353,Linalyl benzoate,Molecule,Compound,,broom@gardenia@heather@genet@lily@bergamot@tuberose
+mol_32033,"3,5-Dimethyl-1,2,4-Trithiolane",Molecule,Compound,,beefy@sulfurous@meaty
+mol_18938,"3,5,5-Trimethylhexan-1-ol",Molecule,Compound,,floral@earthy@hay@straw@leaf@aldehydic@grassy@weedy@green
+mol_5364919,cis-2-Penten-1-ol,Molecule,Compound,,rubber@ethereal@green@fruity@plastic
+mol_61295,S-Propyl thioacetate,Molecule,Compound,,garlic@onion@sulfurous@green
+mol_61845,3-(Methylthio)butyraldehyde,Molecule,Compound,,potato@buchu@green@musk@chip
+mol_57346909,"4H-Pyrrolo[2,1-d]-1,3,5-dithiazine,tetrahydro-2,4-dimethyl-, [2S-(2a,4a,8ab)]- (9CI)",Molecule,Compound,,
+mol_5365004,trans-2-Undecen-1-ol,Molecule,Compound,,floral@rose@waxy
+mol_78925,2-(Methylthio)ethanol,Molecule,Compound,,sulfurous@meaty
+mol_141850,1-Phenylethanethiol,Molecule,Compound,,floral@sulfurous@tropical@meaty
+mol_524975,"2,6-Dimethoxy-4-propylphenol",Molecule,Compound,,phenolic
+mol_12578,4'-Isopropylacetophenone,Molecule,Compound,,woody@herbal@spicy
+mol_7702,4-Propylanisole,Molecule,Compound,,licorice@fennel@sassafrass@sweet@anise
+mol_20819,Disodium 5'-inosinate,Molecule,Compound,,odorless
+mol_5362720,cis-6-Nonenal,Molecule,Compound,,cantaloupe@waxy@green@melon@cucumber
+mol_444972,fumaric acid,Molecule,Compound,,sour@odorless
+mol_5362792,cis-6-Nonen-1-ol,Molecule,Compound,,honeydew@cantaloupe@waxy@fresh@cucumber@melon@clean@green
+mol_181128,Saupirin,Molecule,Compound,,bitter
+mol_99967,Grosheimin,Molecule,Compound,,bitter
+mol_85704,Naringen,Molecule,Compound,,bland
+mol_13026600,Ethyl 2-Hydroxy-3-Methylvalerate,Molecule,Compound,,berry@fruity
+mol_162458,Methyl N-formylanthranilate,Molecule,Compound,,fruity@grape
+mol_5362819,methyl (Z)-3-hexenoate,Molecule,Compound,,floral@fruity
+mol_17623,Methyl 2-Acetamidobenzoate,Molecule,Compound,,powdery@fruity@strawberry@very mild
+mol_637195,Phytyl acetate,Molecule,Compound,,
+mol_92043553,Jasmine Oil,Molecule,Compound,,
+mol_5352973,(E)-2-Hexenyl hexanoate,Molecule,Compound,,herbal@waxy@clean@natural@cognac@green
+mol_62321,Linalyl butyrate,Molecule,Compound,,berry@banana@sweet@fruity@bergamot@pear
+mol_3033866,Bisabolene,Molecule,Compound,,
+mol_78484,1-Methoxyhexane,Molecule,Compound,,painty@herbal@sweet@fruity@lavender
+mol_6532,Linalyl isobutyrate,Molecule,Compound,,light@woody@fruity@bergamot@lavender
+mol_84825,rosefuran,Molecule,Compound,,mint@minty@caramel@green
+mol_5780,D-Sorbitol,Molecule,Compound,,sweet@caramel@odorless
+mol_5367412,"1,3,5-Undecatriene",Molecule,Compound,,
+mol_11543,2-Methyl-2-Pentanol,Molecule,Compound,,pungent
+mol_12294,Butyl hexanoate,Molecule,Compound,,berry@pineapple@wine@fruit@fruity
+mol_21596,Butyl Heptanoate,Molecule,Compound,,apple@herbal@cut grass@fruity@marigold
+mol_10890,Pentyl Butyrate,Molecule,Compound,,pineapple@banana@sweet@fruity@tropical@cherry
+mol_12401,Nonadecane,Molecule,Compound,,alkane@bland
+mol_5352837,cis-5-Octen-1-ol,Molecule,Compound,,watermelon@melon@fresh@watery
+mol_12278,2-Pentyl Acetate,Molecule,Compound,,herbal@tropical
+mol_6568,2-Butanol,Molecule,Compound,,oily@sweet@wine@apricot
+mol_12348,Amyl acetate,Molecule,Compound,,ethereal@fruity@banana
+mol_78199,Ethyl (methylthio)acetate,Molecule,Compound,,citrus@apricot@wine_like@vegetable@fatty@floral@earthy@woody@fruity@herbaceous@nutty@meaty@spicy@green
+mol_11039,Methyl Isobutyrate,Molecule,Compound,,apple@pineapple@floral@fruity@flower
+mol_13654,Isopropyl Benzoate,Molecule,Compound,,balsamic@floral@fruit@sweet@fruity
+mol_5352770,Ethyl cis-4-octenoate,Molecule,Compound,,
+mol_24433,Butyl Anthranilate,Molecule,Compound,,berry@powdery@wine@grape@floral@sweet@plum@fruity@petitgrain
+mol_7991,Valeric acid,Molecule,Compound,,sweat@putrid@sweaty@acidic@animal@rancid@sickening
+mol_61812,Butyl 2-methylbutyrate,Molecule,Compound,,chocolate@fruit@cocoa@fruity@green
+mol_8060,Amylamine,Molecule,Compound,,ammoniacal@fishy
+mol_6405,2-Methyl-2-Butanol,Molecule,Compound,,pungent
+mol_31278,Butyl Stearate,Molecule,Compound,,fatty@oily@mild
+mol_440936,arbutin,Molecule,Compound,,bitter
+mol_7664,103-61-7,Molecule,Compound,,
+mol_62592,Heptyl butyrate,Molecule,Compound,,chamomile@floral@sweet@tropical@fruity@clean@tea@green
+mol_519382,Dihydro-beta-ionone,Molecule,Compound,,amber@mahogany@earthy@woody@orris@dry
+mol_62341,1-Phenylethyl acetate,Molecule,Compound,,bitter@rhubarb@gardenia@musty@floral@green@sweet@herbal@leafy@fruity
+mol_12344,5-Methylhexanoic Acid,Molecule,Compound,,fatty@oily@fruity@cheese
+mol_5363269,Ethyl oleate,Molecule,Compound,,
+mol_61024,Octyl isobutyrate,Molecule,Compound,,waxy@oily@creamy@clean@fruity@soapy@green
+mol_228769,Octyl isovalerate,Molecule,Compound,,warm@mild@rose@floral@honey
+mol_5365992,Geranyl caproate,Molecule,Compound,,
+mol_5364519,cis-3-Octen-1-ol,Molecule,Compound,,powerful@fresh@fatty@melon@fruity
+mol_5463875,"2-Octen-1-ol, acetate",Molecule,Compound,,
+mol_43263,2-Pentyl butyrate,Molecule,Compound,,apricot@herbal@banana@cashew@sweet@fruity
+mol_5319706,Methyl Linolenate,Molecule,Compound,,
+mol_30771,2-Cyclohexylethyl acetate,Molecule,Compound,,mint@rose@green@plant@raspberry@plastic
+mol_44229138,(RS)-norcoclaurinium,Molecule,Compound,,milky@sweet@fruity
+mol_7651,Benzyl isovalerate,Molecule,Compound,,apple@pineapple@herbal@sweet@fruity
+mol_14778,Calcium Oxide,Molecule,Compound,,odorless
+mol_12398,Heptadecane,Molecule,Compound,,alkane
+mol_219794,5-Hydroxyoctan-4-one,Molecule,Compound,,nut@buttery@sweet@pungent
+mol_12534,Tricosane,Molecule,Compound,,alkane@waxy
+mol_12403,Heneicosane,Molecule,Compound,,alkane@waxy
+mol_11635,Octadecane,Molecule,Compound,,alkane
+mol_7695,4-Methoxybenzyl acetate,Molecule,Compound,,powdery@coumarin@vanilla@creamy@plum@sweet@balsam@fruity@cherry@almond@tonka
+mol_61054,4-Methoxybenzyl formate,Molecule,Compound,,vanilla@anisic@floral@fruity@seaweed
+mol_526195,4-Methoxy-2-methyl-2-butanethiol,Molecule,Compound,,black currant@sulfurous@blackcurrant@cat@catty@tropical@minty
+mol_5463936,1-Ethoxy-3-methyl-2-butene,Molecule,Compound,,grassy@fruity@green
+mol_54670067,l-ascorbic acid,Molecule,Compound,,
+mol_6988,Pulegone,Molecule,Compound,,lime@herbal@buchu@fresh@peppermint@minty@camphor
+mol_8257,2-Methyl-3-Buten-2-Ol,Molecule,Compound,,oily@earthy@herbal@herb
+mol_5281670,morin,Molecule,Compound,,bitter
+mol_8821,Ethyl Acrylate,Molecule,Compound,,harsh@acrylate@fruity@plastic
+mol_85522,Methyl (methylthio)acetate,Molecule,Compound,,roasted@nut@potato@fruity@tropical@cooked potato@roasted nut@cooked
+mol_22383,Dipropyl trisulfide,Molecule,Compound,,sulfurous@garlic@onion@tropical@green
+mol_522111,Butyl ethyl disulfide,Molecule,Compound,,garlic@onion@sulfurous@cooked
+mol_35349,Ethyl Propyl Disulfide,Molecule,Compound,,garlic@onion@sulfurous@green
+mol_5281163,Ethyl tiglate,Molecule,Compound,,caramel@berry@tutti frutti@floral@sweet@fruity@tropical@raspberry
+mol_53425122,1-(Ethyltrisulfanyl)propane,Molecule,Compound,,garlic@onion@alliaceous@green
+mol_80046,Diisopropyl trisulfide,Molecule,Compound,,garlic@sulfury
+mol_65290,"3-Methyl-1,2,4-trithiane",Molecule,Compound,,
+mol_77151,Ethyl trisulfide,Molecule,Compound,,garlic@onion@sulfurous
+mol_6432254,Linalool A oxide,Molecule,Compound,,floral@flower
+mol_6433750,"(5E)-3,5-dimethylocta-1,5,7-trien-3-ol",Molecule,Compound,,fennel@sweet@ginger@tropical@myrcene@hyacinth@ocimene
+mol_6428573,CHEBI:88903,Molecule,Compound,,floral@earthy@sweet@woody@flower
+mol_6558,Isobutylamine,Molecule,Compound,,cheesy@fishy
+mol_10680,Flavone,Molecule,Compound,,bitter
+mol_22310,Epoxylinalool,Molecule,Compound,,musty@alcohol@fenchyl@camphor
+mol_82336,Methyl 2-(dimethylamino)benzoate,Molecule,Compound,,orange@fruity@leaf
+mol_1550846,Cinnamonitrile,Molecule,Compound,,nitrile@cassia@deep@cumin@cinnamon
+mol_5315912,(Z)-Cinnamyl acetate,Molecule,Compound,,floral@sweet@balsam@spicy@cinnamon
+mol_7852,Propylamine,Molecule,Compound,,ammoniacal
+mol_5370052,3-Oxo-alpha-ionol,Molecule,Compound,,spicy@spice
+mol_7643,Methyl 3-phenylpropionate,Molecule,Compound,,wine@floral@fruity@honey@balsam
+mol_5280462,Vomifoliol,Molecule,Compound,,fruity
+mol_7410,Acetophenone,Molecule,Compound,,mimosa@hawthorn@sweet@acacia@almond@pungent@hawthorne@chemical@flower@bitter@must
+mol_5373729,beta-Ionol,Molecule,Compound,,herbal@floral@sweet@woody@tropical@balsam@violet
+mol_522214,Isopropyl 2-methylbutyrate,Molecule,Compound,,pineapple@ethereal@oily@sweet@fruity@tropical@green
+mol_6450832,Vitispirane,Molecule,Compound,,floral@earthy@woody@fruity
+mol_6428458,Methyl cis-cinnamate,Molecule,Compound,,strawberry@sweet@balsam@cherry@cinnamon
+mol_5366352,Acetaldehyde ethyl cis-3-hexenyl acetal,Molecule,Compound,,
+mol_4564493,19322-27-1,Molecule,Compound,,bready@caramel@cotton@sweet@sugar@candy
+mol_1140,toluene,Molecule,Compound,,paint@sweet
+mol_62424,2-Pentanethiol,Molecule,Compound,,gassy@sulfury
+mol_11251,3-Methyl-2-Butanone,Molecule,Compound,,camphor
+mol_5352539,41519-23-7,Molecule,Compound,,apple@cut grass@fruity@pear@cut privet@green
+mol_11126,2-Methylthiophene,Molecule,Compound,,sulfur@sulfurous@roasted@onion@alliaceous@green
+mol_61052,3-Phenylpropyl propionate,Molecule,Compound,,floral@mimosa@hyacinth@balsam
+mol_196,adipic acid,Molecule,Compound,,odorless
+mol_89316,"Cyclohexene, 4-ethenyl-4-methyl-3-(1-methylethenyl)-1-(1-methylethyl)-, (3R-trans)-",Molecule,Compound,,wood@woody
+mol_356,octane,Molecule,Compound,,alkane@gasoline
+mol_6213,Dimethyl sulfone,Molecule,Compound,,sulfur@burnt@sulfurous
+mol_12305247,CID 12305247,Molecule,Compound,,wood
+mol_5362782,"3-Hexenoic acid, methyl ester",Molecule,Compound,,earthy@sweet@slightly fruity
+mol_65413,3-(Methylthio)-1-hexanol,Molecule,Compound,,leafy@sulfurous@pepper@vegetable@melon@metallic@green
+mol_311,citric acid,Molecule,Compound,,odorless
+mol_142266,Benzyl 3-oxobutanoate,Molecule,Compound,,benzyl acetate@floral@sweet@fruity@benzyl propionate
+mol_19089,(2-Methoxyethyl)benzene,Molecule,Compound,,chrysanthemum@jasmin@rose@floral@metallic@green
+mol_5282110,Cinnamyl acetate,Molecule,Compound,,
+mol_6432005,gamma-Eudesmol,Molecule,Compound,,wax@sweet@waxy
+mol_31211,Vanillylacetone,Molecule,Compound,,vanilla@clove@animal@sweet@ginger@woody@spicy@phenolic
+mol_5352481,"5,6-Epoxy-beta-ionone",Molecule,Compound,,berry@powdery@fruit@sweet@woody@fruity@wood@orris@violet
+mol_42011,"3,6-Nonadien-1-ol",Molecule,Compound,,
+mol_1711944,UNII-3KCT4WMT7E,Molecule,Compound,,ether@flower
+mol_6434541,"(Z,z)-3,6-nonadien-1-ol",Molecule,Compound,,honeydew@green@waxy@oily@sweet@melon@cucumber
+mol_5353545,MLS002702988,Molecule,Compound,,bitter
+mol_529253,Acetoyl butyrate,Molecule,Compound,,butter@berry@acetic@dried berry@creamy@fruity@cheese
+mol_12391,Pentadecane,Molecule,Compound,,alkane@waxy
+mol_11006,Hexadecane,Molecule,Compound,,alkane
+mol_5353547,Cucurbitacine E,Molecule,Compound,,bitter
+mol_31219,Benzyl Propionate,Molecule,Compound,,apple@berry@jasmine@jam@jasmin@banana@strawberry@floral@sweet@fruity@balsam
+mol_5364631,cis-3-Nonen-1-ol,Molecule,Compound,,waxy@fresh@tropical@mushroom@melon rind@green
+mol_5362833,"trans,cis-2,6-Nonadien-1-ol",Molecule,Compound,,leafy@oily@cucumber@violet@green
+mol_641256,"2,4-Hexadien-1-Ol",Molecule,Compound,,herbal@musty@sweet@nutty@almond@green
+mol_145659,Sinensetin,Molecule,Compound,,bitter
+mol_5281680,Quercetagetin,Molecule,Compound,,bitter
+mol_235284,MLS002607979,Molecule,Compound,,bitter
+mol_326240,Nomilin,Molecule,Compound,,bitter
+mol_288227,Valencen,Molecule,Compound,,oil@citrus@orange@asprin@grapefruit@fresh@oily@dry@sweet@woody@green
+mol_5281534,Alpha-Sinensal,Molecule,Compound,,mandarin@citrus@orange
+mol_20797,4674-50-4,Molecule,Compound,,grapefruit peel@citrus@gardenia@woody@grapefruit
+mol_72344,Nobiletin,Molecule,Compound,,bitter
+mol_4453,"1-(4-{[4,5-dihydroxy-6-(hydroxymethyl)-3-[(3,4,5-trihydroxy-6-methyloxan-2-yl)oxy]oxan-2-yl]oxy}-2,6-dihydroxyphenyl)-3-(3-hydroxy-4-methoxyphenyl)propan-1-one",Molecule,Compound,,bland@sweet-like
+mol_5281607,chrysin,Molecule,Compound,,bitter
+mol_5354882,Neryl formate,Molecule,Compound,,rose@herbal@fruity@geranium@tea@green
+mol_11744854,Sabinene hydrate,Molecule,Compound,,balsam@balsamic
+mol_5281697,Scutellarein,Molecule,Compound,,bitter
+mol_6428986,trans-.alpha.-bergaptene,Molecule,Compound,,wood@tea@woody@warm
+mol_3819217,489-53-2,Molecule,Compound,,bitter
+mol_176,acetic acid,Molecule,Compound,,sour@pungent@sharp@vinegar
+mol_589365,Nonyl octanoate,Molecule,Compound,,rose@floral@sweet@mushroom@cognac
+mol_11168,Methyl Thiocyanate,Molecule,Compound,,sulfur
+mol_12405,Docosane,Molecule,Compound,,alkane@waxy
+mol_5364409,Methyl 2-Hexenoate,Molecule,Compound,,pineapple@fatty@earthy@fruity@green
+mol_5541,triacetin,Molecule,Compound,,tropical@mild@bitter@fruity@clean
+mol_12388,Tridecane,Molecule,Compound,,alkane
+mol_2346,benzyl isothiocyanate,Molecule,Compound,,watercress@mild@oily@horseradish@dusty@medicinal
+mol_8698,Butyl Benzoate,Molecule,Compound,,balsamic@amber@mild@fruity@balsam
+mol_7237,O-Xylene,Molecule,Compound,,geranium
+mol_8182,Dodecane,Molecule,Compound,,alkane
+mol_31210,Butyl phenylacetate,Molecule,Compound,,rose@chocolate@honey
+mol_16330,Butyl salicylate,Molecule,Compound,,harsh@clover@ethyl benzoate
+mol_519845,Methyl 3-hydroxyhexanoate,Molecule,Compound,,pineapple@ripe@oily@sweet@woody@fruity@juicy
+mol_5281404,Harmane,Molecule,Compound,,bitter
+mol_21159448,UNII-VD2YQW659E,Molecule,Compound,,
+mol_5365027,cis-2-Nonen-1-ol,Molecule,Compound,,slightly waxy@sweet@melon
+mol_101010,"2-Methyl-4-propyl-1,3-oxathiane",Molecule,Compound,,pineapple@tropica@tropical@galbanum@green
+mol_23367,Benzyl Hexanoate,Molecule,Compound,,apricot@gardenia@jasmin@fruity@green
+mol_243783,Cyclohexyl butyrate,Molecule,Compound,,fruity@apple@pineapple
+mol_537754,3-Mercaptohexyl butyrate,Molecule,Compound,,sulfurous@overripe fruit@fruity@tropical@passion fruit
+mol_518810,3-Mercaptohexyl acetate,Molecule,Compound,,box tree@floral@tropical@fruity@passion fruit@pear
+mol_15824502,UNII-27Y1FYY1BV,Molecule,Compound,,fruity
+mol_62013,3-(Methylthio)hexyl acetate,Molecule,Compound,,vegetable@sulfury@tropical@spicy@green
+mol_5352774,Methyl (Z)-oct-4-enoate,Molecule,Compound,,
+mol_33960,6-Pentyl-2H-pyran-2-one,Molecule,Compound,,coconut@lactonic@almond@waxy@fatty@creamy@mushroom@tonka
+mol_78879,3-Methyl-3-butenyl acetate,Molecule,Compound,,fruity
+mol_92794,Prunin,Molecule,Compound,,bitter
+mol_5365706,"3,6-Nonadien-1-ol, (E,Z)-",Molecule,Compound,,
+mol_17008,Methyl 4-methylvalerate,Molecule,Compound,,
+mol_5366856,"4-Octenoic acid, methyl ester",Molecule,Compound,,pineapple@fresh
+mol_31266,Allyl hexanoate,Molecule,Compound,,pineapple@ethereal@arrack@fatty@sweet@rum@fruity@tropical@cognac
+mol_263620,ethyl 3-acetoxy-2-methylbutanoate,Molecule,Compound,,fruity
+mol_65425,Methyl 4-(methylthio)butyrate,Molecule,Compound,,cabbage@pineapple@sulfury@fruity@cheese
+mol_7943,Dimethyl malonate,Molecule,Compound,,fruity
+mol_6420258,Ethyl 5-hexenoate,Molecule,Compound,,pineapple@fruity
+mol_11593,Acetoxyacetone,Molecule,Compound,,buttery@fruity
+mol_68148,Chavicol,Molecule,Compound,,phenol@medicine@medicinal@phenolic
+mol_5323650,Methyl sorbate,Molecule,Compound,,pungent@fruity@licorice
+mol_526152,Methyl 5-acetoxyhexanoate,Molecule,Compound,,fruity
+mol_12044,Isopropyl Isobutyrate,Molecule,Compound,,citrus@pineapple@sweet@fruity@pear
+mol_5281804,Prunetin,Molecule,Compound,,bitter
+mol_579336,Dihydro-beta-ionol,Molecule,Compound,,floral@woody@amber
+mol_250096,Benzyl tiglate,Molecule,Compound,,earthy@mushroom@balsamic@rose
+mol_62908,Methyl 2-hydroxy-4-methylpentanoate,Molecule,Compound,,musty@sweet@fruity
+mol_6435861,Hexyl (E)-2-hexenoate,Molecule,Compound,,fatty@fruity@green
+mol_517827,103-95-7,Molecule,Compound,,cyclamen@fresh@floral@musty@rhubarb@green
+mol_7820,Dimethyl Succinate,Molecule,Compound,,floral@sweet@fruity@green
+mol_5363741,gamma-Ionone,Molecule,Compound,,floral@woody
+mol_7304,1-Methyl-1H-pyrrole,Molecule,Compound,,smoky@powerful@herbal@woody
+mol_6987,Piperitone,Molecule,Compound,,mint@herbal@fresh@fruit@sweet@minty@medicinal@camphor
+mol_86753,p-Menth-1-en-9-ol,Molecule,Compound,,fruit@herbal@fruity@herb
+mol_62901,Octyl 2-furoate,Molecule,Compound,,tallow@waxy@oily@earthy@creamy@mushroom
+mol_638500,Farnesyl acetate,Molecule,Compound,,oil@wax@rose@floral@oily@green
+mol_23676745,Potassium Sorbate,Molecule,Compound,,odorless
+mol_6431015,Cedr-8-ene,Molecule,Compound,,sweet@woody@fresh@cedar
+mol_31231,4-Methoxyphenylacetone,Molecule,Compound,,anisic@sweet@fruity@balsam@spicy
+mol_660,dihydrocoumarin,Molecule,Compound,,coconut@tobacco@coumarin@herbal@creamy@sweet@cinnamon@almond@tonka
+mol_87793,2-Hexylthiophene,Molecule,Compound,,floral@gassy@fruity@meaty@green
+mol_8363,Benzyl Salicylate,Molecule,Compound,,herbal@oily@sweet@clean@balsam
+mol_62384,"2,2,4-Trimethyl-1,3-dioxolane",Molecule,Compound,,raw@potato@vegetable@earthy@green
+mol_5365909,2-Methyl-2-Pentenoic Acid,Molecule,Compound,,
+mol_6435866,2-Methyl-3-pentenoic acid,Molecule,Compound,,hazelnut@cranberry
+mol_520455,Octyl 2-methylbutyrate,Molecule,Compound,,musty@fruity@waxy@green
+mol_61334,4166-20-5,Molecule,Compound,,brown@molasses@caramel@toffee@bread@sweet@sugar@fruity@tropical@baked
+mol_62328,Terpinyl propionate,Molecule,Compound,,citrus@geranium@tropical@old wood@green@herbal@bitter
+mol_6427135,p-Menthene-8-thiol,Molecule,Compound,,resinous@sulfury@aromatic@woody@naphthyl@grapefruit
+mol_5352830,4-DECENYL ACETATE (Z),Molecule,Compound,,oily@rose@floral@spicy
+mol_778574,Isobutyl cinnamate,Molecule,Compound,,
+mol_89306,2-Bornyl propionate,Molecule,Compound,,turpentine@fruit@woody@pungent@lavender@pine@camphor
+mol_8863,Hydroxycitronellal dimethyl acetal,Molecule,Compound,,lily@rose acetate@waxy@green
+mol_61031,2-Methylundecanal,Molecule,Compound,,citrus@tuberose@amber@moss@fresh@waxy@coumarinic@aldehydic@metallic
+mol_17697,Pentadecanal,Molecule,Compound,,waxy@fresh
+mol_61781,Limonen-10-yl acetate,Molecule,Compound,,minty@sweet@fruity@mild
+mol_6430738,"cis-limonene 1,2 oxide",Molecule,Compound,,citrus@fresh
+mol_10856614,Alpha-Selinene,Molecule,Compound,,amber
+mol_6428089,Methyl dl-jasmonate,Molecule,Compound,,jasmine
+mol_449290,(+)-trans-Limonene oxide,Molecule,Compound,,green
+mol_3879,lanatoside C,Molecule,Compound,,fatty@metallic
+mol_86597,alpha-Bisabolene,Molecule,Compound,,spicy@balsamic
+mol_6436627,Ocimen quintoxide,Molecule,Compound,,citrus@herbal@sweet@woody@celery@minty@spicy@green
+mol_6370843,"(1Z,4Z)-germacrene B",Molecule,Compound,,spice@earthy@woody@earth@wood@spicy
+mol_14257,Undecane,Molecule,Compound,,alkane
+mol_8141,Nonane,Molecule,Compound,,alkane@gasoline
+mol_521334,gamma-Selinene,Molecule,Compound,,wood@woody
+mol_330573,(-)-cis-Carveol,Molecule,Compound,,caraway@spearmint
+mol_519764,.beta.-Sesquiphellandrene,Molecule,Compound,,wood@woody@herbal@fruity
+mol_7738,4-Methoxybenzyl Alcohol,Molecule,Compound,,caramel@chocolate@powdery@vanilla@rose@lilac@floral@sweet@honey@hawthorn@hyacinth@flower
+mol_125,4-hydroxybenzyl alcohol,Molecule,Compound,,coconut@bitter@sweet@fruity@almond
+mol_17029,"9-Octadecenal, (9E)-",Molecule,Compound,,
+mol_20748,Methyl cyclohexanecarboxylate,Molecule,Compound,,berry@pineapple@fruit@ester@estery@fruity@milk
+mol_67521,"1,2,3,5,6-Pentathiepane",Molecule,Compound,,mushroom
+mol_79828,"Tetrasulfide, dimethyl",Molecule,Compound,,sulfur@garlic@cabbage@meaty
+mol_11002,Dibutyl sulfide,Molecule,Compound,,rose@herbal@violet-leaf@geranium@grassy@green
+mol_57501028,2-[(Methylthio)methyl]-2-butenal,Molecule,Compound,,burnt@cabbage@roasted@onion@matches@cooked
+mol_521873,"2-Furanmethanethiol, 5-methyl-",Molecule,Compound,,sulfur@roast@sulfurous@roasted@coffee
+mol_61134,Benzyl butyl ether,Molecule,Compound,,floral@rose
+mol_97730,2-Nonenoic acid,Molecule,Compound,,fatty
+mol_7146,2-Phenylpropanal,Molecule,Compound,,lilac@sharp@fresh@floral@leaf@hyacinth@green
+mol_162293,"2,4-Dimethyl-5-ethylthiazole",Molecule,Compound,,roasted@earthy@earth@nutty@meaty
+mol_20995,2-Pentylthiophene,Molecule,Compound,,fatty@fruit@sweet@fruity@cranberry
+mol_138818,Methanedithiol,Molecule,Compound,,pungent
+mol_14109402,Ganoderic acid A,Molecule,Compound,,bitter
+mol_21712,5550-12-9,Molecule,Compound,,
+mol_85053,2-Ethylthiazole,Molecule,Compound,,nutty@green
+mol_8058,Hexane,Molecule,Compound,,alkane
+mol_235414,Oxacyclohexadecan-2-one,Molecule,Compound,,powdery@musky@animal@musk@fruity@natural
+mol_29025,Verbenone,Molecule,Compound,,
+mol_12304610,UNII-193IW486Z8,Molecule,Compound,,
+mol_519662,l-.alpha.-Cadinol,Molecule,Compound,,wood@herb
+mol_28930,alpha-Fenchene,Molecule,Compound,,camphor
+mol_5281617,Genkwanin,Molecule,Compound,,bitter
+mol_7966,Cyclohexanol,Molecule,Compound,,phenol@menthol@camphor
+mol_641294,4-Methoxycinnamaldehyde,Molecule,Compound,,vanilla@floral@sweet@cherry@spicy@cinnamon
+mol_94164,Santalene,Molecule,Compound,,woody
+mol_10534,"Bicyclo[2.2.1]heptane, 2-methyl-3-methylene-2-(4-methyl-3-pentenyl)-, (1S-exo)-",Molecule,Compound,,woody
+mol_641298,2-Methoxycinnamaldehyde,Molecule,Compound,,oily@paper@sweet@woody@cassia@cinnamon
+mol_10407,(E)-.beta.-Farnesene,Molecule,Compound,,citrus@green
+mol_1549040,cis-Anethole,Molecule,Compound,,anise
+mol_10975,Myrcenol,Molecule,Compound,,floral@citrus@lavender@fresh
+mol_67179,(+)-Linalool,Molecule,Compound,,floral@sweet@lavender@petitgrain
+mol_15560285,(+)-gamma-Gurjunene,Molecule,Compound,,musty
+mol_1549045,cis-Methylisoeugenol,Molecule,Compound,,bitter@clove@spicy@mild
+mol_91457,beta-Eudesmol,Molecule,Compound,,wood@green
+mol_521380,"Naphthalene, 1,2,4a,5,8,8a-hexahydro-4,7-dimethyl-1-(1-methylethyl)-",Molecule,Compound,,woody@green
+mol_7967,Cyclohexanone,Molecule,Compound,,minty@acetone
+mol_107152,"Azulene, 1,2,3,4,5,6,7,8-octahydro-1,4-dimethyl-7-(1-methylethenyl)-, (1S,4S,7R)-",Molecule,Compound,,peppery@balsamic@sweet@woody@balsam@wood
+mol_1201518,(-)-Borneol,Molecule,Compound,,woody@pine@camphor
+mol_8187,10-Undecenal,Molecule,Compound,,citrus@rose@waxy@mandarin@fatty@aldehydic@soapy
+mol_10231,Dillapiole,Molecule,Compound,,wood@spice
+mol_13561,6-Undecanone,Molecule,Compound,,
+mol_6430180,(Z)-4-Dodecenal,Molecule,Compound,,
+mol_5018391,Sedanolide,Molecule,Compound,,herbal
+mol_162392,9-Decenal,Molecule,Compound,,dewy@rose@waxy@floral@aldehydic
+mol_62653,tridec-2-enal,Molecule,Compound,,
+mol_220674,L-Menthyl acetate,Molecule,Compound,,mint@orange@rose@herbal@melon@fruity@mango@camphoraceous@tea@raspberry@minty
+mol_19244,Neoisomenthol,Molecule,Compound,,menthol
+mol_5367698,cis-3-Hexenyl phenylacetate,Molecule,Compound,,kiwi@rose@waxy@sweet@beany@honey@tropical@pea@green
+mol_6432469,Isomenthone,Molecule,Compound,,minty
+mol_16724,d-Carvone,Molecule,Compound,,caraway@bread@spice
+mol_61942,Piperitenone oxide,Molecule,Compound,,minty@herbal
+mol_439250,(-)-Limonene,Molecule,Compound,,peppery@herbal@camphoraceous@terpene@pine
+mol_439570,(-)-Carvone,Molecule,Compound,,mint@herbal@sweet@minty@spearmint
+mol_70962,(+)-Isomenthone,Molecule,Compound,,minty
+mol_107561,(-)-piperitone,Molecule,Compound,,minty@pungent@peppermint
+mol_443167,(+)-isodihydrocarvone,Molecule,Compound,,herbal@herb@warm
+mol_586292,Dill ether,Molecule,Compound,,dill
+mol_7657,Benzyl ether,Molecule,Compound,,chocolate@rose@earthy@mushroom@sweet@fruity@cherry@almond@plastic
+mol_10248,Elemicin,Molecule,Compound,,flower@spice
+mol_24473,Dihydrocarvone,Molecule,Compound,,warm@powerful@herbal@minty@spearmint
+mol_176983,"p-Mentha-1,3,8-triene",Molecule,Compound,,woody@herbal@turpentine@camphor
+mol_443160,(+)-alpha-phellandrene,Molecule,Compound,,dill
+mol_638024,piperine,Molecule,Compound,,pepper@animal
+mol_14525,Fenchone,Molecule,Compound,,earthy@cedarleaf@camphor@thuja@herbal@woody@bitter
+mol_354616,Gentianine,Molecule,Compound,,bitter
+mol_16591,Allyl Propyl Disulfide,Molecule,Compound,,garlic@onion@alliaceous@green
+mol_520895,"3,5-Diethyl-1,2,4-trithiolane",Molecule,Compound,,sulfurous
+mol_13367,Allyl Mercaptan,Molecule,Compound,,sulfurous@roasted@garlic@onion@alliaceous
+mol_10722,2-Methylbenzaldehyde,Molecule,Compound,,cherry
+mol_62434,Allyl Methyl Disulfide,Molecule,Compound,,garlic@onion@alliaceous@green
+mol_61926,Allyl Methyl Trisulfide,Molecule,Compound,,garlic@onion@creamy@alliaceous
+mol_57370186,156420-69-8,Molecule,Compound,,
+mol_12514,"2,5-Dimethylthiophene",Molecule,Compound,,nutty@sulfury
+mol_98280,2-amino-3-(prop-2-en-1-ylsulfanyl)propanoic acid,Molecule,Compound,,roasted@cooked
+mol_66282,Allyl methyl sulfide,Molecule,Compound,,garlic@onion@alliaceous
+mol_68960,Isobutyl isothiocyanate,Molecule,Compound,,green
+mol_16592,Methyl propyl disulfide,Molecule,Compound,,mustard@onion@tomato@radish@sulfury
+mol_8118,Propyl sulfide,Molecule,Compound,,garlic@onion
+mol_5319765,Methyl propyl trisulfide,Molecule,Compound,,sulfurous@garlic@onion@metallic@green
+mol_7041,"2,6-Dimethoxyphenol",Molecule,Compound,,smoke@powdery@balsamic@smoky@bacon@phenol@woody@medicine@phenolic
+mol_25916,"3-Ethyl-2,5-dimethylpyrazine",Molecule,Compound,,roast@roasted@potato@cocoa@nutty
+mol_75552,Diallyl tetrasulfide,Molecule,Compound,,strong@garlic@onion
+mol_11617,Diallyl Sulfide,Molecule,Compound,,sulfurous@garlic@onion@horseradish@metallic
+mol_9793905,S-allyl-L-cysteine,Molecule,Compound,,
+mol_16590,Diallyl Disulfide,Molecule,Compound,,garlic@onion@metallic@alliaceous
+mol_5462988,"methyl (9E,12Z)-octadeca-9,12-dienoate",Molecule,Compound,,bland
+mol_57357963,33368-82-0,Molecule,Compound,,sulfurous@alliaceous
+mol_12377,Dipropyl disulfide,Molecule,Compound,,burnt@onion@sulfury@earthy@green
+mol_16315,Diallyl trisulfide,Molecule,Compound,,garlic@onion@metallic@green
+mol_31404,"2,6-Di-tert-butyl-4-methylphenol",Molecule,Compound,,mild@vanilla@musty@camphor@phenolic
+mol_10451,"1,3-Dithiane",Molecule,Compound,,roasted@alliaceous
+mol_5315594,AC1NST8Q,Molecule,Compound,,herbal@herb
+mol_75427,(R)-(+)-Citronellal,Molecule,Compound,,citrus@herbal@fresh
+mol_62913,"2,5-Diethyltetrahydrofuran",Molecule,Compound,,caramel@sweet@herbal
+mol_61290,Methyl citronellate,Molecule,Compound,,apple@brandy@waxy@floral@sweet@fruity@geranium
+mol_3084331,T-Muurolol,Molecule,Compound,,spicy@herbal@weak spice@herb
+mol_7136,Acetyleugenol,Molecule,Compound,,carnation@spice@clove@malt@fresh@floral@woody@sweet
+mol_66751,Octyl benzoate,Molecule,Compound,,fruity@balsam
+mol_61200,2-Hydroxy-4-methylbenzaldehyde,Molecule,Compound,,almond@bitter@phenolic
+mol_642875,(-)-Mintlactone,Molecule,Compound,,
+mol_9989713,CID 9989713,Molecule,Compound,,mint@apple@rose@fresh@green@woody@bergamot@grapefruit
+mol_443162,(-)-alpha-Terpineol,Molecule,Compound,,floral@lilac
+mol_520148,Phenethyl 2-methylbutyrate,Molecule,Compound,,rose@waxy@floral@sweet@tropical@green
+mol_94174,"(1aR,4S,4aS,7R,7aS)-1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",Molecule,Compound,,herbal@sweet@fruity@tropical@minty@green
+mol_519158,3-Decanol,Molecule,Compound,,orange@floral@musty@fatty@mushroom
+mol_62375,Benzaldehyde dimethyl acetal,Molecule,Compound,,wine@sharp@floral@hummus@fruity@almond@green
+mol_521253,(-)-Zingiberene,Molecule,Compound,,fresh@sharp@spice
+mol_442009,carnosol,Molecule,Compound,,bitter
+mol_528708,.alpha.-Calacorene,Molecule,Compound,,wood@woody
+mol_94060,58461-27-1,Molecule,Compound,,herbal@herb
+mol_5318103,AC1NSWDQ,Molecule,Compound,,herbal@herb
+mol_10224,483-77-2,Molecule,Compound,,spice@herb
+mol_31408,Nopol,Molecule,Compound,,citrus@balsamic@herbal@sweet@pine
+mol_65724,Verbenone,Molecule,Compound,,celery@menthol@camphor
+mol_92221,(+)-Camphene,Molecule,Compound,,fir@herbal@fresh@woody@camphor
+mol_24434,Potassium Nitrate,Molecule,Compound,,odorless
+mol_11027,3-Thujanone,Molecule,Compound,,cedarleaf
+mol_111274,UNII-R1AUQ945JN,Molecule,Compound,,mint@minty@fresh
+mol_22227,d-Dihydrocarvone,Molecule,Compound,,minty@herbal
+mol_6028462,Angelaldehyde,Molecule,Compound,,strong@fruit@green
+mol_91496,"Limonene 1,2-epoxide",Molecule,Compound,,fruit
+mol_442462,Carvone oxide,Molecule,Compound,,mint@caraway@sweet@spearmint@spicy
+mol_442482,(R)-(-)-alpha-Phellandrene,Molecule,Compound,,terpene@medicinal
+mol_8176,Octyl formate,Molecule,Compound,,orange@rose@waxy@fruity@cucumber
+mol_238782,"5,7-Dihydroxyflavanone",Molecule,Compound,,bitter
+mol_68346,Artemisia ketone,Molecule,Compound,,mint@berry@herbal@honey@herb@green
+mol_11368078,"(E,E)-2,4-Decadienoic isobutylamide",Molecule,Compound,,herbal@spicy
+mol_69963,5-Hexen-1-ol,Molecule,Compound,,green
+mol_521332,STK020088,Molecule,Compound,,amber@clary@sweet@woody@balsam@weedy
+mol_11467,gamma-Terpineol,Molecule,Compound,,lilac@terpineol
+mol_19603,2-Heptylfuran,Molecule,Compound,,lactonic@roasted@fatty@oily@nutty@green
+mol_231325,1-(furan-2-yl)pentan-1-one,Molecule,Compound,,caramel@sweet
+mol_31492,"2,4,5-Trimethyl-3-Oxazoline",Molecule,Compound,,caramel@musty@wood@nutty@green
+mol_8106,1-Hexanethiol,Molecule,Compound,,sulfur@burnt@sulfurous@roasted@garlic@fat@sulfury@fatty@meaty
+mol_28906,"3,5-Diethyl-2-Methylpyrazine",Molecule,Compound,,nutty@vegetable@meaty@baked
+mol_33032,L-glutamic acid,Molecule,Compound,,yeast@bread@baked@mild
+mol_8185,10-Undecen-1-Ol,Molecule,Compound,,citrus@ozone@waxy@fresh@floral@clean
+mol_61875,Dec-4-enal,Molecule,Compound,,fatty@citrus@orange@aldehydic
+mol_61337,Allyl 2-furoate,Molecule,Compound,,jam@caramel@fruity
+mol_8013,"1,3-Propanedithiol",Molecule,Compound,,sulfurous@meaty
+mol_13233,Trithioacetone,Molecule,Compound,,burnt@sulfurous@earthy@blackberry@green
+mol_61045,"2,6-Dimethylthiophenol",Molecule,Compound,,roasted@sulfurous@sulfury@metallic@meaty@phenolic
+mol_519823,3-Methyl-2-butanethiol,Molecule,Compound,,beefy@meaty@repulsive
+mol_5362563,"2,4-Dimethyl-5-vinylthiazole",Molecule,Compound,,nutty@cocoa
+mol_15877,2-Methyl-1-butanethiol,Molecule,Compound,,bloody@sulfurous@meaty
+mol_520191,"3-Acetyl-2,5-dimethylthiophene",Molecule,Compound,,burnt@roasted@meaty
+mol_8077,Diethyl Disulfide,Molecule,Compound,,garlic@onion@ripe@gassy@greasy
+mol_7969,Benzenethiol,Molecule,Compound,,garlic@penetrating@repulsive
+mol_14491,"1,6-Hexanedithiol",Molecule,Compound,,fatty@burnt@meaty
+mol_10902,"1,2-Ethanedithiol",Molecule,Compound,,sulfury
+mol_6421281,"2,4,7-Tridecatrienal, (E,Z,Z)-",Molecule,Compound,,
+mol_6430759,2-trans-6-cis-Dodecadienal,Molecule,Compound,,
+mol_14475,2-Methylheptanoic Acid,Molecule,Compound,,butter@sweaty@waxy@green@milk@cheese
+mol_61715,3-Isobutylpyridine,Molecule,Compound,,strong@aromatic
+mol_5362572,67860-38-2,Molecule,Compound,,burnt@meaty
+mol_21828,"2-Methyl-1,3-dithiolane",Molecule,Compound,,sulfur@sulfurous@smoky@vegetable@savory@alliaceous
+mol_520144,1-Mercapto-2-propanone,Molecule,Compound,,
+mol_62128,2-Methyl-3-tetrahydrofuranthiol,Molecule,Compound,,sulfurous@roasted@meat@chicken@beef
+mol_13016,Benzyl methyl sulfide,Molecule,Compound,,burnt@roasted@pork@lamb@chicken@beef
+mol_61955,furan-2-ylmethyl pentanoate,Molecule,Compound,,apple@cheesy@pineapple@sweet@tropical@fruity
+mol_61918,2-Acetyl-3-ethylpyrazine,Molecule,Compound,,potato@tomato@oily@earthy@nutty@popcorn@corn@chip
+mol_62105,"2,5-Dimethyl-1,4-dithiane-2,5-diol",Molecule,Compound,,bouillon@onion@pork@savory@lamb@chicken
+mol_440968,(-)-alpha-Pinene,Molecule,Compound,,resinous@warm@sharp@fresh@pine
+mol_12779,Benzyl methyl disulfide,Molecule,Compound,,cabbage@sulfurous@vegetable@metallic@green
+mol_60998,Isobutyl phenylacetate,Molecule,Compound,,chocolate@amber@floral@sweet@honey
+mol_529056,101517-87-7,Molecule,Compound,,cocoa@roasted@peanut
+mol_5362661,2-Isopropyl-5-methyl-2-hexenal,Molecule,Compound,,
+mol_228548,"4,4-Dimethoxy-2-butanone",Molecule,Compound,,alcoholic@ethereal@bitter@musty@nutty
+mol_84234,Methyl phenyl disulfide,Molecule,Compound,,turnup@pungent@radish
+mol_5429,theobromine,Molecule,Compound,,bitter
+mol_578817,"3,5-Dimethyl-2-isobutylpyrazine",Molecule,Compound,,hazelnut@earthy@cocoa@musty
+mol_61155,2-Methoxyphenyl acetate,Molecule,Compound,,powdery@spice@smoky@clove@walnut@sweet@woody@dry
+mol_7531,2-Methyl-1-phenyl-2-propanol,Molecule,Compound,,rhubarb@rose@green@cortex@clean@floral@bitter@oily
+mol_60995,"(2,2-Dimethoxyethyl)benzene",Molecule,Compound,,hyacinth@mushroom@earthy@green@rosy@foliage@floral@bitter
+mol_19188,Phenoxyacetic Acid,Molecule,Compound,,sour@sweet
+mol_5281707,Coumestrol,Molecule,Compound,,bitter
+mol_5281222,butein,Molecule,Compound,,bitter
+mol_5986428,"2,4-Pentadienal",Molecule,Compound,,
+mol_5377381,"5,7-Dihydroxyisoflavone",Molecule,Compound,,bitter
+mol_5368103,"1-Butene, 1-(methylthio)-, (E)-",Molecule,Compound,,sulfurous
+mol_6210220,2-Methyl-3-(2-furyl)propenal,Molecule,Compound,,woody@herbal@spice@cinnamon
+mol_8003,Pentane,Molecule,Compound,,alkane
+mol_5281614,Fisetin,Molecule,Compound,,bitter
+mol_12146,Cyclohexyl Acetate,Molecule,Compound,,musty@sweet@fruity@ethereal
+mol_637759,Benzalacetone,Molecule,Compound,,butter@spice@vanilla@jam@floral@creamy@anise@sweet@balsam@cherry@rhubarb@almond@cinnamon
+mol_72304,Isoflavone,Molecule,Compound,,bitter
+mol_5610,tyramine,Molecule,Compound,,mild@rubbery@meaty@dirty@cooked@phenolic
+mol_61229,4-Formyl-2-methoxyphenyl acetate,Molecule,Compound,,powdery@vanilla@sweet@creamy@heliotropin
+mol_5362588,81925-81-7,Molecule,Compound,,raw@hazelnut@nut@filbert@sweet@ketonic@myrcene@nut skin@nutty
+mol_5354763,Allyl crotonate,Molecule,Compound,,
+mol_7929,M-Xylene,Molecule,Compound,,plastic
+mol_69600,2-Hydroxy-4-methoxybenzaldehyde,Molecule,Compound,,vanillin
+mol_3591866,Oxacycloheptadec-7-en-2-one,Molecule,Compound,,
+mol_61304,Heptyl 2-methylpropanoate,Molecule,Compound,,apple@orange@warm@apricot@grape@floral@sweet@fruity@cherry@pear@raspberry@green
+mol_15600,Decane,Molecule,Compound,,alkane
+mol_16537,Terpinyl formate,Molecule,Compound,,citrus@floral@bitter@fruity@lavender
+mol_523035,"2,3-Dehydro-1,8-cineole",Molecule,Compound,,mint@lemon
+mol_6473881,parthenolide,Molecule,Compound,,bitter
+mol_5281428,Artemorin,Molecule,Compound,,bitter
+mol_3473,gingerol,Molecule,Compound,,pungent
+mol_5281544,Oleuropein,Molecule,Compound,,bitter
+mol_2757,Cinchonidine,Molecule,Compound,,bitter
+mol_10353,p-MENTHAN-8-OL,Molecule,Compound,,lime@woody@sweet@pine@terpenic
+mol_5281701,Tricetin,Molecule,Compound,,bitter
+mol_79990,"4-Ethyl-1,2-dimethoxybenzene",Molecule,Compound,,musty@earthy
+mol_13854,1H-Pyrrole-2-carbaldehyde,Molecule,Compound,,ethereal
+mol_7523,2-Ethylpyridine,Molecule,Compound,,grassy@grass@green
+mol_101115,"2,6,6-trimethyl-2-hydroxycyclohexanone",Molecule,Compound,,tobacco@sweet@herbal
+mol_10934,"2,4-Dimethylthiazole",Molecule,Compound,,rubber@beefy@mold@roasted@barley@coffee@tea
+mol_12365893,"2-Pentenal, (Z)-",Molecule,Compound,,apple@orange@tomato@pungent@green
+mol_6439585,Acetylvalerenolic acid,Molecule,Compound,,odorless
+mol_26332,2-Ethyl-6-Methylpyrazine,Molecule,Compound,,potato@roasted
+mol_6438070,34686-71-0,Molecule,Compound,,peach@coconut@jasmin@waxy@creamy
+mol_6427788,UNII-89JV2MJ158,Molecule,Compound,,woody
+mol_5363896,4-Methyl-2-phenyl-2-pentenal,Molecule,Compound,,powdery@rose@sweet@cocoa@nutty
+mol_6997366,(E)-hex-2-enoate,Molecule,Compound,,warm@must@powerful@fat@herbal@sweet@fruity
+mol_7725,p-Tolualdehyde,Molecule,Compound,,cherry@deep@fruity@phenolic
+mol_12858404,(r)-(+)-dihydro-alpha-ionone,Molecule,Compound,,warm@herbal@earthy@woody@orris@raspberry@violet
+mol_5374527,beta-Damascone,Molecule,Compound,,apple@tobacco@berry@blackcurrant@rose@floral@plum@fruity@honey
+mol_6427787,UNII-P6B6JD2N2Z,Molecule,Compound,,citrus@green
+mol_7975,2-Methylpyridine,Molecule,Compound,,bitter@sweat
+mol_185635,28374-89-2,Molecule,Compound,,bitter
+mol_12105,3-Methylbenzaldehyde,Molecule,Compound,,benzaldehyde@sweet@fruity@cherry@phenolic
+mol_25021769,"2-Propen-1-one, 3-(4-hydroxyphenyl)-1-phenyl-",Molecule,Compound,,bitter
+mol_371257,Oxycanthine,Molecule,Compound,,bitter
+mol_88460,Galegine sulfate,Molecule,Compound,,bitter
+mol_12376292,UNII-M41Y60O5BZ,Molecule,Compound,,grass@powerful@gassy@fruity@green
+mol_551084,4883-60-7,Molecule,Compound,,tobacco@powdery@phenolic@woody@clean@nutty@spicy@dry
+mol_6548,Tetrahydrolinalool,Molecule,Compound,,lilac@floral@oily@lily@woody@tea@bois de rose
+mol_16741,Phenethyl isothiocyanate,Molecule,Compound,,horseradish@watercress@bitter@green@gooseberry
+mol_7918,Acetic Anhydride,Molecule,Compound,,sharp@vinegar
+mol_155007,Lilac aldehyde,Molecule,Compound,,floral@lilac
+mol_87436,4-Pentenyl isothiocyanate,Molecule,Compound,,horseradish@mustard
+mol_1550890,Cinnamyl cinnamate,Molecule,Compound,,
+mol_61007,4-(4-Methoxyphenyl)-2-butanone,Molecule,Compound,,dried raspberry@cassie@rose@sweet@fruity@cherry@absolute@raspberry
+mol_9015,4-Methoxyphenol,Molecule,Compound,,phenolic@bitter
+mol_155626,"P-Mentha-2,8-dien-1-ol",Molecule,Compound,,
+mol_8900,Heptane,Molecule,Compound,,alkane@ethereal@sweet
+mol_5280435,Phytol,Molecule,Compound,,powdery@delicate@waxy@floral@balsam@flower
+mol_122485,"(1r,4r)-4-isopropyl-1-methylcyclohex-2-en-1-ol",Molecule,Compound,,herb
+mol_8658,2-Methoxybenzaldehyde,Molecule,Compound,,hawthorn@powdery@sweet@vanilla@almond@acetophenone@guaiacol@bitter
+mol_7335,Carvyl Acetate,Molecule,Compound,,sweet@fruity@minty@spearmint@green
+mol_24832101,"Santalol, alpha- and beta-",Molecule,Compound,,woody@sweet@sandalwood@deep
+mol_86818,2-methyl-3-[4-(propan-2-yl)cyclohex-1-en-1-yl]propanal,Molecule,Compound,,herbal@spicy
+mol_5363291,cis-3-Hexenyl pyruvate,Molecule,Compound,,banana peel@oily@melon rind@tea@cucumber skin@green
+mol_66093,Valerophenone,Molecule,Compound,,balsam@valerian
+mol_94217,"p-Menth-8-ene-1,2-diol",Molecule,Compound,,cool@minty
+mol_6428995,cis-Cinnamaldehyde,Molecule,Compound,,spicy@cinnamon
+mol_667450,AC1LDI49,Molecule,Compound,,bitter
+mol_519857,Cubenol,Molecule,Compound,,green tea@spice@herb@herbal@tea@spicy@green
+mol_8201,Methyl Stearate,Molecule,Compound,,oily@fat@waxy
+mol_8181,Methyl Palmitate,Molecule,Compound,,oily@fatty@waxy
+mol_3026,dibutyl phthalate,Molecule,Compound,,faint
+mol_1549041,cis-Isoeugenol,Molecule,Compound,,clove@spicy
+mol_11569,3-Methoxybenzaldehyde,Molecule,Compound,,anisic
+mol_12658395,Clove Oil,Molecule,Compound,,
+mol_15558051,WLN: R1U1VO1R,Molecule,Compound,,peach@chocolate@pineapple@apricot@floral@sweet@fruity@balsam@cherry
+mol_526762,"1,3-p-Menthadien-7-al",Molecule,Compound,,fatty@fat@spicy@spice
+mol_7465,4-Isopropylphenol,Molecule,Compound,,woody@medicinal@spicy@warm
+mol_62117,56424-87-4,Molecule,Compound,,
+mol_65575,Cedrol,Molecule,Compound,,soft@cedarwood@sweet@woody@dry
+mol_5275726,5-hydroxy-1-(4-hydroxy-3-methoxyphenyl)tetradecan-3-one,Molecule,Compound,,woody@musk
+mol_6552009,Borneol,Molecule,Compound,,earthy@pine@camphor
+mol_86752,4-Menthen-8-ol,Molecule,Compound,,metal@ginger
+mol_6857681,beta-SANTALOL,Molecule,Compound,,woody
+mol_68316,Perillen,Molecule,Compound,,wood@woody
+mol_27208,beta-Bisabolol,Molecule,Compound,,lemon@citrus@herbal@fresh@floral@sweet@tangy@herb
+mol_442384,5986-55-0,Molecule,Compound,,patchouli@earthy@powdery@camphor
+mol_227829,Guaiol,Molecule,Compound,,balsamic@mild@rose@wood@tea@guaiacwood
+mol_1548943,Capsaicin,Molecule,Compound,,herbal@warm@mild
+mol_94378,Paradol,Molecule,Compound,,herbal@spicy
+mol_5364430,Ethyl elaidate,Molecule,Compound,,tallow@milky@waxy@fatty@oily@dairy
+mol_80790,Carvacryl methyl ether,Molecule,Compound,,leafy@herbal@spicy
+mol_14235,Myrcenyl acetate,Molecule,Compound,,citrus@floral@woody@nutmeg@bergamot@lavender
+mol_443156,(+)-3-Carene,Molecule,Compound,,lemon@sweet
+mol_565690,Menthyl isovalerate,Molecule,Compound,,
+mol_7393,4-tert-Butylphenol,Molecule,Compound,,leather@oakmoss
+mol_61153,2-Methoxystyrene,Molecule,Compound,,nutty@ether@herbal@green
+mol_287687,"Carotol, (+)-",Molecule,Compound,,pleasant@mild
+mol_7888,Hydroxycitronellal,Molecule,Compound,,waxy@floral@lily@sweet@tropical@melon@green
+mol_313,hydrochloric acid,Molecule,Compound,,
+mol_101716,Globulol,Molecule,Compound,,floral@rose
+mol_521185,"4,8-Methanoazulen-9-ol, decahydro-2,2,4,8-tetramethyl-, stereoisomer",Molecule,Compound,,spicy@earthy@woody@earth
+mol_61125,beta-Caryophyllene alcohol,Molecule,Compound,,warm@moss@earthy@woody@earth@spicy
+mol_11746218,Caryophyllene alcohol,Molecule,Compound,,spice@moss@earthy@earth@spicy
+mol_22833654,HMDB05796,Molecule,Compound,,bitter
+mol_387977,Curcumenol,Molecule,Compound,,fatty@fresh
+mol_10817,1-(4-Methylphenyl)ethanol,Molecule,Compound,,powdery@floral@sweet@hawthorn@nutty
+mol_6919,2-Furoic Acid,Molecule,Compound,,odorless
+mol_5320722,Propenyl propyl disulfide,Molecule,Compound,,onion@sulfurous@cooked
+mol_522459,Methyl pentyl disulfide,Molecule,Compound,,onion@sulfurous
+mol_9473,Piperonyl Acetate,Molecule,Compound,,hawthorn@sweet@metallic@strawberry@jam@floral@bitter
+mol_5352460,68698-59-9,Molecule,Compound,,apple@banana@waxy@grape@pear@green
+mol_527435,3-Mercapto-2-methylpentanal,Molecule,Compound,,onion@sulfurous
+mol_237332,5-Hydroxymethylfurfural,Molecule,Compound,,caramel@waxy@fatty@musty@cardboard
+mol_6430888,227456-27-1,Molecule,Compound,,onion@sulfurous
+mol_5366552,"Disulfide, methyl 1-propenyl",Molecule,Compound,,
+mol_11240503,2-Mercapto-2-Methyl-1-Pentanol,Molecule,Compound,,sulfurous
+mol_529388,UNII-H5E892YJGG,Molecule,Compound,,
+mol_53472027,D-Isoleucine Methyl Ester Hydrochloride,Molecule,Compound,,
+mol_98781,Allyl propyl sulfide,Molecule,Compound,,garlic@onion@green
+mol_11094547,(Z)-Hex-4-enal,Molecule,Compound,,vegetable@green
+mol_522458,Butyl propyl disulfide,Molecule,Compound,,sulfurous
+mol_119900,valofin,Molecule,Compound,,cooling@bitter@woody@sweet@fruity
+mol_81964,2-Phenylethyl pentanoate,Molecule,Compound,,rose@fruity@leaf
+mol_7459,p-Menthane,Molecule,Compound,,pine
+mol_3018936,80417-97-6,Molecule,Compound,,hay@coconut@coumarin@tonka
+mol_5354896,alpha-Methyl cinnamaldehyde,Molecule,Compound,,cassia@sweet@spicy@cinnamon
+mol_27867,Menthyl acetate,Molecule,Compound,,camphoraceous@orange@raspberry@melon
+mol_7600,102-19-2,Molecule,Compound,,chocolate@castoreum@jasmine@animal@cocoa@sweet@honey@balsam@mango
+mol_62433,Pentyl valerate,Molecule,Compound,,apple@fruity@ripe
+mol_656566,AC1LCV7P,Molecule,Compound,,bitter
+mol_78160,Erucin,Molecule,Compound,,cabbage@radish
+mol_5399110,(2R)-2-isothiocyanatobutane,Molecule,Compound,,green
+mol_9601691,Glucobrassicin,Molecule,Compound,,bitter
+mol_5364920,trans-2-Penten-1-ol,Molecule,Compound,,mushroom@green
+mol_6911854,Sinigrin,Molecule,Compound,,bitter
+mol_75263,Isopropyl isothiocyanate,Molecule,Compound,,mustard@pungent
+mol_76922,3-Butenyl isothiocyanate,Molecule,Compound,,pungent@aromatic
+mol_62351,3-(Methylthio)propyl isothiocyanate,Molecule,Compound,,horseradish@earthy@vegetable@sulfurous
+mol_11613,Butyl isothiocyanate,Molecule,Compound,,sulfur@citrus@wine_like@vegetable@sulfury@fatty@floral@earthy@woody@pungent@fruity@herbaceous@nutty@meaty@spicy@green
+mol_78120,Hexyl isothiocyanate,Molecule,Compound,,sharp@green
+mol_11167,Methyl Isothiocyanate,Molecule,Compound,,horseradish@mustard@pungent
+mol_184852,6-isothiocyanatohex-1-ene,Molecule,Compound,,
+mol_10966,Ethyl isothiocyanate,Molecule,Compound,,garlic@mustard@pungent
+mol_165224,1-Isothiocyanato-6-(methylthio)hexane,Molecule,Compound,,radish
+mol_206037,Berteroin,Molecule,Compound,,cabbage@radish
+mol_77840,2-Vinylpyrazine,Molecule,Compound,,nutty
+mol_19754,Methyl propyl sulfide,Molecule,Compound,,leek@creamy@alliaceous@green
+mol_61922,4-Methylthio-2-butanone,Molecule,Compound,,sulfurous@potato@vegetable@tomato@earthy@fruit@sweet
+mol_6920,2-Acetylthiophene,Molecule,Compound,,sulfur@sulfury
+mol_2998,Nonivamide,Molecule,Compound,,bland@odorless
+mol_6660,80-71-7,Molecule,Compound,,caramel@smoky@maple syrup@maple
+mol_448996,2-Nonen-4-one,Molecule,Compound,,fruity
+mol_6493,3-Methyl-3-Pentanol,Molecule,Compound,,leafy@powerful@fruity@green
+mol_7896,"1,3-Butanediol",Molecule,Compound,,odorless@bitter
+mol_522071,2-heptanethiol,Molecule,Compound,,sulfurous@sweaty@onion@vegetable@pungent@skunky
+mol_19695,"1,1-Diethoxy-3-Methylbutane",Molecule,Compound,,fatty@fruity
+mol_27460,"5-Ethyl-2,3-dimethylpyrazine",Molecule,Compound,,burnt@popcorn
+mol_62725,2-Isobutylthiazole,Molecule,Compound,,wasabi@privet@vegetable@tomato@earthy@tomato leaf@leaf@metallic@green
+mol_10452,"1,4-Dithiane",Molecule,Compound,,solvent@sulfurous@garlic@onion@pyridine@fishy
+mol_6428936,Methialdol,Molecule,Compound,,
+mol_519539,2-sec-Butylthiazole,Molecule,Compound,,raw@pepper@herbal@green
+mol_222285,Erythritol,Molecule,Compound,,odorless@sweet-like
+mol_643950,cis-Crotonaldehyde,Molecule,Compound,,flower
+mol_8834,Citronellyl propionate,Molecule,Compound,,neroli@waxy@rose@green@floral@bitter@fruity
+mol_22556,2-Dodecanone,Molecule,Compound,,floral@citrus@orange@fruity
+mol_178,acetamide,Molecule,Compound,,mousy
+mol_643757,cis-Aconitic acid,Molecule,Compound,,bland
+mol_61585,Celestolide,Molecule,Compound,,ambergris@animal@woody@musk@cedar
+mol_6343,Ethanethiol,Molecule,Compound,,sulfurous@fruity
+mol_24619,Calcium Iodate,Molecule,Compound,,odorless
+mol_519890,Methyl 2-methylpentanoate,Molecule,Compound,,hazelnut@apple@berry@fruity@tropical
+mol_110968,2-Ethyl-1-hexanethiol,Molecule,Compound,,
+mol_6364,2-Propanethiol,Molecule,Compound,,sulfurous@onion@ripe@gassy@strong@meaty
+mol_5367530,"(2E,4E)-Dodeca-2,4-dienal",Molecule,Compound,,fatty@citrus@orange@grapefruit
+mol_518856,"2,5-Diethyl-4-methylthiazole",Molecule,Compound,,nutty@green
+mol_574068,"2-isobutyl-4,5-dimethyloxazole",Molecule,Compound,,burnt@roasted
+mol_33135,2-Ethyl-3-Methoxypyrazine,Molecule,Compound,,raw@potato@pepper@earthy@bell@nutty
+mol_5463935,Ethyl 4-(methylthio)butyrate,Molecule,Compound,,sulfury
+mol_10703,2-Isopropyltoluene,Molecule,Compound,,
+mol_92313,(-)-gamma-cadinene,Molecule,Compound,,
+mol_5281520,Humulene,Molecule,Compound,,
+mol_521902,"Disulfide, 1-methylpropyl propyl",Molecule,Compound,,
+mol_79045,"1,2-Dithiolane",Molecule,Compound,,
+mol_92762,alpha-Eudesmol,Molecule,Compound,,
+mol_10979,n-Propyl nitrite,Molecule,Compound,,
+mol_6450812,beta-Gurjunene,Molecule,Compound,,
+mol_11586487,(R)-beta-himachalene,Molecule,Compound,,
+mol_11106485,beta-Cedrene,Molecule,Compound,,
+mol_10878761,Hinesol,Molecule,Compound,,
+mol_6430754,10-epi-gamma-Eudesmol,Molecule,Compound,,floral@sweet@woody@wood@flower
+mol_5368821,Alloocimene,Molecule,Compound,,
+mol_10104370,beta-Bisabolene,Molecule,Compound,,
+mol_94314,sec-Butyl Disulfide,Molecule,Compound,,
+mol_442393,Beta-Selinene,Molecule,Compound,,
+mol_21675005,Agarospirol,Molecule,Compound,,
+mol_92231,Spathulenol,Molecule,Compound,,
+mol_5317570,(-)-Germacrene D,Molecule,Compound,,wood@woody@spice
+mol_89755,(+)-Dihydrocarveol,Molecule,Compound,,
+mol_4650,p-benzoquinone,Molecule,Compound,,
+mol_5283383,"9,12-Octadecadienal",Molecule,Compound,,
+mol_785,hydroquinone,Molecule,Compound,,
+mol_8209,1-Tetradecanol,Molecule,Compound,,coconut@orris@fruity@waxy
+mol_534429,2-Pentadecyn-1-ol,Molecule,Compound,,
+mol_2682,1-Hexadecanol,Molecule,Compound,,wax@floral@waxy@flower
+mol_7507,Cyclohexylmethanol,Molecule,Compound,,
+mol_13572,6-Methylheptan-2-one,Molecule,Compound,,
+mol_5282184,Ethyl Linoleate,Molecule,Compound,,
+mol_61124,"2,6,6-Trimethyl-1-cyclohexene-1-acetaldehyde",Molecule,Compound,,cooling@woody@fruity@weedy@beef@camphor
+mol_62378,Dihydrojasmone,Molecule,Compound,,spice@outdoor@jasmin@herbal@fresh@myrrh@woody
+mol_69415,Pentyl isothiocyanate,Molecule,Compound,,green
+mol_78152,Heptyl isothiocyanate,Molecule,Compound,,
+mol_78151,sec-Butyl isothiocyanate,Molecule,Compound,,
+mol_95495,"6,10-Dimethyl-2-undecanone",Molecule,Compound,,
+mol_5366244,Phytol,Molecule,Compound,,
+mol_145386,Phytol,Molecule,Compound,,
+mol_69816,Allyl thiocyanate,Molecule,Compound,,
+mol_10812,M-Cymene,Molecule,Compound,,
+mol_79086,3-Methylbutyl isothiocyanate,Molecule,Compound,,green
+mol_12581,3-Phenylpropanenitrile,Molecule,Compound,,
+mol_887,methanol,Molecule,Compound,,alcoholic
+mol_12225100,55896-93-0,Molecule,Compound,,
+mol_15801179,99583-29-6,Molecule,Compound,,
+mol_13849,Pentadecanoic Acid,Molecule,Compound,,waxy
+mol_445638,palmitoleic acid,Molecule,Compound,,
+mol_12025,2-Pyrrolidinone,Molecule,Compound,,
+mol_15450,6-Methyl-1-Heptanol,Molecule,Compound,,
+mol_25793,3-Methyl-1-Hexanol,Molecule,Compound,,
+mol_11815386,3-Hydroxy-5-methyl-2-hexanone,Molecule,Compound,,sour@cheesy@milky
+mol_30945,3-Methyl-2(5H)-furanone,Molecule,Compound,,
+mol_5280450,linoleic acid,Molecule,Compound,,fatty@faint
+mol_8299,Hydroxyacetone,Molecule,Compound,,caramellic@sweet@pungent@ethereal
+mol_5318734,Juniper camphor,Molecule,Compound,,
+mol_94254,3242-08-8,Molecule,Compound,,
+mol_10398656,alpha-Cadinol,Molecule,Compound,,
+mol_6329006,Allyldimethylsilane,Molecule,Compound,,
+mol_137065,"1,3-Diphenyl-1-butanone",Molecule,Compound,,
+mol_98043,Nerolidyl acetate,Molecule,Compound,,
+mol_637517,Elaidic acid,Molecule,Compound,,
+mol_19315,7-Octen-2-One,Molecule,Compound,,
+mol_8794,Phenylacetonitrile,Molecule,Compound,,
+mol_447466,Crotonaldehyde,Molecule,Compound,,
+mol_11686,Dimethylmalonic Acid,Molecule,Compound,,
+mol_117754,1-Tridecyne,Molecule,Compound,,
+mol_37109,2-Ethylcyclobutanol,Molecule,Compound,,
+mol_1711945,Farnesyl acetone,Molecule,Compound,,
+mol_5362616,(Z)-Hept-2-enal,Molecule,Compound,,
+mol_11830551,(-)-alpha-Himachalene,Molecule,Compound,,
+mol_16997,5-Ethyl-2(5H)-furanone,Molecule,Compound,,spice
+mol_6781,Diethyl Phthalate,Molecule,Compound,,bitter
+mol_15268,2-Methyltetradecane,Molecule,Compound,,
+mol_17899,3-Methylpentadecane,Molecule,Compound,,
+mol_638127,4-Hexenoic acid,Molecule,Compound,,
+mol_15269,2-Methyltridecane,Molecule,Compound,,
+mol_12397,1-Pentadecanol,Molecule,Compound,,
+mol_29995,20189-42-8,Molecule,Compound,,
+mol_7936,"2,4-Lutidine",Molecule,Compound,,
+mol_98251,"2,4-Dimethylcyclohexanol",Molecule,Compound,,
+mol_61416,Citronellyl Valerate,Molecule,Compound,,warm@rose@herbal@honey@herb
+mol_79105,"3,3-Dimethylcyclohexanol",Molecule,Compound,,
+mol_7809,P-Xylene,Molecule,Compound,,
+mol_21587486,55123-21-2,Molecule,Compound,,
+mol_7962,Methylcyclohexane,Molecule,Compound,,
+mol_10943,"1,3-Dichlorobenzene",Molecule,Compound,,
+mol_11523,"cis-1,4-Dimethylcyclohexane",Molecule,Compound,,
+mol_15504,Ethylcyclohexane,Molecule,Compound,,
+mol_6344,Dichloromethane,Molecule,Compound,,
+mol_23662384,Sodium Diacetate,Molecule,Compound,,bland
+mol_1103,spermine,Molecule,Compound,,
+mol_6436486,trans-2-Hexenal dimethyl acetal,Molecule,Compound,,apple@fruity
+mol_12997,1-Decyne,Molecule,Compound,,
+mol_90716,6-Methylheptanoic acid,Molecule,Compound,,
+mol_5862,L-cysteine,Molecule,Compound,,sulfury
+mol_92649,57074-34-7,Molecule,Compound,,
+mol_8028,Tetrahydrofuran,Molecule,Compound,,
+mol_10657,Beta-Cadinene,Molecule,Compound,,
+mol_6427087,"2E,4Z-Decadienal",Molecule,Compound,,fat@waxy@fatty@geranium@fried@green
+mol_442353,beta-Chamigrene,Molecule,Compound,,
+mol_93046,"2,10-Epoxypinane",Molecule,Compound,,
+mol_524200,Silveterpinolene,Molecule,Compound,,
+mol_10225,Cadalene,Molecule,Compound,,
+mol_12406,Pentacosane,Molecule,Compound,,
+mol_12302243,alpha-Calacorene,Molecule,Compound,,
+mol_12592,Tetracosane,Molecule,Compound,,
+mol_6430833,cis-Phytol,Molecule,Compound,,
+mol_91865027,UNII-S32G48306Y,Molecule,Compound,,
+mol_10867438,Khusimone,Molecule,Compound,,
+mol_519323,"p-Mentha-1,5-dien-8-ol",Molecule,Compound,,
+mol_5367369,Ethyl arachidonate,Molecule,Compound,,
+mol_8207,1-Tridecanol,Molecule,Compound,,must@musty
+mol_15979,Pristane,Molecule,Compound,,
+mol_18815,1-Chlorooctadecane,Molecule,Compound,,
+mol_543579,Pentadecyl acrylate,Molecule,Compound,,
+mol_7311,"2,4-Di-tert-butylphenol",Molecule,Compound,,
+mol_10453,Isophytol,Molecule,Compound,,
+mol_96923,1-Hexadecanesulfonyl chloride,Molecule,Compound,,
+mol_8403,Dicyclohexyl ketone,Molecule,Compound,,
+mol_528763,1203-08-3,Molecule,Compound,,
+mol_1757003,Pseudoionone,Molecule,Compound,,citrus@powdery@balsamic@waxy@floral@sweet@dusty@spicy@dry
+mol_6436624,Ethyl palmitoleate,Molecule,Compound,,
+mol_971,oxalic acid,Molecule,Compound,,
+mol_18645216,"4-(But-2-en-1-ylidene)-3,5,5-trimethylcyclohex-2-enone",Molecule,Compound,,
+mol_5364438,(Z)-7-Hexadecenal,Molecule,Compound,,
+mol_33934,Diisooctyl phthalate,Molecule,Compound,,
+mol_557934,32064-73-6,Molecule,Compound,,
+mol_20149,Tetracontane,Molecule,Compound,,
+mol_12523,Phytane,Molecule,Compound,,
+mol_636822,alpha-Asarone,Molecule,Compound,,
+mol_80796,Lauryl 3-mercaptopropionate,Molecule,Compound,,
+mol_138824,"3,7,11-Trimethyl-1-dodecanol",Molecule,Compound,,
+mol_31256,Diacetone alcohol,Molecule,Compound,,
+mol_543912,14-Bromopentadecanoic acid,Molecule,Compound,,
+mol_95337,2-Hexyl-1-decanol,Molecule,Compound,,
+mol_6782,Diisobutyl Phthalate,Molecule,Compound,,
+mol_8418,Anthracene,Molecule,Compound,,
+mol_12507,4-Methoxystyrene,Molecule,Compound,,sweet
+mol_5318517,Andrographolide,Molecule,Compound,,bitter
+mol_121677,"1,1,6-Trimethyl-1,2-dihydronaphthalene",Molecule,Compound,,licorice
+mol_638034,Retinyl Acetate,Molecule,Compound,,
+mol_14092,1-Methyl-3-Propylbenzene,Molecule,Compound,,
+mol_10281,Thymoquinone,Molecule,Compound,,
+mol_7947,Mesitylene,Molecule,Compound,,
+mol_13621,3-Ethyl-o-xylene,Molecule,Compound,,
+mol_12395,1-Hexadecene,Molecule,Compound,,
+mol_82229,l-alpha-Fenchone,Molecule,Compound,,earthy@woody@herbal@camphor
+mol_162464,Cirsilineol,Molecule,Compound,,
+mol_5484202,Stigmast-4-en-3-one,Molecule,Compound,,
+mol_68972,1-Triacontanol,Molecule,Compound,,
+mol_222284,Beta-Sitosterol,Molecule,Compound,,
+mol_66828,(1-Bromovinyl)benzene,Molecule,Compound,,
+mol_5742590,Daucosterol,Molecule,Compound,,
+mol_86608,alpha-Bergamotene,Molecule,Compound,,
+mol_89421,dl-Codamine,Molecule,Compound,,bitter
+mol_262,"2,3-butanediol",Molecule,Compound,,onion@fruit@creamy@fruity@buttery
+mol_4680,papaverine,Molecule,Compound,,bitter
+mol_275196,noscapine,Molecule,Compound,,bitter
+mol_2762759,"2,5-dimethylthiophene-3-carbaldehyde",Molecule,Compound,,
+mol_7364,Thiophene-2-carbaldehyde,Molecule,Compound,,sulfur@sulfurous
+mol_61874,Octadienal,Molecule,Compound,,
+mol_9548706,(-)-Germacrene A,Molecule,Compound,,
+mol_21160126,Pregeijerene,Molecule,Compound,,
+mol_8907,Isopropyl Palmitate,Molecule,Compound,,oily@bland@fat
+mol_107153,3695-24-7,Molecule,Compound,,
+mol_82227,7785-70-8,Molecule,Compound,,
+mol_5282800,"(10E,12Z)-octadeca-10,12-dienoic acid",Molecule,Compound,,
+mol_15286,1-Propoxy-2-Propanol,Molecule,Compound,,
+mol_16835,3-Methylhexan-2-ol,Molecule,Compound,,
+mol_12315259,"2-Methyl-5-((1S,2S,4R)-2-methyl-3-methylenebicyclo[2.2.1]heptan-2-yl)pent-2-en-1-ol",Molecule,Compound,,
+mol_8883,"2,5-Dimethyl-3-Hexyne-2,5-Diol",Molecule,Compound,,
+mol_12256,Ethyl Isopropyl Ether,Molecule,Compound,,
+mol_12247,4-Penten-2-Ol,Molecule,Compound,,
+mol_10037,Allene,Molecule,Compound,,
+mol_7845,"1,3-Butadiene",Molecule,Compound,,
+mol_31237,Dodecylbenzene,Molecule,Compound,,
+mol_674,dimethylamine,Molecule,Compound,,
+mol_123136,Allyl radical,Molecule,Compound,,
+mol_10405,5-Nonanone,Molecule,Compound,,
+mol_13587,3-Methylfuran,Molecule,Compound,,
+mol_137640,2564-86-5,Molecule,Compound,,
+mol_6428535,"(1R,6S)-gamma-himachalene",Molecule,Compound,,
+mol_76319594,(-)-alpha-Copaene,Molecule,Compound,,
+mol_7964,Chlorobenzene,Molecule,Compound,,
+mol_5365710,"1,3-Hexadiene, 3-ethyl-2-methyl-",Molecule,Compound,,
+mol_7055,2-Methylnaphthalene,Molecule,Compound,,
+mol_5281517,(E)-beta-farnesene,Molecule,Compound,,
+mol_26058,"2,2,4,6,6-Pentamethylheptane",Molecule,Compound,,
+mol_5282716,3-Octenoic Acid,Molecule,Compound,,oily@fatty
+mol_5281611,"3,7,4'-Trihydroxyflavone",Molecule,Compound,,bitter
+mol_7768,azepan-2-one,Molecule,Compound,,spicy@bitter@amine
+mol_16296,Pentyl Benzoate,Molecule,Compound,,amber@musky@floral@balsam@green
+mol_7601,Phenethyl phenylacetate,Molecule,Compound,,rose@floral@sweet@honey@balsam@hyacinth
+mol_21606187,Linden ether,Molecule,Compound,,mint@floral
+mol_73467,Verbenalin,Molecule,Compound,,bitter
+mol_65243,Ginkgolide B,Molecule,Compound,,bitter
+mol_115221,Ginkgolide A,Molecule,Compound,,bitter
+mol_161120,Ginkgolide C,Molecule,Compound,,bitter
+mol_5318557,Isoelemicin,Molecule,Compound,,flower@spice

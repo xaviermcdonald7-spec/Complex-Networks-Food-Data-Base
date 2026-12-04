@@ -1,0 +1,608 @@
+ing_a,ing_b,label_a,label_b,cat_a,cat_b,n_a,n_b,shared,jaccard,rec_a,rec_b,count_a,count_b,cooccur,expected,obs_over_exp,pmi,same_category
+ing_76,ing_81,Munster Cheese,Roquefort Cheese,Dairy,Dairy,95,96,95,0.9896,munster_cheese,roquefort_cheese,27,23,0,0.010991539523522956,0.0,-0.031,True
+ing_67,ing_76,Cottage Cheese,Munster Cheese,Dairy,Dairy,99,95,95,0.9596,cottage_cheese,munster_cheese,348,27,0,0.16630677192112994,0.0,-0.414,True
+ing_72,ing_76,Goat Cheese,Munster Cheese,Dairy,Dairy,99,95,95,0.9596,goat_cheese,munster_cheese,259,27,0,0.12377429289532373,0.0,-0.319,True
+ing_71,ing_81,Feta Cheese,Roquefort Cheese,Dairy,Dairy,98,96,95,0.9596,feta_cheese,roquefort_cheese,621,23,0,0.252805409041028,0.0,-0.59,True
+ing_72,ing_81,Goat Cheese,Roquefort Cheese,Dairy,Dairy,99,96,95,0.95,goat_cheese,roquefort_cheese,259,23,0,0.10543736061453503,0.0,-0.276,True
+ing_67,ing_81,Cottage Cheese,Roquefort Cheese,Dairy,Dairy,99,96,95,0.95,cottage_cheese,roquefort_cheese,348,23,0,0.1416687316365181,0.0,-0.36,True
+ing_75,ing_76,Mozzarella Cheese,Munster Cheese,Dairy,Dairy,102,95,95,0.9314,mozzarella_cheese,munster_cheese,1290,27,0,0.6164819993628093,0.0,-1.159,True
+ing_75,ing_81,Mozzarella Cheese,Roquefort Cheese,Dairy,Dairy,102,96,95,0.9223,mozzarella_cheese,roquefort_cheese,1290,23,0,0.5251513327905413,0.0,-1.036,True
+ing_76,ing_80,Munster Cheese,Romano Cheese,Dairy,Dairy,95,103,95,0.9223,munster_cheese,romano_cheese,27,275,0,0.1314205812595136,0.0,-0.337,True
+ing_80,ing_81,Romano Cheese,Roquefort Cheese,Dairy,Dairy,103,96,95,0.9135,romano_cheese,roquefort_cheese,275,23,0,0.11195086551736344,0.0,-0.291,True
+ing_79,ing_81,Provolone Cheese,Roquefort Cheese,Dairy,Dairy,106,96,95,0.8879,provolone_cheese,roquefort_cheese,167,23,0,0.06798470742327162,0.0,-0.184,True
+ing_81,ing_84,Roquefort Cheese,Swiss Cheese,Dairy,Dairy,96,119,95,0.7917,roquefort_cheese,swiss_cheese,23,522,0,0.21250309745477716,0.0,-0.511,True
+ing_72,ing_84,Goat Cheese,Swiss Cheese,Dairy,Dairy,99,119,95,0.7724,goat_cheese,swiss_cheese,259,522,0,2.3929696626429253,0.0,-2.533,True
+ing_73,ing_76,Gruyere Cheese,Munster Cheese,Dairy,Dairy,124,95,95,0.7661,gruyere_cheese,munster_cheese,44,27,0,0.021027293001522177,0.0,-0.059,True
+ing_71,ing_73,Feta Cheese,Gruyere Cheese,Dairy,Dairy,98,124,96,0.7619,feta_cheese,gruyere_cheese,621,44,0,0.4836277390350101,0.0,-0.976,True
+ing_73,ing_81,Gruyere Cheese,Roquefort Cheese,Dairy,Dairy,124,96,95,0.76,gruyere_cheese,roquefort_cheese,44,23,0,0.017912138482778152,0.0,-0.051,True
+ing_72,ing_73,Goat Cheese,Gruyere Cheese,Dairy,Dairy,99,124,95,0.7422,goat_cheese,gruyere_cheese,259,44,0,0.2017062550886757,0.0,-0.489,True
+ing_67,ing_73,Cottage Cheese,Gruyere Cheese,Dairy,Dairy,99,124,95,0.7422,cottage_cheese,gruyere_cheese,348,44,0,0.2710184431307303,0.0,-0.625,True
+ing_73,ing_80,Gruyere Cheese,Romano Cheese,Dairy,Dairy,124,103,96,0.7328,gruyere_cheese,romano_cheese,44,275,0,0.21416687316365182,0.0,-0.514,True
+ing_63,ing_81,Blue Cheese,Roquefort Cheese,Dairy,Dairy,136,96,96,0.7059,blue_cheese,roquefort_cheese,395,23,0,0.16080215228857658,0.0,-0.402,True
+ing_73,ing_79,Gruyere Cheese,Provolone Cheese,Dairy,Dairy,124,106,95,0.7037,gruyere_cheese,provolone_cheese,44,167,0,0.1300577011575631,0.0,-0.334,True
+ing_63,ing_76,Blue Cheese,Munster Cheese,Dairy,Dairy,136,95,95,0.6985,blue_cheese,munster_cheese,395,27,0,0.18876774399093774,0.0,-0.462,True
+ing_78,ing_81,Parmesan Cheese,Roquefort Cheese,Dairy,Dairy,146,96,95,0.6463,parmesan_cheese,roquefort_cheese,3167,23,0,1.2892668767036002,0.0,-1.839,True
+ing_63,ing_73,Blue Cheese,Gruyere Cheese,Dairy,Dairy,136,124,101,0.6352,blue_cheese,gruyere_cheese,395,44,0,0.3076215087259726,0.0,-0.692,True
+ing_294,ing_352,Macadamia Nut,Brussels Sprout,Nut,Cabbage,17,20,9,0.3214,macadamia_nut,brussels_sprout,102,91,0,0.16428900138057984,0.0,-0.41,False
+ing_325,ing_335,Star Anise,Marjoram,Spice,Spice,58,87,35,0.3182,star_anise,marjoram,91,528,0,0.8504371836171192,0.0,-1.433,True
+ing_325,ing_444,Star Anise,Summer savory,Spice,Herb,58,29,20,0.2985,star_anise,savory,91,127,0,0.20455591348366314,0.0,-0.495,False
+ing_242,ing_335,Mandarin Orange,Marjoram,Fruit Citrus,Spice,88,87,40,0.2963,mandarin,marjoram,278,528,0,2.5980388686325178,0.0,-2.631,False
+ing_264,ing_325,Rosemary,Star Anise,Herb,Spice,113,58,39,0.2955,rosemary,star_anise,1890,91,0,3.0441785549930973,0.0,-2.825,False
+ing_81,ing_88,Roquefort Cheese,Milk,Dairy,Dairy,96,90,42,0.2917,roquefort_cheese,milk,23,12895,0,5.249477857623279,0.0,-3.523,True
+ing_325,ing_337,Star Anise,Oregano,Spice,Spice,58,99,35,0.2869,star_anise,oregano,91,3179,0,5.120340543028072,0.0,-3.491,True
+ing_256,ing_325,Dill,Star Anise,Herb,Spice,105,58,36,0.2835,dill,star_anise,1108,91,0,1.7846295444086517,0.0,-2.192,False
+ing_242,ing_327,Mandarin Orange,Cardamom,Fruit Citrus,Spice,88,79,36,0.2748,mandarin,cardamom,278,368,0,1.8107543629863003,0.0,-2.208,False
+ing_323,ing_341,Anise,Turmeric,Spice,Spice,52,37,19,0.2714,anise,turmeric,223,1233,0,4.866703246132606,0.0,-3.424,True
+ing_294,ing_354,Macadamia Nut,Cauliflower,Nut,Cabbage,17,30,10,0.2703,macadamia_nut,cauliflower,102,325,0,0.5867464335020709,0.0,-1.12,False
+ing_134,ing_296,Clam,Pecans,Seafood,Nut,52,53,22,0.2651,clam,pecan,461,2176,0,17.75524797337959,0.0,-5.19,False
+ing_164,ing_198,Apricot,Passionfruit,Fruit,Fruit,112,132,50,0.2577,apricot,passion_fruit,620,20,0,0.21947679563878367,0.0,-0.525,True
+ing_287,ing_53,Peanut,Malt,Nut,Cereal,117,94,43,0.256,peanut,malt,453,37,0,0.2966653686856172,0.0,-0.672,False
+ing_371,ing_53,Asparagus,Malt,Vegetable Stem,Cereal,73,94,34,0.2556,asparagus,malt,438,37,0,0.28684201210662325,0.0,-0.654,False
+ing_167,ing_63,Banana,Blue Cheese,Fruit,Dairy,111,136,50,0.2538,banana,blue_cheese,984,395,0,6.879535558780842,0.0,-3.884,False
+ing_196,ing_78,Papaya,Parmesan Cheese,Fruit,Dairy,146,146,59,0.2532,papaya,parmesan_cheese,46,3167,0,2.5785337534072004,0.0,-2.622,False
+ing_196,ing_65,Papaya,Cheddar Cheese,Fruit,Dairy,146,127,54,0.2466,papaya,cheddar_cheese,46,3029,0,2.46617579383341,0.0,-2.569,False
+ing_145,ing_53,Shrimp,Malt,Seafood,Cereal,63,94,31,0.246,shrimp,malt,1543,37,0,1.0104959467591774,0.0,-1.595,False
+ing_292,ing_53,Filbert,Malt,Nut,Cereal,90,94,36,0.2432,hazelnut,malt,288,37,0,0.18860844631668378,0.0,-0.462,False
+ing_224,ing_352,Cherry,Brussels Sprout,Berry,Cabbage,21,20,8,0.2424,cherry,brussels_sprout,1084,91,0,1.7459733087896916,0.0,-2.167,False
+ing_242,ing_265,Mandarin Orange,Sage,Fruit Citrus,Herb,88,66,30,0.2419,mandarin,sage,278,903,0,4.44323692874084,0.0,-3.305,False
+ing_162,ing_80,Apple,Romano Cheese,Fruit,Dairy,205,103,60,0.2419,apple,romano_cheese,2418,275,0,11.769443166129774,0.0,-4.617,False
+ing_182,ing_198,Grape,Passionfruit,Fruit,Fruit,166,132,58,0.2417,grape,passion_fruit,345,20,0,0.12212821692803286,0.0,-0.315,True
+ing_198,ing_234,Passionfruit,Strawberry,Fruit,Berry,132,162,57,0.2405,passion_fruit,strawberry,20,1078,0,0.38160642854614324,0.0,-0.818,False
+ing_196,ing_84,Papaya,Swiss Cheese,Fruit,Dairy,146,119,51,0.2383,papaya,swiss_cheese,46,522,0,0.4250061949095543,0.0,-0.888,False
+ing_167,ing_84,Banana,Swiss Cheese,Fruit,Dairy,111,119,44,0.2366,banana,swiss_cheese,984,522,0,9.091436865021771,0.0,-4.262,False
+ing_323,ing_369,Anise,Parsnip,Spice,Vegetable Root,52,37,17,0.2361,anise,parsnip,223,139,0,0.5486388898722079,0.0,-1.069,False
+ing_285,ing_84,Lima Beans,Swiss Cheese,Legume,Dairy,80,119,38,0.236,lima_bean,swiss_cheese,149,522,0,1.3766505009026868,0.0,-1.908,False
+ing_285,ing_67,Lima Beans,Cottage Cheese,Legume,Dairy,80,99,34,0.2345,lima_bean,cottage_cheese,149,348,0,0.9177670006017912,0.0,-1.504,False
+ing_286,ing_84,Kidney Beans,Swiss Cheese,Legume,Dairy,82,119,38,0.2331,kidney_bean,swiss_cheese,442,522,0,4.083755177174413,0.0,-3.197,False
+ing_164,ing_210,Apricot,Quince,Fruit,Fruit,112,52,31,0.2331,apricot,quince,620,28,0,0.30726751389429713,0.0,-0.691,True
+ing_310,ing_373,Tea,Potato,Plant,Vegetable Tuber,296,159,86,0.2331,tea,potato,101,3545,0,6.3373039753619596,0.0,-3.773,False
+ing_196,ing_71,Papaya,Feta Cheese,Fruit,Dairy,146,98,46,0.2323,papaya,feta_cheese,46,621,0,0.505610818082056,0.0,-1.008,False
+ing_167,ing_81,Banana,Roquefort Cheese,Fruit,Dairy,111,96,39,0.2321,banana,roquefort_cheese,984,23,0,0.4005805515239477,0.0,-0.849,False
+ing_196,ing_63,Papaya,Blue Cheese,Fruit,Dairy,146,136,53,0.2314,papaya,blue_cheese,46,395,0,0.32160430457715317,0.0,-0.717,False
+ing_167,ing_73,Banana,Gruyere Cheese,Fruit,Dairy,111,124,44,0.2304,banana,gruyere_cheese,984,44,0,0.7663280116110305,0.0,-1.341,False
+ing_167,ing_72,Banana,Goat Cheese,Fruit,Dairy,111,99,39,0.2281,banana,goat_cheese,984,259,0,4.510885341074021,0.0,-3.325,False
+ing_234,ing_73,Strawberry,Gruyere Cheese,Berry,Dairy,162,124,53,0.2275,strawberry,gruyere_cheese,1078,44,0,0.8395341428015151,0.0,-1.422,False
+ing_327,ing_444,Cardamom,Summer savory,Spice,Herb,79,29,20,0.2273,cardamom,savory,368,127,0,0.8272151226592092,0.0,-1.408,False
+ing_196,ing_80,Papaya,Romano Cheese,Fruit,Dairy,146,103,46,0.2266,papaya,romano_cheese,46,275,0,0.22390173103472688,0.0,-0.534,False
+ing_167,ing_76,Banana,Munster Cheese,Fruit,Dairy,111,95,38,0.2262,banana,munster_cheese,984,27,0,0.4702467343976778,0.0,-0.956,False
+ing_181,ing_186,Fig,Kiwifruit,Fruit,Fruit,73,52,23,0.2255,fig,kiwi,139,105,0,0.25832772841516516,0.0,-0.601,True
+ing_182,ing_310,Grape,Tea,Fruit,Plant,166,296,85,0.2255,grape,tea,345,101,0,0.6167474954865659,0.0,-1.159,False
+ing_172,ing_84,Coconut,Swiss Cheese,Fruit,Dairy,66,119,34,0.2252,coconut,swiss_cheese,1710,522,0,15.799143332507345,0.0,-5.027,False
+ing_286,ing_63,Kidney Beans,Blue Cheese,Legume,Dairy,82,136,40,0.2247,kidney_bean,blue_cheese,442,395,0,3.0901978831109065,0.0,-2.844,False
+ing_134,ing_292,Clam,Filbert,Seafood,Nut,52,90,26,0.2241,clam,hazelnut,461,288,0,2.349959290594357,0.0,-2.511,False
+ing_167,ing_80,Banana,Romano Cheese,Fruit,Dairy,111,103,39,0.2229,banana,romano_cheese,984,275,0,4.78955007256894,0.0,-3.403,False
+ing_164,ing_196,Apricot,Papaya,Fruit,Fruit,112,146,47,0.2227,apricot,papaya,620,46,0,0.5047966299692025,0.0,-1.007,True
+ing_285,ing_81,Lima Beans,Roquefort Cheese,Legume,Dairy,80,96,32,0.2222,lima_bean,roquefort_cheese,149,23,0,0.06065701440758965,0.0,-0.165,False
+ing_196,ing_81,Papaya,Roquefort Cheese,Fruit,Dairy,146,96,44,0.2222,papaya,roquefort_cheese,46,23,0,0.018726326595631705,0.0,-0.053,False
+ing_181,ing_223,Fig,Blueberry,Fruit,Berry,73,59,24,0.2222,fig,blueberry,139,465,0,1.14402279726716,0.0,-1.717,False
+ing_196,ing_73,Papaya,Gruyere Cheese,Fruit,Dairy,146,124,49,0.2217,papaya,gruyere_cheese,46,44,0,0.035824276965556304,0.0,-0.1,False
+ing_196,ing_75,Papaya,Mozzarella Cheese,Fruit,Dairy,146,102,45,0.2217,papaya,mozzarella_cheese,46,1290,0,1.0503026655810825,0.0,-1.633,False
+ing_285,ing_73,Lima Beans,Gruyere Cheese,Legume,Dairy,80,124,37,0.2216,lima_bean,gruyere_cheese,149,44,0,0.11603950582321498,0.0,-0.301,False
+ing_285,ing_54,Lima Beans,Oats,Legume,Cereal,80,75,28,0.2205,lima_bean,oat,149,1267,0,3.341410315409395,0.0,-2.942,False
+ing_285,ing_63,Lima Beans,Blue Cheese,Legume,Dairy,80,136,39,0.2203,lima_bean,blue_cheese,149,395,0,1.0417182909129528,0.0,-1.625,False
+ing_181,ing_190,Fig,Mango,Fruit,Fruit,73,143,39,0.2203,fig,mango,139,388,0,0.9545824630960388,0.0,-1.541,True
+ing_263,ing_354,Rhubarb,Cauliflower,Herb,Cabbage,20,30,9,0.2195,rhubarb,cauliflower,169,325,0,0.9721583064887253,0.0,-1.558,False
+ing_286,ing_81,Kidney Beans,Roquefort Cheese,Legume,Dairy,82,96,32,0.2192,kidney_bean,roquefort_cheese,442,23,0,0.17993557294063506,0.0,-0.443,False
+ing_286,ing_73,Kidney Beans,Gruyere Cheese,Legume,Dairy,82,124,37,0.2189,kidney_bean,gruyere_cheese,442,44,0,0.3442245743212149,0.0,-0.756,False
+ing_265,ing_327,Sage,Cardamom,Herb,Spice,66,79,26,0.2185,sage,cardamom,903,368,0,5.881694927254062,0.0,-3.674,False
+ing_134,ing_286,Clam,Kidney Beans,Seafood,Legume,52,82,24,0.2182,clam,kidney_bean,461,442,0,3.606534744592729,0.0,-3.038,False
+ing_325,ing_369,Star Anise,Parsnip,Spice,Vegetable Root,58,37,17,0.2179,star_anise,parsnip,91,139,0,0.22388403129314313,0.0,-0.534,False
+ing_196,ing_79,Papaya,Provolone Cheese,Fruit,Dairy,146,106,45,0.2174,papaya,provolone_cheese,46,167,0,0.13596941484654324,0.0,-0.347,False
+ing_196,ing_76,Papaya,Munster Cheese,Fruit,Dairy,146,95,43,0.2172,papaya,munster_cheese,46,27,0,0.02198307904704591,0.0,-0.062,False
+ing_283,ing_73,Cocoa,Gruyere Cheese,Seed,Dairy,201,124,58,0.2172,cocoa,gruyere_cheese,4801,44,0,3.7389642111225174,0.0,-3.084,False
+ing_172,ing_63,Coconut,Blue Cheese,Fruit,Dairy,66,136,36,0.2169,coconut,blue_cheese,1710,395,0,11.955290452759389,0.0,-4.639,False
+ing_285,ing_53,Lima Beans,Malt,Legume,Cereal,80,94,31,0.2168,lima_bean,malt,149,37,0,0.09757867535133986,0.0,-0.257,False
+ing_234,ing_84,Strawberry,Swiss Cheese,Berry,Dairy,162,119,50,0.2165,strawberry,swiss_cheese,1078,522,0,9.959927785054338,0.0,-4.387,False
+ing_284,ing_73,Beans,Gruyere Cheese,Legume,Dairy,84,124,37,0.2164,bean,gruyere_cheese,1903,44,0,1.4820347622924706,0.0,-1.987,False
+ing_285,ing_76,Lima Beans,Munster Cheese,Legume,Dairy,80,95,31,0.2153,lima_bean,munster_cheese,149,27,0,0.07120606039151828,0.0,-0.192,False
+ing_246,ing_53,Mushroom,Malt,Fungus,Cereal,132,94,40,0.2151,mushroom,malt,3317,37,0,2.1722715848348613,0.0,-2.418,False
+ing_206,ing_73,Pineapple,Gruyere Cheese,Fruit,Dairy,125,124,44,0.2146,pineapple,gruyere_cheese,1616,44,0,1.2585224255725866,0.0,-1.814,False
+ing_286,ing_53,Kidney Beans,Malt,Legume,Cereal,82,94,31,0.2138,kidney_bean,malt,442,37,0,0.2894615738610216,0.0,-0.659,False
+ing_182,ing_284,Grape,Beans,Fruit,Legume,166,84,44,0.2136,grape,bean,345,1903,0,11.620499840702326,0.0,-4.599,False
+ing_182,ing_73,Grape,Gruyere Cheese,Fruit,Dairy,166,124,51,0.2134,grape,gruyere_cheese,345,44,0,0.26868207724167226,0.0,-0.62,False
+ing_55,ing_76,Rice,Munster Cheese,Cereal,Dairy,104,95,35,0.2134,rice,munster_cheese,3395,27,0,1.6224468122765408,0.0,-2.086,False
+ing_283,ing_79,Cocoa,Provolone Cheese,Seed,Dairy,201,106,54,0.2134,cocoa,provolone_cheese,4801,167,0,14.191068710396829,0.0,-4.877,False
+ing_285,ing_75,Lima Beans,Mozzarella Cheese,Legume,Dairy,80,102,32,0.2133,lima_bean,mozzarella_cheese,149,1290,0,3.4020673298169846,0.0,-2.964,False
+ing_196,ing_67,Papaya,Cottage Cheese,Fruit,Dairy,146,99,43,0.2129,papaya,cottage_cheese,46,348,0,0.2833374632730362,0.0,-0.648,False
+ing_286,ing_76,Kidney Beans,Munster Cheese,Legume,Dairy,82,95,31,0.2123,kidney_bean,munster_cheese,442,27,0,0.2112287160607455,0.0,-0.508,False
+ing_55,ing_81,Rice,Roquefort Cheese,Cereal,Dairy,104,96,35,0.2121,rice,roquefort_cheese,3395,23,0,1.3820843215689051,0.0,-1.912,False
+ing_229,ing_251,Cranberry,Buckwheat,Berry,Herb,87,68,27,0.2109,cranberry,buckwheat,916,69,0,1.118694467060781,0.0,-1.695,False
+ing_284,ing_53,Beans,Malt,Legume,Cereal,84,94,31,0.2109,bean,malt,1903,37,0,1.246256504655032,0.0,-1.804,False
+ing_206,ing_72,Pineapple,Goat Cheese,Fruit,Dairy,125,99,39,0.2108,pineapple,goat_cheese,1616,259,0,7.408120641438635,0.0,-3.983,False
+ing_263,ing_367,Rhubarb,Beetroot,Herb,Vegetable Root,20,26,8,0.2105,rhubarb,beet,169,232,0,0.693971468016567,0.0,-1.256,False
+ing_289,ing_310,Soybean,Tea,Legume,Plant,130,296,74,0.2102,soybean,tea,1034,101,0,1.8484548125597366,0.0,-2.232,False
+ing_335,ing_340,Marjoram,Saffron,Spice,Spice,87,34,21,0.21,marjoram,saffron,528,236,0,2.2055293992707705,0.0,-2.436,True
+ing_51,ing_58,Barley,Popcorn,Cereal,Maize,46,29,13,0.2097,barley,popcorn,232,97,0,0.39831498460122483,0.0,-0.845,False
+ing_285,ing_72,Lima Beans,Goat Cheese,Legume,Dairy,80,99,31,0.2095,lima_bean,goat_cheese,149,259,0,0.6830507274593791,0.0,-1.243,False
+ing_294,ing_351,Macadamia Nut,Broccoli,Nut,Cabbage,17,35,9,0.2093,macadamia_nut,broccoli,102,901,0,1.6266416510318948,0.0,-2.089,False
+ing_206,ing_76,Pineapple,Munster Cheese,Fruit,Dairy,125,95,38,0.2088,pineapple,munster_cheese,1616,27,0,0.7722751247831782,0.0,-1.347,False
+ing_190,ing_73,Mango,Gruyere Cheese,Fruit,Dairy,143,124,46,0.2081,mango,gruyere_cheese,388,44,0,0.30216998831817055,0.0,-0.682,False
+ing_283,ing_63,Cocoa,Blue Cheese,Seed,Dairy,201,136,58,0.2079,cocoa,blue_cheese,4801,395,0,33.565701440758964,0.0,-6.09,False
+ing_206,ing_81,Pineapple,Roquefort Cheese,Fruit,Dairy,125,96,38,0.2077,pineapple,roquefort_cheese,1616,23,0,0.6578639951856703,0.0,-1.211,False
+ing_299,ing_58,Sesame,Popcorn,Seed,Maize,35,29,11,0.2075,sesame_seed,popcorn,655,97,0,1.1245530815250098,0.0,-1.7,False
+ing_190,ing_84,Mango,Swiss Cheese,Fruit,Dairy,143,119,45,0.2074,mango,swiss_cheese,388,522,0,3.5848348614110233,0.0,-3.03,False
+ing_286,ing_72,Kidney Beans,Goat Cheese,Legume,Dairy,82,99,31,0.2067,kidney_bean,goat_cheese,442,259,0,2.0262310170271514,0.0,-2.337,False
+ing_134,ing_53,Clam,Malt,Seafood,Cereal,52,94,25,0.2066,clam,malt,461,37,0,0.30190449219441395,0.0,-0.682,False
+ing_251,ing_84,Buckwheat,Swiss Cheese,Herb,Dairy,68,119,32,0.2065,buckwheat,swiss_cheese,69,522,0,0.6375092923643315,0.0,-1.186,False
+ing_206,ing_80,Pineapple,Romano Cheese,Fruit,Dairy,125,103,39,0.2063,pineapple,romano_cheese,1616,275,0,7.865765159828666,0.0,-4.064,False
+ing_241,ing_369,Lime,Parsnip,Fruit Citrus,Vegetable Root,69,37,18,0.2045,lime,parsnip,1083,139,0,2.6644659987964174,0.0,-2.662,False
+ing_134,ing_84,Clam,Swiss Cheese,Seafood,Dairy,52,119,29,0.2042,clam,swiss_cheese,461,522,0,4.259301214202273,0.0,-3.251,False
+ing_285,ing_80,Lima Beans,Romano Cheese,Legume,Dairy,80,103,31,0.2039,lima_bean,romano_cheese,149,275,0,0.7252469113950937,0.0,-1.293,False
+ing_371,ing_54,Asparagus,Oats,Vegetable Stem,Cereal,73,75,25,0.2033,asparagus,oat,438,1267,0,9.822400792948423,0.0,-4.368,False
+ing_251,ing_71,Buckwheat,Feta Cheese,Herb,Dairy,68,98,28,0.2029,buckwheat,feta_cheese,69,621,0,0.758416227123084,0.0,-1.332,False
+ing_283,ing_81,Cocoa,Roquefort Cheese,Seed,Dairy,201,96,50,0.2024,cocoa,roquefort_cheese,4801,23,0,1.9544585649049524,0.0,-2.295,False
+ing_196,ing_310,Papaya,Tea,Fruit,Plant,146,296,74,0.2011,papaya,tea,46,101,0,0.08223299939820879,0.0,-0.22,False
+ing_283,ing_71,Cocoa,Feta Cheese,Seed,Dairy,201,98,50,0.2008,cocoa,feta_cheese,4801,621,0,52.770381252433715,0.0,-6.735,False
+ing_172,ing_81,Coconut,Roquefort Cheese,Fruit,Dairy,66,96,27,0.2,coconut,roquefort_cheese,1710,23,0,0.6961308364897872,0.0,-1.258,False
+ing_145,ing_54,Shrimp,Oats,Seafood,Cereal,63,75,23,0.2,shrimp,oat,1543,1267,0,34.602658501185886,0.0,-6.134,False
+ing_285,ing_79,Lima Beans,Provolone Cheese,Legume,Dairy,80,106,31,0.2,lima_bean,provolone_cheese,149,167,0,0.4404226698290205,0.0,-0.911,False
+ing_251,ing_76,Buckwheat,Munster Cheese,Herb,Dairy,68,95,27,0.1985,buckwheat,munster_cheese,69,27,0,0.03297461857056887,0.0,-0.092,False
+ing_251,ing_62,Buckwheat,Cheese,Herb,Dairy,68,95,27,0.1985,buckwheat,cheese,69,3282,0,4.008248079578038,0.0,-3.173,False
+ing_283,ing_76,Cocoa,Munster Cheese,Seed,Dairy,201,95,49,0.1984,cocoa,munster_cheese,4801,27,0,2.2943644022797267,0.0,-2.483,False
+ing_164,ing_73,Apricot,Gruyere Cheese,Fruit,Dairy,112,124,39,0.198,apricot,gruyere_cheese,620,44,0,0.4828489504053241,0.0,-0.975,False
+ing_310,ing_78,Tea,Parmesan Cheese,Plant,Dairy,296,146,73,0.1978,tea,parmesan_cheese,101,3167,0,5.661563241176679,0.0,-3.623,False
+ing_286,ing_79,Kidney Beans,Provolone Cheese,Legume,Dairy,82,106,31,0.1975,kidney_bean,provolone_cheese,442,167,0,1.3064887252646111,0.0,-1.853,False
+ing_285,ing_292,Lima Beans,Filbert,Legume,Nut,80,90,28,0.1972,lima_bean,hazelnut,149,288,0,0.7595313108428617,0.0,-1.333,False
+ing_251,ing_81,Buckwheat,Roquefort Cheese,Herb,Dairy,68,96,27,0.1971,buckwheat,roquefort_cheese,69,23,0,0.028089489893447554,0.0,-0.079,False
+ing_172,ing_71,Coconut,Feta Cheese,Fruit,Dairy,66,98,27,0.1971,coconut,feta_cheese,1710,621,0,18.795532585224255,0.0,-5.27,False
+ing_198,ing_73,Passionfruit,Gruyere Cheese,Fruit,Dairy,132,124,42,0.1963,passion_fruit,gruyere_cheese,20,44,0,0.015575772593720132,0.0,-0.044,False
+ing_289,ing_81,Soybean,Roquefort Cheese,Legume,Dairy,130,96,37,0.1958,soybean,roquefort_cheese,1034,23,0,0.42093525434528656,0.0,-0.881,False
+ing_198,ing_207,Passionfruit,Plum,Fruit,Fruit,132,94,37,0.1958,passion_fruit,plum,20,277,0,0.09805656837410173,0.0,-0.258,True
+ing_251,ing_80,Buckwheat,Romano Cheese,Herb,Dairy,68,103,28,0.1958,buckwheat,romano_cheese,69,275,0,0.3358525965520903,0.0,-0.741,False
+ing_263,ing_351,Rhubarb,Broccoli,Herb,Cabbage,20,35,9,0.1957,rhubarb,broccoli,169,901,0,2.6951219512195124,0.0,-2.676,False
+ing_246,ing_310,Mushroom,Tea,Fungus,Plant,132,296,70,0.1955,mushroom,tea,3317,101,0,5.929714326170838,0.0,-3.685,False
+ing_285,ing_371,Lima Beans,Asparagus,Legume,Vegetable Stem,80,73,25,0.1953,lima_bean,asparagus,149,438,0,1.1551205352401854,0.0,-1.727,False
+ing_134,ing_76,Clam,Munster Cheese,Seafood,Dairy,52,95,24,0.1951,clam,munster_cheese,461,27,0,0.220308683493221,0.0,-0.527,False
+ing_172,ing_73,Coconut,Gruyere Cheese,Fruit,Dairy,66,124,31,0.195,coconut,gruyere_cheese,1710,44,0,1.3317285567630712,0.0,-1.873,False
+ing_294,ing_367,Macadamia Nut,Beetroot,Nut,Vegetable Root,17,26,7,0.1944,macadamia_nut,beet,102,232,0,0.4188466848384014,0.0,-0.878,False
+ing_251,ing_68,Buckwheat,Cream Cheese,Herb,Dairy,68,98,27,0.1942,buckwheat,cream_cheese,69,2839,0,3.4672200785868528,0.0,-2.988,False
+ing_242,ing_444,Mandarin Orange,Summer savory,Fruit Citrus,Herb,88,29,19,0.1939,mandarin,savory,278,127,0,0.6249070763566852,0.0,-1.17,False
+ing_263,ing_294,Rhubarb,Macadamia Nut,Herb,Nut,20,17,6,0.1935,rhubarb,macadamia_nut,169,102,0,0.30510814542107684,0.0,-0.687,False
+ing_134,ing_81,Clam,Roquefort Cheese,Seafood,Dairy,52,96,24,0.1935,clam,roquefort_cheese,461,23,0,0.18767036001274381,0.0,-0.46,False
+ing_310,ing_73,Tea,Gruyere Cheese,Plant,Dairy,296,124,68,0.1932,tea,gruyere_cheese,101,44,0,0.07865765159828667,0.0,-0.211,False
+ing_198,ing_78,Passionfruit,Parmesan Cheese,Fruit,Dairy,132,146,45,0.1931,passion_fruit,parmesan_cheese,20,3167,0,1.121101631916174,0.0,-1.697,False
+ing_251,ing_67,Buckwheat,Cottage Cheese,Herb,Dairy,68,99,27,0.1929,buckwheat,cottage_cheese,69,348,0,0.4250061949095543,0.0,-0.888,False
+ing_251,ing_72,Buckwheat,Goat Cheese,Herb,Dairy,68,99,27,0.1929,buckwheat,goat_cheese,69,259,0,0.3163120818436051,0.0,-0.707,False
+ing_181,ing_206,Fig,Pineapple,Fruit,Fruit,73,125,32,0.1928,fig,pineapple,139,1616,0,3.9757867535133986,0.0,-3.162,True
+ing_172,ing_76,Coconut,Munster Cheese,Fruit,Dairy,66,95,26,0.1926,coconut,munster_cheese,1710,27,0,0.8171970689227938,0.0,-1.397,False
+ing_310,ing_84,Tea,Swiss Cheese,Plant,Dairy,296,119,67,0.1925,tea,swiss_cheese,101,522,0,0.9331657757796736,0.0,-1.519,False
+ing_190,ing_285,Mango,Lima Beans,Fruit,Legume,143,80,36,0.1925,mango,lima_bean,388,149,0,1.0232574604410776,0.0,-1.607,False
+ing_238,ing_327,Grapefruit,Cardamom,Fruit Citrus,Spice,70,79,24,0.192,grapefruit,cardamom,117,368,0,0.762080073630925,0.0,-1.336,False
+ing_191,ing_73,Melon,Gruyere Cheese,Fruit,Dairy,112,124,38,0.1919,melon,gruyere_cheese,157,44,0,0.12226981486070303,0.0,-0.316,False
+ing_210,ing_307,Quince,Olive,Fruit,Plant,52,60,18,0.1915,quince,olive,28,1797,0,0.8905801975291161,0.0,-1.476,False
+ing_165,ing_181,Avocado,Fig,Fruit,Fruit,39,73,18,0.1915,avocado,fig,649,139,0,1.596711388013735,0.0,-2.068,True
+ing_289,ing_76,Soybean,Munster Cheese,Legume,Dairy,130,95,36,0.1905,soybean,munster_cheese,1034,27,0,0.4941413855357712,0.0,-0.992,False
+ing_223,ing_307,Blueberry,Olive,Berry,Plant,59,60,19,0.19,blueberry,olive,465,1797,0,14.789992566108534,0.0,-4.935,False
+ing_198,ing_84,Passionfruit,Swiss Cheese,Fruit,Dairy,132,119,40,0.1896,passion_fruit,swiss_cheese,20,522,0,0.18478530213458882,0.0,-0.454,False
+ing_181,ing_284,Fig,Beans,Fruit,Legume,73,84,25,0.1894,fig,bean,139,1903,0,4.68188254451485,0.0,-3.373,False
+ing_134,ing_72,Clam,Goat Cheese,Seafood,Dairy,52,99,24,0.189,clam,goat_cheese,461,259,0,2.1133314453608976,0.0,-2.386,False
+ing_251,ing_65,Buckwheat,Cheddar Cheese,Herb,Dairy,68,127,31,0.189,buckwheat,cheddar_cheese,69,3029,0,3.699263690750115,0.0,-3.07,False
+ing_251,ing_75,Buckwheat,Mozzarella Cheese,Herb,Dairy,68,102,27,0.1888,buckwheat,mozzarella_cheese,69,1290,0,1.5754539983716238,0.0,-2.053,False
+ing_182,ing_79,Grape,Provolone Cheese,Fruit,Dairy,166,106,43,0.1878,grape,provolone_cheese,345,167,0,1.0197706113490743,0.0,-1.604,False
+ing_287,ing_371,Peanut,Asparagus,Nut,Vegetable Stem,117,73,30,0.1875,peanut,asparagus,453,438,0,3.5118765266027117,0.0,-3.004,False
+ing_172,ing_67,Coconut,Cottage Cheese,Fruit,Dairy,66,99,26,0.1871,coconut,cottage_cheese,1710,348,0,10.532762221671563,0.0,-4.464,False
+ing_134,ing_54,Clam,Oats,Seafood,Cereal,52,75,20,0.1869,clam,oat,461,1267,0,10.338188962441148,0.0,-4.438,False
+ing_289,ing_73,Soybean,Gruyere Cheese,Legume,Dairy,130,124,40,0.1869,soybean,gruyere_cheese,1034,44,0,0.8052674430953308,0.0,-1.384,False
+ing_242,ing_323,Mandarin Orange,Anise,Fruit Citrus,Spice,88,52,22,0.1864,mandarin,anise,278,223,0,1.0972777797444158,0.0,-1.676,False
+ing_182,ing_76,Grape,Munster Cheese,Fruit,Dairy,166,95,41,0.1864,grape,munster_cheese,345,27,0,0.16487309285284435,0.0,-0.411,False
+ing_135,ing_53,Crab,Malt,Seafood,Cereal,27,94,19,0.1863,crab,malt,550,37,0,0.36018974122977804,0.0,-0.783,False
+ing_198,ing_63,Passionfruit,Blue Cheese,Fruit,Dairy,132,136,42,0.1858,passion_fruit,blue_cheese,20,395,0,0.13982795851180574,0.0,-0.356,False
+ing_198,ing_71,Passionfruit,Feta Cheese,Fruit,Dairy,132,98,36,0.1856,passion_fruit,feta_cheese,20,621,0,0.21983079047045914,0.0,-0.526,False
+ing_251,ing_73,Buckwheat,Gruyere Cheese,Herb,Dairy,68,124,30,0.1852,buckwheat,gruyere_cheese,69,44,0,0.053736415448334456,0.0,-0.147,False
+ing_182,ing_80,Grape,Romano Cheese,Fruit,Dairy,166,103,42,0.185,grape,romano_cheese,345,275,0,1.6792629827604517,0.0,-2.124,False
+ing_182,ing_210,Grape,Quince,Fruit,Fruit,166,52,34,0.1848,grape,quince,345,28,0,0.170979503699246,0.0,-0.424,True
+ing_147,ing_4,Squid,Wheaten Bread,Seafood,Bakery,15,30,7,0.1842,squid,wheat_bread,228,83,0,0.33494990973131794,0.0,-0.74,False
+ing_234,ing_75,Strawberry,Mozzarella Cheese,Berry,Dairy,162,102,41,0.1839,strawberry,mozzarella_cheese,1078,1290,0,24.61361464122624,0.0,-5.65,False
+ing_251,ing_79,Buckwheat,Provolone Cheese,Herb,Dairy,68,106,27,0.1837,buckwheat,provolone_cheese,69,167,0,0.20395412226981485,0.0,-0.494,False
+ing_190,ing_75,Mango,Mozzarella Cheese,Fruit,Dairy,143,102,38,0.1836,mango,mozzarella_cheese,388,1290,0,8.85907465751,0.0,-4.226,False
+ing_234,ing_81,Strawberry,Roquefort Cheese,Berry,Dairy,162,96,40,0.1835,strawberry,roquefort_cheese,1078,23,0,0.43884739282806473,0.0,-0.909,False
+ing_340,ing_369,Saffron,Parsnip,Spice,Vegetable Root,34,37,11,0.1833,saffron,parsnip,236,139,0,0.5806223229140854,0.0,-1.112,False
+ing_327,ing_350,Cardamom,Peppermint,Spice,Herb,79,134,33,0.1833,cardamom,peppermint,368,142,0,0.9249176962016354,0.0,-1.511,False
+ing_53,ing_84,Malt,Swiss Cheese,Cereal,Dairy,94,119,33,0.1833,malt,swiss_cheese,37,522,0,0.34185280894898934,0.0,-0.752,False
+ing_181,ing_182,Fig,Grape,Fruit,Fruit,73,166,37,0.1832,fig,grape,139,345,0,0.8487911076498283,0.0,-1.432,True
+ing_198,ing_65,Passionfruit,Cheddar Cheese,Fruit,Dairy,132,127,40,0.1826,passion_fruit,cheddar_cheese,20,3029,0,1.072250345144961,0.0,-1.653,False
+ing_201,ing_203,Peach,Bartlett Pear,Fruit,Fruit,104,45,23,0.1825,peach,bartlett_pear,528,23,0,0.21494566179333782,0.0,-0.516,True
+ing_145,ing_285,Shrimp,Lima Beans,Seafood,Legume,63,80,22,0.1818,shrimp,lima_bean,1543,149,0,4.0692944883004705,0.0,-3.192,False
+ing_172,ing_80,Coconut,Romano Cheese,Fruit,Dairy,66,103,26,0.1818,coconut,romano_cheese,1710,275,0,8.323303479769196,0.0,-4.141,False
+ing_289,ing_79,Soybean,Provolone Cheese,Legume,Dairy,130,106,36,0.18,soybean,provolone_cheese,1034,167,0,3.056355977202733,0.0,-2.83,False
+ing_325,ing_340,Star Anise,Saffron,Spice,Spice,58,34,14,0.1795,star_anise,saffron,91,236,0,0.3801196502531063,0.0,-0.816,True
+ing_134,ing_79,Clam,Provolone Cheese,Seafood,Dairy,52,106,24,0.1791,clam,provolone_cheese,461,167,0,1.3626500053099224,0.0,-1.897,False
+ing_164,ing_84,Apricot,Swiss Cheese,Fruit,Dairy,112,119,35,0.1786,apricot,swiss_cheese,620,522,0,5.728344366172254,0.0,-3.639,False
+ing_198,ing_79,Passionfruit,Provolone Cheese,Fruit,Dairy,132,106,36,0.1782,passion_fruit,provolone_cheese,20,167,0,0.05911713688980141,0.0,-0.161,False
+ing_234,ing_80,Strawberry,Romano Cheese,Berry,Dairy,162,103,40,0.1778,strawberry,romano_cheese,1078,275,0,5.247088392509469,0.0,-3.523,False
+ing_191,ing_65,Melon,Cheddar Cheese,Fruit,Dairy,112,127,36,0.1773,melon,cheddar_cheese,157,3029,0,8.417165209387942,0.0,-4.157,False
+ing_190,ing_81,Mango,Roquefort Cheese,Fruit,Dairy,143,96,36,0.1773,mango,roquefort_cheese,388,23,0,0.15795249389358915,0.0,-0.396,False
+ing_165,ing_224,Avocado,Cherry,Fruit,Berry,39,21,9,0.1765,avocado,cherry,649,1084,0,12.452051400049559,0.0,-4.695,False
+ing_263,ing_352,Rhubarb,Brussels Sprout,Herb,Cabbage,20,20,6,0.1765,rhubarb,brussels_sprout,169,91,0,0.27220432581684306,0.0,-0.627,False
+ing_134,ing_251,Clam,Buckwheat,Seafood,Herb,52,68,18,0.1765,clam,buckwheat,461,69,0,0.5630110800382314,0.0,-1.088,False
+ing_198,ing_76,Passionfruit,Munster Cheese,Fruit,Dairy,132,95,34,0.1762,passion_fruit,munster_cheese,20,27,0,0.009557860455237354,0.0,-0.027,False
+ing_264,ing_350,Rosemary,Peppermint,Herb,Herb,113,134,37,0.1762,rosemary,peppermint,1890,142,0,4.750256646252964,0.0,-3.392,True
+ing_181,ing_288,Fig,Peas,Fruit,Legume,73,74,22,0.176,fig,pea,139,1099,0,2.7038302240787284,0.0,-2.68,False
+ing_198,ing_75,Passionfruit,Mozzarella Cheese,Fruit,Dairy,132,102,35,0.1759,passion_fruit,mozzarella_cheese,20,1290,0,0.45665333286134024,0.0,-0.936,False
+ing_278,ing_292,Pork,Filbert,Meat,Nut,144,90,35,0.1759,pork,hazelnut,1964,288,0,10.01154023151262,0.0,-4.394,False
+ing_283,ing_285,Cocoa,Lima Beans,Seed,Legume,201,80,42,0.1757,cocoa,lima_bean,4801,149,0,12.661492442210344,0.0,-4.718,False
+ing_198,ing_364,Passionfruit,Tomato,Fruit,Vegetable Fruit,132,176,46,0.1756,passion_fruit,tomato,20,9909,0,3.507734787072109,0.0,-3.003,False
+ing_276,ing_58,Meat,Popcorn,Meat,Maize,38,29,10,0.1754,meat,popcorn,970,97,0,1.66536868561719,0.0,-2.115,False
+ing_182,ing_286,Grape,Kidney Beans,Fruit,Legume,166,82,37,0.1754,grape,kidney_bean,345,442,0,2.699033594109526,0.0,-2.678,False
+ing_198,ing_81,Passionfruit,Roquefort Cheese,Fruit,Dairy,132,96,34,0.1753,passion_fruit,roquefort_cheese,20,23,0,0.008141881128535523,0.0,-0.023,False
+ing_251,ing_296,Buckwheat,Pecans,Herb,Nut,68,53,18,0.1748,buckwheat,pecan,69,2176,0,2.657510000353995,0.0,-2.659,False
+ing_307,ing_76,Olive,Munster Cheese,Plant,Dairy,60,95,23,0.1742,olive,munster_cheese,1797,27,0,0.8587737619030762,0.0,-1.442,False
+ing_336,ing_350,Nutmeg,Peppermint,Spice,Herb,75,134,31,0.1742,nutmeg,peppermint,2512,142,0,6.313568621898121,0.0,-3.768,False
+ing_310,ing_75,Tea,Mozzarella Cheese,Plant,Dairy,296,102,59,0.174,tea,mozzarella_cheese,101,1290,0,2.306099330949768,0.0,-2.489,False
+ing_334,ing_369,Mace,Parsnip,Spice,Vegetable Root,17,37,8,0.1739,mace,parsnip,115,139,0,0.2829303692166094,0.0,-0.647,False
+ing_201,ing_84,Peach,Swiss Cheese,Fruit,Dairy,104,119,33,0.1737,peach,swiss_cheese,528,522,0,4.878331976353145,0.0,-3.427,False
+ing_134,ing_73,Clam,Gruyere Cheese,Seafood,Dairy,52,124,26,0.1733,clam,gruyere_cheese,461,44,0,0.359021558285249,0.0,-0.781,False
+ing_198,ing_246,Passionfruit,Mushroom,Fruit,Fungus,132,132,39,0.1733,passion_fruit,mushroom,20,3317,0,1.1742008566674926,0.0,-1.743,False
+ing_196,ing_246,Papaya,Mushroom,Fruit,Fungus,146,132,41,0.173,papaya,mushroom,46,3317,0,2.7006619703352333,0.0,-2.678,False
+ing_299,ing_53,Sesame,Malt,Seed,Cereal,35,94,19,0.1727,sesame_seed,malt,655,37,0,0.42895323728273566,0.0,-0.894,False
+ing_198,ing_67,Passionfruit,Cottage Cheese,Fruit,Dairy,132,99,34,0.1726,passion_fruit,cottage_cheese,20,348,0,0.12319020142305923,0.0,-0.318,False
+ing_198,ing_72,Passionfruit,Goat Cheese,Fruit,Dairy,132,99,34,0.1726,passion_fruit,goat_cheese,20,259,0,0.0916846614039435,0.0,-0.243,False
+ing_181,ing_220,Fig,Berry,Fruit,Berry,73,29,15,0.1724,fig,berry,139,182,0,0.44776806258628626,0.0,-0.923,False
+ing_251,ing_63,Buckwheat,Blue Cheese,Herb,Dairy,68,136,30,0.1724,buckwheat,blue_cheese,69,395,0,0.48240645686572975,0.0,-0.974,False
+ing_190,ing_76,Mango,Munster Cheese,Fruit,Dairy,143,95,35,0.1724,mango,munster_cheese,388,27,0,0.18542249283160467,0.0,-0.455,False
+ing_220,ing_285,Berry,Lima Beans,Berry,Legume,29,80,16,0.172,berry,lima_bean,182,149,0,0.47998159226875287,0.0,-0.971,False
+ing_310,ing_65,Tea,Cheddar Cheese,Plant,Dairy,296,127,62,0.1717,tea,cheddar_cheese,101,3029,0,5.414864242982053,0.0,-3.564,False
+ing_310,ing_53,Tea,Malt,Plant,Cereal,296,94,57,0.1712,tea,malt,101,37,0,0.06614393429855923,0.0,-0.179,False
+ing_218,ing_251,Tamarind,Buckwheat,Fruit,Herb,69,68,20,0.1709,tamarind,buckwheat,1663,69,0,2.0309922475131863,0.0,-2.34,False
+ing_145,ing_76,Shrimp,Munster Cheese,Seafood,Dairy,63,95,23,0.1704,shrimp,munster_cheese,1543,27,0,0.7373889341215618,0.0,-1.307,False
+ing_234,ing_79,Strawberry,Provolone Cheese,Berry,Dairy,162,106,39,0.1703,strawberry,provolone_cheese,1078,167,0,3.186413678360296,0.0,-2.882,False
+ing_347,ing_58,Okra,Popcorn,Vegetable,Maize,26,29,8,0.1702,okra,popcorn,100,97,0,0.1716874933625969,0.0,-0.426,False
+ing_220,ing_76,Berry,Munster Cheese,Berry,Dairy,29,95,18,0.1698,berry,munster_cheese,182,27,0,0.08697653014265992,0.0,-0.231,False
+ing_335,ing_350,Marjoram,Peppermint,Spice,Herb,87,134,32,0.1693,marjoram,peppermint,528,142,0,1.3270558249849551,0.0,-1.87,False
+ing_201,ing_73,Peach,Gruyere Cheese,Fruit,Dairy,104,124,33,0.1692,peach,gruyere_cheese,528,44,0,0.41120039647421147,0.0,-0.866,False
+ing_198,ing_80,Passionfruit,Romano Cheese,Fruit,Dairy,132,103,34,0.1692,passion_fruit,romano_cheese,20,275,0,0.09734857871075082,0.0,-0.257,False
+ing_145,ing_81,Shrimp,Roquefort Cheese,Seafood,Dairy,63,96,23,0.1691,shrimp,roquefort_cheese,1543,23,0,0.6281461290665157,0.0,-1.174,False
+ing_190,ing_67,Mango,Cottage Cheese,Fruit,Dairy,143,99,35,0.1691,mango,cottage_cheese,388,348,0,2.389889907607349,0.0,-2.531,False
+ing_190,ing_79,Mango,Provolone Cheese,Fruit,Dairy,143,106,36,0.169,mango,provolone_cheese,388,167,0,1.1468724556621472,0.0,-1.72,False
+ing_296,ing_354,Pecans,Cauliflower,Nut,Cabbage,53,30,12,0.169,pecan,cauliflower,2176,325,0,12.517257248044178,0.0,-4.702,False
+ing_329,ing_350,Celery,Peppermint,Spice,Herb,122,134,37,0.1689,celery,peppermint,3603,142,0,9.055647987539382,0.0,-4.256,False
+ing_54,ing_84,Oats,Swiss Cheese,Cereal,Dairy,75,119,28,0.1687,oat,swiss_cheese,1267,522,0,11.706148890226203,0.0,-4.61,False
+ing_196,ing_283,Papaya,Cocoa,Fruit,Seed,146,201,50,0.1684,papaya,cocoa,46,4801,0,3.908917129809905,0.0,-3.14,False
+ing_201,ing_246,Peach,Mushroom,Fruit,Fungus,104,132,34,0.1683,peach,mushroom,528,3317,0,30.998902616021805,0.0,-5.977,False
+ing_220,ing_81,Berry,Roquefort Cheese,Berry,Dairy,29,96,18,0.1682,berry,roquefort_cheese,182,23,0,0.07409111826967327,0.0,-0.199,False
+ing_242,ing_369,Mandarin Orange,Parsnip,Fruit Citrus,Vegetable Root,88,37,18,0.1682,mandarin,parsnip,278,139,0,0.6839534142801516,0.0,-1.244,False
+ing_276,ing_53,Meat,Malt,Meat,Cereal,38,94,19,0.1681,meat,malt,970,37,0,0.6352437254416086,0.0,-1.183,False
+ing_233,ing_251,Raspberry,Buckwheat,Berry,Herb,92,68,23,0.1679,raspberry,buckwheat,784,69,0,0.9574852207157776,0.0,-1.543,False
+ing_292,ing_84,Filbert,Swiss Cheese,Nut,Dairy,90,119,30,0.1676,hazelnut,swiss_cheese,288,522,0,2.660908350738079,0.0,-2.66,False
+ing_165,ing_294,Avocado,Macadamia Nut,Fruit,Nut,39,17,8,0.1667,avocado,macadamia_nut,649,102,0,1.171687493362597,0.0,-1.741,False
+ing_135,ing_247,Crab,Truffle,Seafood,Fungus,27,15,6,0.1667,crab,truffle,550,52,0,0.5062126092959043,0.0,-1.009,False
+ing_165,ing_210,Avocado,Quince,Fruit,Fruit,39,52,13,0.1667,avocado,quince,649,28,0,0.3216397040603207,0.0,-0.717,True
+ing_285,ing_296,Lima Beans,Pecans,Legume,Nut,80,53,19,0.1667,lima_bean,pecan,149,2176,0,5.738681015257177,0.0,-3.641,False
+ing_191,ing_71,Melon,Feta Cheese,Fruit,Dairy,112,98,30,0.1667,melon,feta_cheese,157,621,0,1.725671705193104,0.0,-2.154,False
+ing_288,ing_294,Peas,Macadamia Nut,Legume,Nut,74,17,13,0.1667,pea,macadamia_nut,1099,102,0,1.984105632057772,0.0,-2.313,False
+ing_256,ing_350,Dill,Peppermint,Herb,Herb,105,134,34,0.1659,dill,peppermint,1108,142,0,2.7848065418244894,0.0,-2.716,True
+ing_207,ing_73,Plum,Gruyere Cheese,Fruit,Dairy,94,124,31,0.1658,plum,gruyere_cheese,277,44,0,0.21572445042302382,0.0,-0.517,False
+ing_164,ing_79,Apricot,Provolone Cheese,Fruit,Dairy,112,106,31,0.1658,apricot,provolone_cheese,620,167,0,1.8326312435838437,0.0,-2.222,False
+ing_207,ing_251,Plum,Buckwheat,Fruit,Herb,94,68,23,0.1655,plum,buckwheat,277,69,0,0.338295160890651,0.0,-0.746,False
+ing_172,ing_251,Coconut,Buckwheat,Fruit,Herb,66,68,19,0.1652,coconut,buckwheat,1710,69,0,2.0883925094693616,0.0,-2.372,False
+ing_220,ing_71,Berry,Feta Cheese,Berry,Dairy,29,98,18,0.1651,berry,feta_cheese,182,621,0,2.000460193281178,0.0,-2.322,False
+ing_196,ing_207,Papaya,Plum,Fruit,Fruit,146,94,34,0.165,papaya,plum,46,277,0,0.225530107260434,0.0,-0.537,True
+ing_198,ing_285,Passionfruit,Lima Beans,Fruit,Legume,132,80,30,0.1648,passion_fruit,lima_bean,20,149,0,0.05274522991964317,0.0,-0.145,False
+ing_307,ing_73,Olive,Gruyere Cheese,Plant,Dairy,60,124,26,0.1646,olive,gruyere_cheese,1797,44,0,1.3994831675457537,0.0,-1.926,False
+ing_201,ing_285,Peach,Lima Beans,Fruit,Legume,104,80,26,0.1646,peach,lima_bean,528,149,0,1.3924740698785798,0.0,-1.92,False
+ing_286,ing_296,Kidney Beans,Pecans,Legume,Nut,82,53,19,0.1638,kidney_bean,pecan,442,2176,0,17.023469857340082,0.0,-5.131,False
+ing_220,ing_67,Berry,Cottage Cheese,Berry,Dairy,29,99,18,0.1636,berry,cottage_cheese,182,348,0,1.1210308329498389,0.0,-1.697,False
+ing_198,ing_286,Passionfruit,Kidney Beans,Fruit,Legume,132,82,30,0.163,passion_fruit,kidney_bean,20,442,0,0.15646571560055222,0.0,-0.393,False
+ing_191,ing_203,Melon,Bartlett Pear,Fruit,Fruit,112,45,22,0.163,melon,bartlett_pear,157,23,0,0.06391376685900386,0.0,-0.174,True
+ing_164,ing_76,Apricot,Munster Cheese,Fruit,Dairy,112,95,29,0.1629,apricot,munster_cheese,620,27,0,0.29629367411235796,0.0,-0.671,False
+ing_265,ing_350,Sage,Peppermint,Herb,Herb,66,134,28,0.1628,sage,peppermint,903,142,0,2.269567064320861,0.0,-2.47,True
+ing_269,ing_350,Thyme,Peppermint,Herb,Herb,81,134,30,0.1622,thyme,peppermint,3041,142,0,7.643137810187971,0.0,-4.026,True
+ing_164,ing_80,Apricot,Romano Cheese,Fruit,Dairy,112,103,30,0.1622,apricot,romano_cheese,620,275,0,3.0178059400332757,0.0,-2.815,False
+ing_294,ing_347,Macadamia Nut,Okra,Nut,Vegetable,17,26,6,0.1622,macadamia_nut,okra,102,100,0,0.18053736415448335,0.0,-0.445,False
+ing_191,ing_81,Melon,Roquefort Cheese,Fruit,Dairy,112,96,29,0.162,melon,roquefort_cheese,157,23,0,0.06391376685900386,0.0,-0.174,False
+ing_164,ing_81,Apricot,Roquefort Cheese,Fruit,Dairy,112,96,29,0.162,apricot,roquefort_cheese,620,23,0,0.25239831498460125,0.0,-0.59,False
+ing_242,ing_340,Mandarin Orange,Saffron,Fruit Citrus,Spice,88,34,17,0.1619,mandarin,saffron,278,236,0,1.1612446458281709,0.0,-1.732,False
+ing_261,ing_285,Liqourice,Lima Beans,Herb,Legume,35,80,16,0.1616,licorice,lima_bean,20,149,0,0.05274522991964317,0.0,-0.145,False
+ing_198,ing_284,Passionfruit,Beans,Fruit,Legume,132,84,30,0.1613,passion_fruit,bean,20,1903,0,0.6736521646783957,0.0,-1.231,False
+ing_357,ing_360,Radish,Rutabaga,Vegetable Root,Vegetable Root,18,18,5,0.1613,radish,rutabaga,509,34,0,0.3063117278487734,0.0,-0.689,True
+ing_367,ing_51,Beetroot,Barley,Vegetable Root,Cereal,26,46,10,0.1613,beet,barley,232,232,0,0.9526708910049914,0.0,-1.539,False
+ing_220,ing_237,Berry,Citrus Fruits,Berry,Fruit Citrus,29,36,9,0.1607,berry,citrus,182,163,0,0.5250805338242062,0.0,-1.036,False
+ing_191,ing_72,Melon,Goat Cheese,Fruit,Dairy,112,99,29,0.1593,melon,goat_cheese,157,259,0,0.7197245920209565,0.0,-1.287,False
+ing_233,ing_84,Raspberry,Swiss Cheese,Berry,Dairy,92,119,29,0.1593,raspberry,swiss_cheese,784,522,0,7.243583843675882,0.0,-3.953,False
+ing_173,ing_251,Currant,Buckwheat,Fruit,Herb,34,68,14,0.1591,currant,buckwheat,241,69,0,0.29432900279655916,0.0,-0.668,False
+ing_371,ing_58,Asparagus,Popcorn,Vegetable Stem,Maize,73,29,14,0.1591,asparagus,popcorn,438,97,0,0.7519912209281745,0.0,-1.324,False
+ing_310,ing_71,Tea,Feta Cheese,Plant,Dairy,296,98,54,0.1588,tea,feta_cheese,101,621,0,1.1101454918758187,0.0,-1.687,False
+ing_261,ing_286,Liqourice,Kidney Beans,Herb,Legume,35,82,16,0.1584,licorice,kidney_bean,20,442,0,0.15646571560055222,0.0,-0.393,False
+ing_151,ing_54,Fish,Oats,Fish,Cereal,42,75,16,0.1584,fish,oat,1879,1267,0,42.137650890297,0.0,-6.414,False
+ing_310,ing_63,Tea,Blue Cheese,Plant,Dairy,296,136,59,0.1582,tea,blue_cheese,101,395,0,0.7061311904846189,0.0,-1.27,False
+ing_220,ing_247,Berry,Truffle,Berry,Fungus,29,15,6,0.1579,berry,truffle,182,52,0,0.1675103543488265,0.0,-0.417,False
+ing_143,ing_261,Scallop,Liqourice,Seafood,Herb,31,35,9,0.1579,scallop,licorice,268,20,0,0.09487061488902263,0.0,-0.251,False
+ing_220,ing_80,Berry,Romano Cheese,Berry,Dairy,29,103,18,0.1579,berry,romano_cheese,182,275,0,0.8858720662678324,0.0,-1.471,False
+ing_181,ing_210,Fig,Quince,Fruit,Fruit,73,52,17,0.1574,fig,quince,139,28,0,0.06888739424404404,0.0,-0.186,True
+ing_181,ing_354,Fig,Cauliflower,Fruit,Cabbage,73,30,14,0.1573,fig,cauliflower,139,325,0,0.7995858260469397,0.0,-1.378,False
+ing_198,ing_210,Passionfruit,Quince,Fruit,Fruit,132,52,25,0.1572,passion_fruit,quince,20,28,0,0.009911855286912812,0.0,-0.028,True
+ing_134,ing_220,Clam,Berry,Seafood,Berry,52,29,11,0.1571,clam,berry,461,182,0,1.485043718361712,0.0,-1.989,False
+ing_251,ing_53,Buckwheat,Malt,Herb,Cereal,68,94,22,0.1571,buckwheat,malt,69,37,0,0.04518744026337215,0.0,-0.125,False
+ing_165,ing_263,Avocado,Rhubarb,Fruit,Herb,39,20,8,0.1569,avocado,rhubarb,649,169,0,1.941325356649793,0.0,-2.288,False
+ing_310,ing_76,Tea,Munster Cheese,Plant,Dairy,296,95,53,0.1568,tea,munster_cheese,101,27,0,0.048267195298948636,0.0,-0.133,False
+ing_53,ing_71,Malt,Feta Cheese,Cereal,Dairy,94,98,26,0.1566,malt,feta_cheese,37,621,0,0.4066869623703494,0.0,-0.859,False
+ing_325,ing_350,Star Anise,Peppermint,Spice,Herb,58,134,26,0.1566,star_anise,peppermint,91,142,0,0.22871606074551312,0.0,-0.543,False
+ing_276,ing_76,Meat,Munster Cheese,Meat,Dairy,38,95,18,0.1565,meat,munster_cheese,970,27,0,0.46355623207901164,0.0,-0.946,False
+ing_310,ing_80,Tea,Romano Cheese,Plant,Dairy,296,103,54,0.1565,tea,romano_cheese,101,275,0,0.49161032248929165,0.0,-0.988,False
+ing_288,ing_81,Peas,Roquefort Cheese,Legume,Dairy,74,96,23,0.1565,pea,roquefort_cheese,1099,23,0,0.447396368013027,0.0,-0.922,False
+ing_164,ing_222,Apricot,Blackberry,Fruit,Berry,112,58,23,0.1565,apricot,blackberry,620,169,0,1.854578923147722,0.0,-2.235,False
+ing_191,ing_76,Melon,Munster Cheese,Fruit,Dairy,112,95,28,0.1564,melon,munster_cheese,157,27,0,0.07502920457361323,0.0,-0.202,False
+ing_310,ing_81,Tea,Roquefort Cheese,Plant,Dairy,296,96,53,0.1563,tea,roquefort_cheese,101,23,0,0.04111649969910439,0.0,-0.114,False
+ing_251,ing_285,Buckwheat,Lima Beans,Herb,Legume,68,80,20,0.1562,buckwheat,lima_bean,69,149,0,0.18197104322276894,0.0,-0.448,False
+ing_286,ing_310,Kidney Beans,Tea,Legume,Plant,82,296,51,0.156,kidney_bean,tea,442,101,0,0.7901518637827888,0.0,-1.368,False
+ing_210,ing_288,Quince,Peas,Fruit,Legume,52,74,17,0.156,quince,pea,28,1099,0,0.544656448015859,0.0,-1.063,False
+ing_143,ing_76,Scallop,Munster Cheese,Seafood,Dairy,31,95,17,0.156,scallop,munster_cheese,268,27,0,0.12807533010018055,0.0,-0.329,False
+ing_191,ing_80,Melon,Romano Cheese,Fruit,Dairy,112,103,29,0.1559,melon,romano_cheese,157,275,0,0.7641863428793939,0.0,-1.338,False
+ing_202,ing_351,Pear,Broccoli,Fruit,Cabbage,54,35,12,0.1558,pear,broccoli,468,901,0,7.463414634146342,0.0,-3.993,False
+ing_223,ing_354,Blueberry,Cauliflower,Berry,Cabbage,59,30,12,0.1558,blueberry,cauliflower,465,325,0,2.674873446847676,0.0,-2.667,False
+ing_223,ing_350,Blueberry,Peppermint,Berry,Herb,59,134,26,0.1557,blueberry,peppermint,465,142,0,1.1687139367765231,0.0,-1.739,False
+ing_201,ing_210,Peach,Quince,Fruit,Fruit,104,52,21,0.1556,peach,quince,528,28,0,0.2616729795744982,0.0,-0.607,True
+ing_220,ing_344,Berry,Endive,Berry,Vegetable,29,23,7,0.1556,berry,endive,182,114,0,0.36723423838011965,0.0,-0.794,False
+ing_134,ing_201,Clam,Peach,Seafood,Fruit,52,104,21,0.1556,clam,peach,461,528,0,4.308258699422988,0.0,-3.266,False
+ing_251,ing_310,Buckwheat,Tea,Herb,Plant,68,296,49,0.1556,buckwheat,tea,69,101,0,0.12334949909731317,0.0,-0.318,False
+ing_54,ing_58,Oats,Popcorn,Cereal,Maize,75,29,14,0.1556,oat,popcorn,1267,97,0,2.1752805409041027,0.0,-2.42,False
+ing_186,ing_210,Kiwifruit,Quince,Fruit,Fruit,52,52,14,0.1556,kiwi,quince,105,28,0,0.05203724025629226,0.0,-0.143,True
+ing_196,ing_233,Papaya,Raspberry,Fruit,Berry,146,92,32,0.1553,papaya,raspberry,46,784,0,0.638323480477185,0.0,-1.187,False
+ing_276,ing_81,Meat,Roquefort Cheese,Meat,Dairy,38,96,18,0.1552,meat,roquefort_cheese,970,23,0,0.3948812347339729,0.0,-0.84,False
+ing_310,ing_79,Tea,Provolone Cheese,Plant,Dairy,296,106,54,0.1552,tea,provolone_cheese,101,167,0,0.29854154129349714,0.0,-0.675,False
+ing_191,ing_84,Melon,Swiss Cheese,Fruit,Dairy,112,119,31,0.155,melon,swiss_cheese,157,522,0,1.4505646217565225,0.0,-1.964,False
+ing_310,ing_72,Tea,Goat Cheese,Plant,Dairy,296,99,53,0.155,tea,goat_cheese,101,259,0,0.4630075400899147,0.0,-0.946,False
+ing_310,ing_67,Tea,Cottage Cheese,Plant,Dairy,296,99,53,0.155,tea,cottage_cheese,101,348,0,0.622110517186449,0.0,-1.166,False
+ing_210,ing_354,Quince,Cauliflower,Fruit,Cabbage,52,30,11,0.1549,quince,cauliflower,28,325,0,0.16106764841233318,0.0,-0.403,False
+ing_167,ing_251,Banana,Buckwheat,Fruit,Herb,111,68,24,0.1548,banana,buckwheat,984,69,0,1.2017416545718433,0.0,-1.767,False
+ing_143,ing_81,Scallop,Roquefort Cheese,Seafood,Dairy,31,96,17,0.1545,scallop,roquefort_cheese,268,23,0,0.10910120712237602,0.0,-0.285,False
+ing_251,ing_286,Buckwheat,Kidney Beans,Herb,Legume,68,82,20,0.1538,buckwheat,kidney_bean,69,442,0,0.5398067188219052,0.0,-1.056,False
+ing_203,ing_307,Bartlett Pear,Olive,Fruit,Plant,45,60,14,0.1538,bartlett_pear,olive,23,1797,0,0.7315480193989168,0.0,-1.3,False
+ing_220,ing_79,Berry,Provolone Cheese,Berry,Dairy,29,106,18,0.1538,berry,provolone_cheese,182,167,0,0.5379659456971928,0.0,-1.054,False
+ing_196,ing_327,Papaya,Cardamom,Fruit,Spice,146,79,30,0.1538,papaya,cardamom,46,368,0,0.2996212255301073,0.0,-0.677,False
+ing_288,ing_79,Peas,Provolone Cheese,Legume,Dairy,74,106,24,0.1538,pea,provolone_cheese,1099,167,0,3.2484866720945873,0.0,-2.906,False
+ing_337,ing_350,Oregano,Peppermint,Spice,Herb,99,134,31,0.1535,oregano,peppermint,3179,142,0,7.989981946263584,0.0,-4.086,False
+ing_190,ing_54,Mango,Oats,Fruit,Cereal,143,75,29,0.1534,mango,oat,388,1267,0,8.70112216361641,0.0,-4.202,False
+ing_134,ing_63,Clam,Blue Cheese,Seafood,Dairy,52,136,25,0.1534,clam,blue_cheese,461,395,0,3.223034443697122,0.0,-2.896,False
+ing_285,ing_310,Lima Beans,Tea,Legume,Plant,80,296,50,0.1534,lima_bean,tea,149,101,0,0.26636341109419803,0.0,-0.616,False
+ing_191,ing_79,Melon,Provolone Cheese,Fruit,Dairy,112,106,29,0.1534,melon,provolone_cheese,157,167,0,0.46406952458494105,0.0,-0.947,False
+ing_196,ing_285,Papaya,Lima Beans,Fruit,Legume,146,80,30,0.1531,papaya,lima_bean,46,149,0,0.1213140288151793,0.0,-0.313,False
+ing_191,ing_67,Melon,Cottage Cheese,Fruit,Dairy,112,99,28,0.153,melon,cottage_cheese,157,348,0,0.9670430811710149,0.0,-1.553,False
+ing_53,ing_75,Malt,Mozzarella Cheese,Cereal,Dairy,94,102,26,0.1529,malt,mozzarella_cheese,37,1290,0,0.8448086657934795,0.0,-1.427,False
+ing_191,ing_284,Melon,Beans,Fruit,Legume,112,84,26,0.1529,melon,bean,157,1903,0,5.288169492725406,0.0,-3.533,False
+ing_181,ing_196,Fig,Papaya,Fruit,Fruit,73,146,29,0.1526,fig,papaya,139,46,0,0.11317214768664377,0.0,-0.294,True
+ing_210,ing_284,Quince,Beans,Fruit,Legume,52,84,18,0.1525,quince,bean,28,1903,0,0.9431130305497539,0.0,-1.529,False
+ing_292,ing_51,Filbert,Barley,Nut,Cereal,90,46,18,0.1525,hazelnut,barley,288,232,0,1.1826259336613685,0.0,-1.751,False
+ing_350,ing_362,Peppermint,Capsicum,Herb,Vegetable Fruit,134,123,34,0.1525,peppermint,bell_pepper,142,5847,0,14.695635243725441,0.0,-4.926,False
+ing_53,ing_62,Malt,Cheese,Cereal,Dairy,94,95,25,0.1524,malt,cheese,37,3282,0,2.1493504194838757,0.0,-2.406,False
+ing_53,ing_76,Malt,Munster Cheese,Cereal,Dairy,94,95,25,0.1524,malt,munster_cheese,37,27,0,0.017682041842189106,0.0,-0.05,False
+ing_351,ing_360,Broccoli,Rutabaga,Cabbage,Vegetable Root,35,18,7,0.1522,broccoli,rutabaga,901,34,0,0.5422138836772983,0.0,-1.06,False
+ing_143,ing_71,Scallop,Feta Cheese,Seafood,Dairy,31,98,17,0.1518,scallop,feta_cheese,268,621,0,2.9457325923041524,0.0,-2.785,False
+ing_366,ing_369,Cucumber,Parsnip,Gourd,Vegetable Root,39,37,10,0.1515,cucumber,parsnip,1810,139,0,4.453077985061418,0.0,-3.308,False
+ing_352,ing_357,Brussels Sprout,Radish,Cabbage,Vegetable Root,20,18,5,0.1515,brussels_sprout,radish,91,509,0,0.8198343304187758,0.0,-1.4,False
+ing_247,ing_344,Truffle,Endive,Fungus,Vegetable,15,23,5,0.1515,truffle,endive,52,114,0,0.10492406810860562,0.0,-0.275,False
+ing_53,ing_81,Malt,Roquefort Cheese,Cereal,Dairy,94,96,25,0.1515,malt,roquefort_cheese,37,23,0,0.015062480087790719,0.0,-0.043,False
+ing_196,ing_286,Papaya,Kidney Beans,Fruit,Legume,146,82,30,0.1515,papaya,kidney_bean,46,442,0,0.3598711458812701,0.0,-0.782,False
+ing_191,ing_246,Melon,Mushroom,Fruit,Fungus,112,132,32,0.1509,melon,mushroom,157,3317,0,9.217476724839818,0.0,-4.281,False
+ing_165,ing_251,Avocado,Buckwheat,Fruit,Herb,39,68,14,0.1505,avocado,buckwheat,649,69,0,0.7926121278629332,0.0,-1.37,False
+ing_143,ing_72,Scallop,Goat Cheese,Seafood,Dairy,31,99,17,0.1504,scallop,goat_cheese,268,259,0,1.228574462812843,0.0,-1.79,False
+ing_201,ing_76,Peach,Munster Cheese,Fruit,Dairy,104,95,26,0.1503,peach,munster_cheese,528,27,0,0.25232751601826614,0.0,-0.589,False
+ing_278,ing_73,Pork,Gruyere Cheese,Meat,Dairy,144,124,35,0.1502,pork,gruyere_cheese,1964,44,0,1.529540868703317,0.0,-2.021,False
+ing_201,ing_80,Peach,Romano Cheese,Fruit,Dairy,104,103,27,0.15,peach,romano_cheese,528,275,0,2.5700024779638215,0.0,-2.618,False
+ing_196,ing_289,Papaya,Soybean,Fruit,Legume,146,130,36,0.15,papaya,soybean,46,1034,0,0.8418705086905731,0.0,-1.424,False
+ing_151,ing_81,Fish,Roquefort Cheese,Fish,Dairy,42,96,18,0.15,fish,roquefort_cheese,1879,23,0,0.7649297320259124,0.0,-1.339,False
+ing_149,ing_94,Caviar,Yogurt,Fish,Dairy,24,22,6,0.15,caviar,yogurt,26,1044,0,0.48044178554993094,0.0,-0.972,False
+ing_207,ing_63,Plum,Blue Cheese,Fruit,Dairy,94,136,30,0.15,plum,blue_cheese,277,395,0,1.9366172253885092,0.0,-2.285,False
+ing_63,ing_71,Blue Cheese,Feta Cheese,Dairy,Dairy,136,98,97,0.708,blue_cheese,feta_cheese,395,621,1,4.341658111791568,0.23,-1.691,True
+ing_323,ing_332,Anise,Cumin,Spice,Spice,52,56,25,0.3012,anise,cumin,223,3220,1,12.709476441643952,0.079,-3.139,True
+ing_289,ing_292,Soybean,Filbert,Legume,Nut,130,90,47,0.2717,soybean,hazelnut,1034,288,1,5.270841445714892,0.19,-1.944,False
+ing_162,ing_79,Apple,Provolone Cheese,Fruit,Dairy,205,106,62,0.249,apple,provolone_cheese,2418,167,1,7.14726184997699,0.14,-2.35,False
+ing_201,ing_307,Peach,Olive,Fruit,Plant,104,60,32,0.2424,peach,olive,528,1797,1,16.793798010549047,0.06,-3.527,False
+ing_289,ing_84,Soybean,Swiss Cheese,Legume,Dairy,130,119,48,0.2388,soybean,swiss_cheese,1034,522,1,9.553400120358242,0.105,-2.745,False
+ing_310,ing_364,Tea,Tomato,Plant,Vegetable Fruit,296,176,91,0.2388,tea,tomato,101,9909,1,17.714060674714148,0.056,-3.602,False
+ing_167,ing_71,Banana,Feta Cheese,Fruit,Dairy,111,98,40,0.2367,banana,feta_cheese,984,621,1,10.815674891146589,0.092,-2.915,False
+ing_285,ing_68,Lima Beans,Cream Cheese,Legume,Dairy,80,98,34,0.2361,lima_bean,cream_cheese,149,2839,1,7.487185387093349,0.134,-2.413,False
+ing_327,ing_337,Cardamom,Oregano,Spice,Spice,79,99,34,0.2361,cardamom,oregano,368,3179,1,20.706432086091542,0.048,-3.821,True
+ing_286,ing_68,Kidney Beans,Cream Cheese,Legume,Dairy,82,98,34,0.2329,kidney_bean,cream_cheese,442,2839,1,22.21030832949839,0.045,-3.92,False
+ing_283,ing_84,Cocoa,Swiss Cheese,Seed,Dairy,201,119,59,0.2261,cocoa,swiss_cheese,4801,522,1,44.35771177740805,0.023,-4.902,False
+ing_242,ing_269,Mandarin Orange,Thyme,Fruit Citrus,Herb,88,81,31,0.2246,mandarin,thyme,278,3041,1,14.963326135438422,0.067,-3.366,False
+ing_285,ing_62,Lima Beans,Cheese,Legume,Dairy,80,95,31,0.2153,lima_bean,cheese,149,3282,1,8.655492229813445,0.116,-2.61,False
+ing_201,ing_284,Peach,Beans,Fruit,Legume,104,84,33,0.2129,peach,bean,528,1903,1,17.784417147509647,0.056,-3.608,False
+ing_288,ing_54,Peas,Oats,Legume,Cereal,74,75,26,0.2114,pea,oat,1099,1267,1,24.64570427271762,0.041,-4.067,False
+ing_234,ing_78,Strawberry,Parmesan Cheese,Berry,Dairy,162,146,53,0.2078,strawberry,parmesan_cheese,1078,3167,1,60.42737796028178,0.017,-5.344,False
+ing_206,ing_63,Pineapple,Blue Cheese,Fruit,Dairy,125,136,44,0.2028,pineapple,blue_cheese,1616,395,1,11.298099047753903,0.089,-2.976,False
+ing_201,ing_78,Peach,Parmesan Cheese,Fruit,Dairy,104,146,42,0.2019,peach,parmesan_cheese,528,3167,1,29.597083082586995,0.034,-4.327,False
+ing_283,ing_72,Cocoa,Goat Cheese,Seed,Dairy,201,99,50,0.2,cocoa,goat_cheese,4801,259,1,22.00890297001664,0.045,-3.907,False
+ing_55,ing_79,Rice,Provolone Cheese,Cereal,Dairy,104,106,35,0.2,rice,provolone_cheese,3395,167,1,10.035133987043789,0.1,-2.812,False
+ing_145,ing_286,Shrimp,Kidney Beans,Seafood,Legume,63,82,24,0.1983,shrimp,kidney_bean,1543,442,1,12.071329958582604,0.083,-3.067,False
+ing_241,ing_340,Lime,Saffron,Fruit Citrus,Spice,69,34,17,0.1977,lime,saffron,1083,236,1,4.523841551913342,0.221,-1.744,False
+ing_283,ing_80,Cocoa,Romano Cheese,Seed,Dairy,201,103,50,0.1969,cocoa,romano_cheese,4801,275,1,23.368526319515734,0.043,-3.992,False
+ing_264,ing_323,Rosemary,Anise,Herb,Spice,113,52,27,0.1957,rosemary,anise,1890,223,1,7.459910085312754,0.134,-2.408,False
+ing_284,ing_79,Beans,Provolone Cheese,Legume,Dairy,84,106,31,0.195,bean,provolone_cheese,1903,167,1,5.624995575064604,0.178,-2.03,False
+ing_332,ing_350,Cumin,Peppermint,Spice,Herb,56,134,31,0.195,cumin,peppermint,3220,142,1,8.09302984176431,0.124,-2.518,False
+ing_201,ing_288,Peach,Peas,Fruit,Legume,104,74,29,0.1946,peach,pea,528,1099,1,10.270664448299055,0.097,-2.844,False
+ing_134,ing_71,Clam,Feta Cheese,Seafood,Dairy,52,98,24,0.1905,clam,feta_cheese,461,621,1,5.067099720344083,0.197,-1.892,False
+ing_172,ing_72,Coconut,Goat Cheese,Fruit,Dairy,66,99,26,0.1871,coconut,goat_cheese,1710,259,1,7.839038550037169,0.128,-2.475,False
+ing_164,ing_63,Apricot,Blue Cheese,Fruit,Dairy,112,136,39,0.1866,apricot,blue_cheese,620,395,1,4.334666713865977,0.231,-1.688,False
+ing_289,ing_72,Soybean,Goat Cheese,Legume,Dairy,130,99,36,0.1865,soybean,goat_cheese,1034,259,1,4.740096994583879,0.211,-1.805,False
+ing_191,ing_307,Melon,Olive,Fruit,Plant,112,60,27,0.1862,melon,olive,157,1797,1,4.993610393288258,0.2,-1.873,False
+ing_145,ing_292,Shrimp,Filbert,Seafood,Nut,63,90,24,0.186,shrimp,hazelnut,1543,288,1,7.865481963963326,0.127,-2.479,False
+ing_224,ing_354,Cherry,Cauliflower,Berry,Cabbage,21,30,8,0.186,cherry,cauliflower,1084,325,1,6.235618959963184,0.16,-2.167,False
+ing_182,ing_75,Grape,Mozzarella Cheese,Fruit,Dairy,166,102,42,0.1858,grape,mozzarella_cheese,345,1290,1,7.877269991858119,0.127,-2.482,False
+ing_202,ing_288,Pear,Peas,Fruit,Legume,54,74,20,0.1852,pear,pea,468,1099,1,9.103543488265071,0.11,-2.679,False
+ing_145,ing_296,Shrimp,Pecans,Seafood,Nut,63,53,18,0.1837,shrimp,pecan,1543,2176,1,59.42808594994513,0.017,-5.32,False
+ing_164,ing_78,Apricot,Parmesan Cheese,Fruit,Dairy,112,146,40,0.1835,apricot,parmesan_cheese,620,3167,1,34.7541505894014,0.029,-4.555,False
+ing_289,ing_80,Soybean,Romano Cheese,Legume,Dairy,130,103,36,0.1827,soybean,romano_cheese,1034,275,1,5.032921519345818,0.199,-1.883,False
+ing_233,ing_284,Raspberry,Beans,Berry,Legume,92,84,27,0.1812,raspberry,bean,784,1903,1,26.407164855393113,0.038,-4.165,False
+ing_339,ing_350,Pepper,Peppermint,Spice,Herb,128,134,40,0.1802,pepper,peppermint,9060,142,1,22.771071542355482,0.044,-3.956,False
+ing_201,ing_65,Peach,Cheddar Cheese,Fruit,Dairy,104,127,35,0.1786,peach,cheddar_cheese,528,3029,1,28.307409111826967,0.035,-4.263,False
+ing_191,ing_78,Melon,Parmesan Cheese,Fruit,Dairy,112,146,39,0.1781,melon,parmesan_cheese,157,3167,1,8.800647810541966,0.114,-2.632,False
+ing_172,ing_79,Coconut,Provolone Cheese,Fruit,Dairy,66,106,26,0.1781,coconut,provolone_cheese,1710,167,1,5.054515204078021,0.198,-1.889,False
+ing_164,ing_288,Apricot,Peas,Fruit,Legume,112,74,28,0.1772,apricot,pea,620,1099,1,12.060249920351163,0.083,-3.066,False
+ing_164,ing_75,Apricot,Mozzarella Cheese,Fruit,Dairy,112,102,32,0.1758,apricot,mozzarella_cheese,620,1290,1,14.156253318701546,0.071,-3.288,False
+ing_190,ing_71,Mango,Feta Cheese,Fruit,Dairy,143,98,36,0.1756,mango,feta_cheese,388,621,1,4.264717335126907,0.234,-1.667,False
+ing_224,ing_367,Cherry,Beetroot,Berry,Vegetable Root,21,26,7,0.175,cherry,beet,1084,232,1,4.451272611419873,0.225,-1.723,False
+ing_310,ing_362,Tea,Capsicum,Plant,Vegetable Fruit,296,123,62,0.1737,tea,bell_pepper,101,5847,1,10.45252929307232,0.096,-2.868,False
+ing_164,ing_71,Apricot,Feta Cheese,Fruit,Dairy,112,98,31,0.1732,apricot,feta_cheese,620,621,1,6.814754504584233,0.147,-2.286,False
+ing_364,ing_73,Tomato,Gruyere Cheese,Vegetable Fruit,Dairy,176,124,44,0.1719,tomato,gruyere_cheese,9909,44,1,7.717016531558639,0.13,-2.454,False
+ing_220,ing_307,Berry,Olive,Berry,Plant,29,60,13,0.1711,berry,olive,182,1797,1,5.788771283939255,0.173,-2.068,False
+ing_237,ing_254,Citrus Fruits,Coriander,Fruit Citrus,Herb,36,101,20,0.1709,citrus,coriander,163,1514,1,4.367977627526638,0.229,-1.698,False
+ing_220,ing_75,Berry,Mozzarella Cheese,Berry,Dairy,29,102,19,0.1696,berry,mozzarella_cheese,182,1290,1,4.155545329038196,0.241,-1.634,False
+ing_250,ing_350,Basil,Peppermint,Herb,Herb,116,134,36,0.1682,basil,peppermint,3779,142,1,9.497999929201034,0.105,-2.737,True
+ing_256,ing_340,Dill,Saffron,Herb,Spice,105,34,20,0.1681,dill,saffron,1108,236,1,4.628270027257602,0.216,-1.774,False
+ing_207,ing_346,Plum,Lettuce,Fruit,Vegetable,94,45,20,0.1681,plum,lettuce,277,1152,1,5.64805833834826,0.177,-2.035,False
+ing_145,ing_72,Shrimp,Goat Cheese,Seafood,Dairy,63,99,23,0.1655,shrimp,goat_cheese,1543,259,1,7.073471627314241,0.141,-2.336,False
+ing_182,ing_289,Grape,Soybean,Fruit,Legume,166,130,42,0.1654,grape,soybean,345,1034,1,6.314028815179299,0.158,-2.184,False
+ing_218,ing_223,Tamarind,Blueberry,Fruit,Berry,69,59,18,0.1636,tamarind,blueberry,1663,465,1,13.687121668023646,0.073,-3.242,False
+ing_143,ing_212,Scallop,Raisin,Seafood,Fruit,31,19,7,0.1628,scallop,raisin,268,1903,1,9.026939006690503,0.111,-2.667,False
+ing_201,ing_286,Peach,Kidney Beans,Fruit,Legume,104,82,26,0.1625,peach,kidney_bean,528,442,1,4.130694891854579,0.242,-1.626,False
+ing_201,ing_373,Peach,Potato,Fruit,Vegetable Tuber,104,159,36,0.1586,peach,potato,528,3545,1,33.12966830684272,0.03,-4.487,False
+ing_201,ing_75,Peach,Mozzarella Cheese,Fruit,Dairy,104,102,28,0.1573,peach,mozzarella_cheese,528,1290,1,12.055647987539382,0.083,-3.065,False
+ing_134,ing_94,Clam,Yogurt,Seafood,Dairy,52,22,10,0.1562,clam,yogurt,461,1044,1,8.518602428404545,0.117,-2.588,False
+ing_234,ing_284,Strawberry,Beans,Berry,Legume,162,84,33,0.1549,strawberry,bean,1078,1903,1,36.30985167616553,0.028,-4.617,False
+ing_194,ing_350,Orange,Peppermint,Fruit,Herb,150,134,38,0.1545,orange,peppermint,1709,142,1,4.295337888066834,0.233,-1.677,False
+ing_288,ing_72,Peas,Goat Cheese,Legume,Dairy,74,99,23,0.1533,pea,goat_cheese,1099,259,1,5.038072144146695,0.198,-1.884,False
+ing_276,ing_72,Meat,Goat Cheese,Meat,Dairy,38,99,18,0.1513,meat,goat_cheese,970,259,1,4.4467060780912595,0.225,-1.722,False
+ing_186,ing_297,Kiwifruit,Walnut,Fruit,Nut,52,40,12,0.15,kiwi,walnut,105,2741,1,5.094074126517753,0.196,-1.899,False
+ing_65,ing_72,Cheddar Cheese,Goat Cheese,Dairy,Dairy,127,99,96,0.7385,cheddar_cheese,goat_cheese,3029,259,2,13.885641969627244,0.144,-2.525,True
+ing_242,ing_337,Mandarin Orange,Oregano,Fruit Citrus,Spice,88,99,43,0.2986,mandarin,oregano,278,3179,2,15.642359021558285,0.128,-2.691,False
+ing_242,ing_264,Mandarin Orange,Rosemary,Fruit Citrus,Herb,88,113,44,0.2803,mandarin,rosemary,278,1890,2,9.299798222945945,0.215,-1.971,False
+ing_241,ing_335,Lime,Marjoram,Fruit Citrus,Spice,69,87,34,0.2787,lime,marjoram,1083,528,2,10.121137031399341,0.198,-2.087,False
+ing_242,ing_332,Mandarin Orange,Cumin,Fruit Citrus,Spice,88,56,29,0.2522,mandarin,cumin,278,3220,2,15.844100676130129,0.126,-2.709,False
+ing_167,ing_65,Banana,Cheddar Cheese,Fruit,Dairy,111,127,47,0.2461,banana,cheddar_cheese,984,3029,2,52.75471698113208,0.038,-4.413,False
+ing_172,ing_65,Coconut,Cheddar Cheese,Fruit,Dairy,66,127,38,0.2452,coconut,cheddar_cheese,1710,3029,2,91.67740450989416,0.022,-5.204,False
+ing_330,ing_444,Cinnamon,Summer savory,Spice,Herb,89,29,23,0.2421,cinnamon,savory,5603,127,2,12.594799815922688,0.159,-2.389,False
+ing_241,ing_265,Lime,Sage,Fruit Citrus,Herb,69,66,25,0.2273,lime,sage,1083,903,2,17.3094445821091,0.116,-2.833,False
+ing_206,ing_78,Pineapple,Parmesan Cheese,Fruit,Dairy,125,146,49,0.2207,pineapple,parmesan_cheese,1616,3167,2,90.58501185882686,0.022,-5.187,False
+ing_164,ing_307,Apricot,Olive,Fruit,Plant,112,60,31,0.2199,apricot,olive,620,1797,2,19.719990088144712,0.101,-3.016,False
+ing_234,ing_65,Strawberry,Cheddar Cheese,Berry,Dairy,162,127,52,0.2194,strawberry,cheddar_cheese,1078,3029,2,57.79429360331339,0.035,-4.543,False
+ing_206,ing_71,Pineapple,Feta Cheese,Fruit,Dairy,125,98,39,0.212,pineapple,feta_cheese,1616,621,2,17.7623278700131,0.113,-2.869,False
+ing_296,ing_51,Pecans,Barley,Nut,Cereal,53,46,17,0.2073,pecan,barley,2176,232,2,8.935395943219229,0.224,-1.916,False
+ing_172,ing_75,Coconut,Mozzarella Cheese,Fruit,Dairy,66,102,28,0.2,coconut,mozzarella_cheese,1710,1290,2,39.04385995964459,0.051,-3.983,False
+ing_283,ing_67,Cocoa,Cottage Cheese,Seed,Dairy,201,99,50,0.2,cocoa,cottage_cheese,4801,348,2,29.571807851605367,0.068,-3.588,False
+ing_283,ing_75,Cocoa,Mozzarella Cheese,Seed,Dairy,201,102,50,0.1976,cocoa,mozzarella_cheese,4801,1290,2,109.61963255336472,0.018,-5.461,False
+ing_250,ing_327,Basil,Cardamom,Herb,Spice,116,79,32,0.1963,basil,cardamom,3779,368,2,24.614535027788595,0.081,-3.329,False
+ing_289,ing_71,Soybean,Feta Cheese,Legume,Dairy,130,98,37,0.1937,soybean,feta_cheese,1034,621,2,11.365251867322737,0.176,-2.247,False
+ing_284,ing_292,Beans,Filbert,Legume,Nut,84,90,28,0.1918,bean,hazelnut,1903,288,2,9.700591171368899,0.206,-2.029,False
+ing_271,ing_292,Beef Processed,Filbert,Meat,Nut,196,90,45,0.1867,beef,hazelnut,4822,288,2,24.58026832808241,0.081,-3.327,False
+ing_271,ing_310,Beef Processed,Tea,Meat,Plant,196,296,77,0.1855,beef,tea,4822,101,2,8.620163545612234,0.232,-1.867,False
+ing_191,ing_364,Melon,Tomato,Fruit,Vegetable Fruit,112,176,44,0.1803,melon,tomato,157,9909,2,27.535718078516055,0.073,-3.487,False
+ing_53,ing_60,Malt,Butter,Cereal,Dairy,94,109,31,0.1802,malt,butter,37,20744,2,13.585047258310029,0.147,-2.494,False
+ing_333,ing_350,Ginger,Peppermint,Spice,Herb,156,134,44,0.1789,ginger,peppermint,3816,142,2,9.590994371482177,0.209,-2.013,False
+ing_207,ing_284,Plum,Beans,Fruit,Legume,94,84,27,0.1788,plum,bean,277,1903,2,9.330082480795781,0.214,-1.975,False
+ing_223,ing_288,Blueberry,Peas,Berry,Legume,59,74,20,0.177,blueberry,pea,465,1099,2,9.045187440263373,0.221,-1.933,False
+ing_135,ing_296,Crab,Pecans,Seafood,Nut,27,53,12,0.1765,crab,pecan,550,2176,2,21.183050727459378,0.094,-3.117,False
+ing_190,ing_246,Mango,Mushroom,Fruit,Fungus,143,132,41,0.1752,mango,mushroom,388,3317,2,22.779496619349356,0.088,-3.219,False
+ing_373,ing_79,Potato,Provolone Cheese,Vegetable Tuber,Dairy,159,106,38,0.1674,potato,provolone_cheese,3545,167,2,10.4785125137173,0.191,-2.135,False
+ing_297,ing_354,Walnut,Cauliflower,Nut,Cabbage,40,30,10,0.1667,walnut,cauliflower,2741,325,2,15.767372296364472,0.127,-2.702,False
+ing_223,ing_368,Blueberry,Carrot,Berry,Vegetable Root,59,96,22,0.1654,blueberry,carrot,465,3570,2,29.382456016142164,0.068,-3.579,False
+ing_234,ing_307,Strawberry,Olive,Berry,Plant,162,60,31,0.1623,strawberry,olive,1078,1797,2,34.28733760487097,0.058,-3.799,False
+ing_212,ing_286,Raisin,Kidney Beans,Fruit,Legume,19,82,14,0.1609,raisin,kidney_bean,1903,442,2,14.887712839392545,0.134,-2.622,False
+ing_172,ing_78,Coconut,Parmesan Cheese,Fruit,Dairy,66,146,29,0.1585,coconut,parmesan_cheese,1710,3167,2,95.85418952883288,0.021,-5.268,False
+ing_191,ing_62,Melon,Cheese,Fruit,Dairy,112,95,28,0.1564,melon,cheese,157,3282,2,9.120216644836985,0.219,-1.944,False
+ing_333,ing_444,Ginger,Summer savory,Spice,Herb,156,29,25,0.1562,ginger,savory,3816,127,2,8.577861163227016,0.233,-1.86,False
+ing_182,ing_373,Grape,Potato,Fruit,Vegetable Tuber,166,159,43,0.1525,grape,potato,345,3545,2,21.64722645049382,0.092,-3.147,False
+ing_143,ing_68,Scallop,Cream Cheese,Seafood,Dairy,31,98,17,0.1518,scallop,cream_cheese,268,2839,2,13.46688378349676,0.149,-2.482,False
+ing_145,ing_63,Shrimp,Blue Cheese,Seafood,Dairy,63,136,26,0.1503,shrimp,blue_cheese,1543,395,2,10.787726999185812,0.185,-2.175,False
+ing_242,ing_250,Mandarin Orange,Basil,Fruit Citrus,Herb,88,116,46,0.2911,mandarin,basil,278,3779,3,18.5946759177316,0.161,-2.448,False
+ing_162,ing_67,Apple,Cottage Cheese,Fruit,Dairy,205,99,59,0.2408,apple,cottage_cheese,2418,348,3,14.89369535204786,0.201,-2.137,False
+ing_190,ing_78,Mango,Parmesan Cheese,Fruit,Dairy,143,146,53,0.2246,mango,parmesan_cheese,388,3167,3,21.749371659173775,0.138,-2.668,False
+ing_287,ing_296,Peanut,Pecans,Nut,Nut,117,53,31,0.223,peanut,pecan,453,2176,3,17.44713087188927,0.172,-2.358,True
+ing_264,ing_327,Rosemary,Cardamom,Herb,Spice,113,79,35,0.2229,rosemary,cardamom,1890,368,3,12.31052426634571,0.244,-1.872,False
+ing_182,ing_78,Grape,Parmesan Cheese,Fruit,Dairy,166,146,54,0.2093,grape,parmesan_cheese,345,3167,3,19.339003150554003,0.155,-2.503,False
+ing_292,ing_373,Filbert,Potato,Nut,Vegetable Tuber,90,159,41,0.1971,hazelnut,potato,288,3545,3,18.070728167368756,0.166,-2.408,False
+ing_190,ing_296,Mango,Pecans,Fruit,Nut,143,53,28,0.1667,mango,pecan,388,2176,3,14.943679422280434,0.201,-2.142,False
+ing_296,ing_84,Pecans,Swiss Cheese,Nut,Dairy,53,119,24,0.1622,pecan,swiss_cheese,2176,522,3,20.104640872243266,0.149,-2.558,False
+ing_278,ing_283,Pork,Cocoa,Meat,Seed,144,201,48,0.1616,pork,cocoa,1964,4801,3,166.8937661510142,0.018,-5.58,False
+ing_164,ing_218,Apricot,Tamarind,Fruit,Fruit,112,69,25,0.1603,apricot,tamarind,620,1663,3,18.249495557364863,0.164,-2.421,True
+ing_242,ing_338,Mandarin Orange,Parsley,Fruit Citrus,Spice,88,72,35,0.28,mandarin,parsley,278,5562,4,27.36797762752664,0.146,-2.631,False
+ing_162,ing_75,Apple,Mozzarella Cheese,Fruit,Dairy,205,102,61,0.248,apple,mozzarella_cheese,2418,1290,4,55.20938794293603,0.072,-3.63,False
+ing_167,ing_78,Banana,Parmesan Cheese,Fruit,Dairy,111,146,49,0.2356,banana,parmesan_cheese,984,3167,4,55.158200290275765,0.073,-3.629,False
+ing_287,ing_373,Peanut,Potato,Nut,Vegetable Tuber,117,159,52,0.2321,peanut,potato,453,3545,4,28.423749513257107,0.141,-2.684,False
+ing_283,ing_78,Cocoa,Parmesan Cheese,Seed,Dairy,201,146,62,0.2175,cocoa,parmesan_cheese,4801,3167,4,269.12044674147756,0.015,-5.905,False
+ing_167,ing_75,Banana,Mozzarella Cheese,Fruit,Dairy,111,102,38,0.2171,banana,mozzarella_cheese,984,1290,4,22.46734397677794,0.178,-2.352,False
+ing_196,ing_60,Papaya,Butter,Fruit,Dairy,146,109,44,0.2085,papaya,butter,46,20744,4,16.88951821303409,0.237,-1.95,False
+ing_190,ing_65,Mango,Cheddar Cheese,Fruit,Dairy,143,127,46,0.2054,mango,cheddar_cheese,388,3029,4,20.80165669581224,0.192,-2.243,False
+ing_182,ing_65,Grape,Cheddar Cheese,Fruit,Dairy,166,127,48,0.1959,grape,cheddar_cheese,345,3029,4,18.496318453750575,0.216,-2.078,False
+ing_284,ing_54,Beans,Oats,Legume,Cereal,84,75,26,0.1955,bean,oat,1903,1267,4,42.67586463237637,0.094,-3.262,False
+ing_289,ing_68,Soybean,Cream Cheese,Legume,Dairy,130,98,36,0.1875,soybean,cream_cheese,1034,2839,4,51.95805161244646,0.077,-3.543,False
+ing_164,ing_65,Apricot,Cheddar Cheese,Fruit,Dairy,112,127,37,0.1832,apricot,cheddar_cheese,620,3029,4,33.239760699493786,0.12,-2.906,False
+ing_276,ing_54,Meat,Oats,Meat,Cereal,38,75,17,0.1771,meat,oat,970,1267,4,21.752805409041027,0.184,-2.306,False
+ing_278,ing_84,Pork,Swiss Cheese,Meat,Dairy,144,119,38,0.1689,pork,swiss_cheese,1964,522,4,18.145916669616625,0.22,-2.051,False
+ing_246,ing_283,Mushroom,Cocoa,Fungus,Seed,132,201,48,0.1684,mushroom,cocoa,3317,4801,4,281.86691564303163,0.014,-5.972,False
+ing_223,ing_362,Blueberry,Capsicum,Berry,Vegetable Fruit,59,123,26,0.1667,blueberry,bell_pepper,465,5847,4,48.123030903748806,0.083,-3.434,False
+ing_234,ing_289,Strawberry,Soybean,Berry,Legume,162,130,40,0.1587,strawberry,soybean,1078,1034,4,19.729052355835606,0.203,-2.168,False
+ing_233,ing_65,Raspberry,Cheddar Cheese,Berry,Dairy,92,127,29,0.1526,raspberry,cheddar_cheese,784,3029,4,42.032213529682465,0.095,-3.241,False
+ing_164,ing_246,Apricot,Mushroom,Fruit,Fungus,112,132,32,0.1509,apricot,mushroom,620,3317,4,36.400226556692274,0.11,-3.036,False
+ing_151,ing_84,Fish,Swiss Cheese,Fish,Dairy,42,119,21,0.15,fish,swiss_cheese,1879,522,4,17.360579135544622,0.23,-1.989,False
+ing_268,ing_330,Tarragon,Cinnamon,Herb,Spice,51,89,28,0.25,tarragon,cinnamon,476,5603,5,47.20570639668661,0.106,-3.117,False
+ing_241,ing_264,Lime,Rosemary,Fruit Citrus,Herb,69,113,36,0.2466,lime,rosemary,1083,1890,5,36.22907005557719,0.138,-2.739,False
+ing_55,ing_63,Rice,Blue Cheese,Cereal,Dairy,104,136,45,0.2308,rice,blue_cheese,3395,395,5,23.735795957379022,0.211,-2.14,False
+ing_55,ing_67,Rice,Cottage Cheese,Cereal,Dairy,104,99,38,0.2303,rice,cottage_cheese,3395,348,5,20.911536691564304,0.239,-1.961,False
+ing_167,ing_307,Banana,Olive,Fruit,Plant,111,60,31,0.2214,banana,olive,984,1797,5,31.297532656023222,0.16,-2.531,False
+ing_242,ing_330,Mandarin Orange,Cinnamon,Fruit Citrus,Spice,88,89,32,0.2207,mandarin,cinnamon,278,5603,5,27.569719282098482,0.181,-2.352,False
+ing_167,ing_284,Banana,Beans,Fruit,Legume,111,84,35,0.2188,banana,bean,984,1903,5,33.14368650217707,0.151,-2.613,False
+ing_182,ing_283,Grape,Cocoa,Fruit,Seed,166,201,64,0.2112,grape,cocoa,345,4801,5,29.316878473574285,0.171,-2.439,False
+ing_206,ing_307,Pineapple,Olive,Fruit,Plant,125,60,29,0.1859,pineapple,olive,1616,1797,5,51.39919997168041,0.097,-3.238,False
+ing_182,ing_246,Grape,Mushroom,Fruit,Fungus,166,132,46,0.1825,grape,mushroom,345,3317,5,20.25496477751425,0.247,-1.916,False
+ing_167,ing_246,Banana,Mushroom,Fruit,Fungus,111,132,37,0.1796,banana,mushroom,984,3317,5,57.77068214804064,0.087,-3.405,False
+ing_373,ing_54,Potato,Oats,Vegetable Tuber,Cereal,159,75,35,0.1759,potato,oat,3545,1267,5,79.49865481963964,0.063,-3.862,False
+ing_151,ing_296,Fish,Pecans,Fish,Nut,42,53,14,0.1728,fish,pecan,1879,2176,5,72.3690042125385,0.069,-3.728,False
+ing_272,ing_292,Chicken,Filbert,Meat,Nut,117,90,30,0.1695,chicken,hazelnut,5294,288,5,26.98630040001416,0.185,-2.321,False
+ing_218,ing_229,Tamarind,Cranberry,Fruit,Berry,69,87,21,0.1556,tamarind,cranberry,1663,916,5,26.962157952493893,0.185,-2.32,False
+ing_234,ing_246,Strawberry,Mushroom,Berry,Fungus,162,132,39,0.1529,strawberry,mushroom,1078,3317,5,63.28942617437785,0.079,-3.536,False
+ing_289,ing_296,Soybean,Pecans,Legume,Nut,130,53,41,0.2887,soybean,pecan,1034,2176,6,39.82413536762363,0.151,-2.633,False
+ing_181,ing_364,Fig,Tomato,Fruit,Vegetable Fruit,73,176,40,0.1914,fig,tomato,139,9909,6,24.378756770151156,0.246,-1.936,False
+ing_288,ing_297,Peas,Walnut,Legume,Nut,74,40,18,0.1875,pea,walnut,1099,2741,6,53.31797585755248,0.113,-3.05,False
+ing_288,ing_296,Peas,Pecans,Legume,Nut,74,53,18,0.1651,pea,pecan,1099,2176,6,42.327586817232465,0.142,-2.72,False
+ing_182,ing_56,Grape,Corn,Fruit,Maize,166,105,37,0.1581,grape,corn,345,4777,6,29.170324613260647,0.206,-2.191,False
+ing_333,ing_335,Ginger,Marjoram,Spice,Spice,156,87,54,0.2857,ginger,marjoram,3816,528,7,35.66228893058161,0.196,-2.27,True
+ing_284,ing_296,Beans,Pecans,Legume,Nut,84,53,26,0.2342,bean,pecan,1903,2176,7,73.29335551700945,0.096,-3.299,False
+ing_296,ing_373,Pecans,Potato,Nut,Vegetable Tuber,53,159,38,0.2184,pecan,potato,2176,3545,7,136.53439059789727,0.051,-4.192,False
+ing_283,ing_65,Cocoa,Cheddar Cheese,Seed,Dairy,201,127,58,0.2148,cocoa,cheddar_cheese,4801,3029,7,257.39369535204787,0.027,-5.104,False
+ing_172,ing_62,Coconut,Cheese,Fruit,Dairy,66,95,26,0.1926,coconut,cheese,1710,3282,7,99.33484371128182,0.07,-3.735,False
+ing_194,ing_256,Orange,Dill,Fruit,Herb,150,105,40,0.186,orange,dill,1709,1108,7,33.51573507026797,0.209,-2.181,False
+ing_371,ing_56,Asparagus,Corn,Vegetable Stem,Maize,73,105,28,0.1867,asparagus,corn,438,4777,8,37.03362950900917,0.216,-2.143,False
+ing_162,ing_78,Apple,Parmesan Cheese,Fruit,Dairy,205,146,76,0.2764,apple,parmesan_cheese,2418,3167,9,135.54118729866545,0.066,-3.84,False
+ing_206,ing_75,Pineapple,Mozzarella Cheese,Fruit,Dairy,125,102,39,0.2074,pineapple,mozzarella_cheese,1616,1290,9,36.89758929519629,0.244,-1.977,False
+ing_289,ing_62,Soybean,Cheese,Legume,Dairy,130,95,36,0.1905,soybean,cheese,1034,3282,9,60.06563064179263,0.15,-2.672,False
+ing_162,ing_288,Apple,Peas,Fruit,Legume,205,74,37,0.1529,apple,pea,2418,1099,9,47.034974689369534,0.191,-2.323,False
+ing_229,ing_246,Cranberry,Mushroom,Berry,Fungus,87,132,29,0.1526,cranberry,mushroom,916,3317,9,53.77839923537116,0.167,-2.514,False
+ing_256,ing_336,Dill,Nutmeg,Herb,Spice,105,75,41,0.295,dill,nutmeg,1108,2512,10,49.26361995114871,0.203,-2.245,False
+ing_246,ing_54,Mushroom,Oats,Fungus,Cereal,132,75,32,0.1829,mushroom,oat,3317,1267,10,74.38562426988565,0.134,-2.834,False
+ing_229,ing_78,Cranberry,Parmesan Cheese,Berry,Dairy,87,146,31,0.1535,cranberry,parmesan_cheese,916,3167,10,51.34645474176077,0.195,-2.304,False
+ing_206,ing_284,Pineapple,Beans,Fruit,Legume,125,84,32,0.1808,pineapple,bean,1616,1903,11,54.43109490601437,0.202,-2.256,False
+ing_330,ing_335,Cinnamon,Marjoram,Spice,Spice,89,87,38,0.2754,cinnamon,marjoram,5603,528,12,52.36263230556834,0.229,-2.08,True
+ing_167,ing_62,Banana,Cheese,Fruit,Dairy,111,95,38,0.2262,banana,cheese,984,3282,12,57.1611030478955,0.21,-2.206,False
+ing_212,ing_284,Raisin,Beans,Fruit,Legume,19,84,14,0.1573,raisin,bean,1903,1903,12,64.09800346914935,0.187,-2.37,False
+ing_289,ing_65,Soybean,Cheddar Cheese,Legume,Dairy,130,127,46,0.218,soybean,cheddar_cheese,1034,3029,13,55.435342843994476,0.235,-2.051,False
+ing_286,ing_88,Kidney Beans,Milk,Legume,Dairy,82,90,28,0.1944,kidney_bean,milk,442,12895,13,100.88127013345606,0.129,-2.909,False
+ing_234,ing_364,Strawberry,Tomato,Berry,Vegetable Fruit,162,176,54,0.1901,strawberry,tomato,1078,9909,13,189.06690502318665,0.069,-3.812,False
+ing_229,ing_55,Cranberry,Rice,Berry,Cereal,87,104,30,0.1863,cranberry,rice,916,3395,13,55.04301037204857,0.236,-2.041,False
+ing_246,ing_296,Mushroom,Pecans,Fungus,Nut,132,53,27,0.1709,mushroom,pecan,3317,2176,13,127.7530532054232,0.102,-3.248,False
+ing_191,ing_60,Melon,Butter,Fruit,Dairy,112,109,29,0.151,melon,butter,157,20744,13,57.644659987964175,0.226,-2.107,False
+ing_182,ing_364,Grape,Tomato,Fruit,Vegetable Fruit,166,176,57,0.2,grape,tomato,345,9909,15,60.50842507699387,0.248,-1.977,False
+ing_162,ing_284,Apple,Beans,Fruit,Legume,205,84,43,0.1748,apple,bean,2418,1903,15,81.44454670961804,0.184,-2.402,False
+ing_296,ing_364,Pecans,Tomato,Nut,Vegetable Fruit,53,176,32,0.1624,pecan,tomato,2176,9909,15,381.64154483344544,0.039,-4.624,False
+ing_283,ing_373,Cocoa,Potato,Seed,Vegetable Tuber,201,159,64,0.2162,cocoa,potato,4801,3545,16,301.24154837339375,0.053,-4.193,False
+ing_296,ing_307,Pecans,Olive,Nut,Plant,53,60,17,0.1771,pecan,olive,2176,1797,16,69.21080392226274,0.231,-2.079,False
+ing_264,ing_333,Rosemary,Ginger,Herb,Spice,113,156,65,0.3186,rosemary,ginger,1890,3816,17,127.6547842401501,0.133,-2.872,False
+ing_233,ing_364,Raspberry,Tomato,Berry,Vegetable Fruit,92,176,38,0.1652,raspberry,tomato,784,9909,17,137.50320365322665,0.124,-2.979,False
+ing_256,ing_330,Dill,Cinnamon,Herb,Spice,105,89,36,0.2278,dill,cinnamon,1108,5603,18,109.88219052001841,0.164,-2.577,False
+ing_283,ing_289,Cocoa,Soybean,Seed,Legume,201,130,63,0.2351,cocoa,soybean,4801,1034,19,87.86565896137917,0.216,-2.18,False
+ing_162,ing_307,Apple,Olive,Fruit,Plant,205,60,38,0.1674,apple,olive,2418,1797,19,76.90796134376438,0.247,-1.989,False
+ing_271,ing_283,Beef Processed,Cocoa,Meat,Seed,196,201,55,0.1608,beef,cocoa,4822,4801,19,409.7564869552904,0.046,-4.395,False
+ing_286,ing_60,Kidney Beans,Butter,Legume,Dairy,82,109,34,0.2166,kidney_bean,butter,442,20744,20,162.28624022089278,0.123,-2.989,False
+ing_367,ing_452,Beetroot,Wheat,Vegetable Root,Cereal,26,17,10,0.303,beet,wheat,232,20782,21,85.33795886580056,0.246,-1.997,False
+ing_265,ing_330,Sage,Cinnamon,Herb,Spice,66,89,34,0.281,sage,cinnamon,903,5603,22,89.55200184077313,0.246,-2.001,False
+ing_284,ing_68,Beans,Cream Cheese,Legume,Dairy,84,98,31,0.2053,bean,cream_cheese,1903,2839,23,95.62492477609827,0.241,-2.032,False
+ing_283,ing_284,Cocoa,Beans,Seed,Legume,201,84,47,0.1975,cocoa,bean,4801,1903,23,161.71020213104887,0.142,-2.787,False
+ing_172,ing_246,Coconut,Mushroom,Fruit,Fungus,66,132,31,0.1856,coconut,mushroom,1710,3317,23,100.39417324507062,0.229,-2.102,False
+ing_55,ing_68,Rice,Cream Cheese,Cereal,Dairy,104,98,38,0.2317,rice,cream_cheese,3395,2839,24,170.59727777974442,0.141,-2.804,False
+ing_164,ing_364,Apricot,Tomato,Fruit,Vegetable Fruit,112,176,49,0.205,apricot,tomato,620,9909,24,108.73977839923538,0.221,-2.157,False
+ing_289,ing_88,Soybean,Milk,Legume,Dairy,130,90,37,0.2022,soybean,milk,1034,12895,24,235.9982654253248,0.102,-3.271,False
+ing_264,ing_330,Rosemary,Cinnamon,Herb,Spice,113,89,45,0.2866,rosemary,cinnamon,1890,5603,26,187.43442245743213,0.139,-2.826,False
+ing_167,ing_364,Banana,Tomato,Fruit,Vegetable Fruit,111,176,38,0.1526,banana,tomato,984,9909,29,172.58055152394775,0.168,-2.553,False
+ing_162,ing_246,Apple,Mushroom,Fruit,Fungus,205,132,53,0.1866,apple,mushroom,2418,3317,30,141.96088357109986,0.211,-2.224,False
+ing_296,ing_55,Pecans,Rice,Nut,Cereal,53,104,31,0.246,pecan,rice,2176,3395,31,130.7571949449538,0.237,-2.059,False
+ing_336,ing_337,Nutmeg,Oregano,Spice,Spice,75,99,40,0.2985,nutmeg,oregano,2512,3179,32,141.3439059789727,0.226,-2.126,True
+ing_229,ing_364,Cranberry,Tomato,Berry,Vegetable Fruit,87,176,40,0.1794,cranberry,tomato,916,9909,32,160.65425324790257,0.199,-2.31,False
+ing_333,ing_337,Ginger,Oregano,Spice,Spice,156,99,60,0.3077,ginger,oregano,3816,3179,38,214.71669793621012,0.177,-2.483,True
+ing_250,ing_330,Basil,Cinnamon,Herb,Spice,116,89,46,0.2893,basil,cinnamon,3779,5603,42,374.76967326277037,0.112,-3.142,False
+ing_283,ing_364,Cocoa,Tomato,Seed,Vegetable Fruit,201,176,56,0.1745,cocoa,tomato,4801,9909,53,842.0317356366597,0.063,-3.977,False
+ing_165,ing_452,Avocado,Wheat,Fruit,Cereal,39,17,11,0.2444,avocado,wheat,649,20782,57,238.7255832064852,0.239,-2.057,False
+ing_289,ing_60,Soybean,Butter,Legume,Dairy,130,109,41,0.2071,soybean,butter,1034,20744,58,379.64699635385324,0.153,-2.7,False
+ing_269,ing_330,Thyme,Cinnamon,Herb,Spice,81,89,33,0.2409,thyme,cinnamon,3041,5603,63,301.58099401748734,0.209,-2.25,False
+ing_330,ing_337,Cinnamon,Oregano,Spice,Spice,89,99,41,0.2789,cinnamon,oregano,5603,3179,78,315.2666820064427,0.247,-2.008,True
+ing_151,ing_88,Fish,Milk,Fish,Dairy,42,90,20,0.1786,fish,milk,1879,12895,79,428.8595171510496,0.184,-2.433,False
+ing_162,ing_364,Apple,Tomato,Fruit,Vegetable Fruit,205,176,63,0.1981,apple,tomato,2418,9909,94,424.08513575701795,0.222,-2.168,False

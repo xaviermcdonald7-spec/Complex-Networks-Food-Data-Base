@@ -1,0 +1,527 @@
+node_id,label,category,n_informative_compounds
+ing_8,Arrack,Beverage Alcoholic,4
+ing_87,Ghee,Dairy,0
+ing_90,Goat Milk,Dairy,0
+ing_92,Sheep Milk,Dairy,0
+ing_95,Achilleas,Essential Oil,0
+ing_100,Cascarilla,Essential Oil,0
+ing_101,Cedar,Essential Oil,0
+ing_106,Fir,Essential Oil,0
+ing_109,Grass,Essential Oil,0
+ing_120,Myrrh,Essential Oil,0
+ing_127,Sandalwood,Essential Oil,0
+ing_132,Yarrow,Essential Oil,0
+ing_139,Lobster,Seafood,1
+ing_142,Prawn,Seafood,0
+ing_144,Shellfish,Seafood,0
+ing_150,Codfish,Fish,2
+ing_163,Apple Sauce,Fruit,0
+ing_168,Beli,Fruit,0
+ing_169,Byrsonima crassifolia,Fruit,0
+ing_189,Malay Apple,Fruit,3
+ing_273,Frankfurter Sausage,Dish,0
+ing_290,Soybean Oil,Legume,0
+ing_298,Muskmallow,Seed,0
+ing_301,Alpinia,Plant,0
+ing_302,Ceriman,Plant,0
+ing_309,Sassafras,Plant,4
+ing_316,Macaroni,Plant Derivative,0
+ing_317,Mustard Oil,Plant Derivative,0
+ing_321,Storax,Plant Derivative,0
+ing_365,Chayote,Gourd,1
+ing_377,Ashgourd,Gourd,1
+ing_389,Jalapeno,Spice,0
+ing_408,Silver linden,Herb,2
+ing_409,redskin onion,Vegetable,3
+ing_410,Lemon verbena,Herb,0
+ing_413,Borage,Herb,2
+ing_422,Black crowberry,Berry,1
+ing_424,Tartary buckwheat,Cereal,0
+ing_425,Black huckleberry,Berry,1
+ing_427,Swamp cabbage,Cabbage,0
+ing_428,Grass pea,Legume,0
+ing_432,Lupine,Plant,0
+ing_434,Mulberry,Berry,1
+ing_435,Black mulberry,Berry,1
+ing_436,Evening primrose,Herb,1
+ing_437,Millet,Legume,0
+ing_438,Scarlet bean,Legume,1
+ing_440,Purslane,Plant,2
+ing_442,Black raspberry,Berry,3
+ing_443,Sorrel,Herb,2
+ing_446,Cherry tomato,Berry,2
+ing_447,Rowanberry,Berry,2
+ing_448,Sorghum,Cereal,0
+ing_451,Small leaf linden,Plant,1
+ing_453,Sparkleberry,Berry,0
+ing_454,Common verbena,Herb,1
+ing_455,Adzuki bean,Legume,2
+ing_456,Gram bean,Legume,2
+ing_458,Climbing bean,Legume,0
+ing_459,Muscadine grape,Fruit,0
+ing_460,Bayberry,Berry,0
+ing_461,Elliott's blueberry,Berry,0
+ing_462,Canada blueberry,Berry,0
+ing_463,Buffalo currant,Fruit,0
+ing_464,Deerberry,Berry,0
+ing_465,Ginseng,Vegetable Root,0
+ing_466,Longan,Plant,0
+ing_467,Pepper C. baccatum,Vegetable,0
+ing_468,Pepper C. chinense,Vegetable,0
+ing_469,Rambutan,Fruit,0
+ing_470,Red rice,Cereal,0
+ing_471,Annual wild rice,Cereal,0
+ing_472,Welsh onion,Vegetable,1
+ing_473,Hard wheat,Cereal,1
+ing_474,Triticale,Cereal,0
+ing_475,Komatsuna,Cabbage,0
+ing_476,Pak choy,Cabbage,1
+ing_477,Jostaberry,Berry,0
+ing_478,Kai lan,Cabbage,1
+ing_480,Pineappple sage,Herb,0
+ing_481,Skunk currant,Fruit,0
+ing_482,Breakfast cereal,Cereal,0
+ing_484,Pasta,Bakery,0
+ing_485,Biscuit,Bakery,0
+ing_486,Sourdough,Cereal,0
+ing_487,Spirit,Beverage Alcoholic,3
+ing_488,Beverage alcolohic other,Beverage Alcoholic,0
+ing_489,Abalone,Fungus,0
+ing_490,Abiyuch,Plant,0
+ing_491,Acerola,Berry,0
+ing_492,Acorn,Nut,0
+ing_493,Winter squash,Fruit,0
+ing_494,Agar,Additive,0
+ing_495,Red king crab,Seafood,0
+ing_496,Alfalfa,Herb,2
+ing_497,Amaranth,Herb,0
+ing_498,Arrowhead,Vegetable Tuber,0
+ing_499,Arrowroot,Vegetable Tuber,2
+ing_500,Atlantic herring,Fish,0
+ing_501,Atlantic mackerel,Fish,0
+ing_502,Painted comber,Fish,0
+ing_503,Atlantic pollock,Fish,0
+ing_504,Atlantic wolffish,Fish,0
+ing_505,Bamboo shoots,Plant,0
+ing_506,Striped bass,Fish,0
+ing_507,Beaver,Meat,0
+ing_508,Beech nut,Nut,0
+ing_509,Beluga whale,Fish,0
+ing_510,Bison,Meat,0
+ing_511,Black bear,Meat,0
+ing_512,Alaska blackfish,Fish,0
+ing_513,Northern bluefin tuna,Fish,0
+ing_514,Bluefish,Fish,0
+ing_515,Wild boar,Meat,0
+ing_516,Bowhead whale,Fish,0
+ing_517,Breadfruit,Fruit,1
+ing_518,Breadnut tree seed,Plant Derivative,0
+ing_519,Rapini,Cabbage,0
+ing_520,Brown bear,Meat,0
+ing_521,Buffalo,Meat,0
+ing_522,Burbot,Fish,0
+ing_523,Giant butterbur,Plant,2
+ing_524,American butterfish,Fish,0
+ing_525,Butternut,Nut,0
+ing_526,Butternut squash,Fruit,0
+ing_527,Cardoon,Plant,1
+ing_528,Caribou,Meat,0
+ing_529,Natal plum,Fruit,0
+ing_531,Common carp,Fish,0
+ing_532,Channel catfish,Fish,0
+ing_533,Chia,Herb,0
+ing_534,Chinese chestnut,Nut,0
+ing_535,Garland chrysanthemum,Flower,0
+ing_536,Cisco,Fish,0
+ing_537,Nuttall cockle,Fish,0
+ing_538,Common octopus,Seafood,0
+ing_539,Corn salad,Vegetable,0
+ing_541,Catjang pea,Legume,0
+ing_542,Squashberry,Berry,0
+ing_543,Atlantic croaker,Fish,0
+ing_544,Cusk,Fish,0
+ing_545,Cuttlefish,Fish,0
+ing_546,Mule deer,Meat,0
+ing_547,Devilfish,Fish,0
+ing_548,Dock,Herb,0
+ing_549,Dolphin fish,Fish,0
+ing_550,Freshwater drum,Fish,0
+ing_551,Mallard duck,Meat,0
+ing_552,Freshwater eel,Fish,0
+ing_553,Elk,Meat,0
+ing_554,Emu,Meat,0
+ing_555,Oregon yampah,Plant,0
+ing_556,European anchovy,Fish,0
+ing_557,European chestnut,Nut,1
+ing_558,Turbot,Fish,0
+ing_559,Fireweed,Herb,0
+ing_560,Florida pompano,Fish,0
+ing_562,Greylag goose,Meat,0
+ing_563,Greenland halibut,Fish,0
+ing_564,Groundcherry,Berry,0
+ing_565,Grouper,Fish,0
+ing_566,Haddock,Fish,0
+ing_567,Hippoglossus,Fish,0
+ing_568,Horse,Meat,0
+ing_569,Hyacinth bean,Legume,0
+ing_570,Irish moss,Seafood,0
+ing_571,Pacific jack mackerel,Fish,0
+ing_572,Japanese chestnut,Nut,0
+ing_573,Jerusalem artichoke,Vegetable Tuber,0
+ing_574,Jujube,Fruit,0
+ing_575,Jute,Plant Derivative,0
+ing_576,Kale,Cabbage,0
+ing_577,King mackerel,Fish,0
+ing_578,Lambsquarters,Plant,2
+ing_579,Leather chiton,Seafood,0
+ing_580,Common ling,Fish,0
+ing_581,Lingcod,Fish,0
+ing_582,White lupine,Plant,1
+ing_583,Malabar spinach,Vegetable,1
+ing_584,Mammee apple,Fruit,0
+ing_585,Purple mangosteen,Fruit,2
+ing_586,Alpine sweetvetch,Plant,0
+ing_587,Milkfish,Fish,0
+ing_588,Monkfish,Fish,0
+ing_589,Moose,Meat,0
+ing_590,Moth bean,Legume,0
+ing_591,Mountain yam,Vegetable Tuber,0
+ing_592,Striped mullet,Fish,0
+ing_593,Muskrat,Meat,0
+ing_594,New Zealand spinach,Vegetable,0
+ing_595,Nopal,Plant,0
+ing_596,Ocean pout,Fish,0
+ing_597,North Pacific giant octopus,Seafood,0
+ing_598,Ohelo berry,Berry,0
+ing_600,Opossum,Meat,0
+ing_601,Ostrich,Meat,0
+ing_602,Spotted seal,Seafood,0
+ing_603,Pacific herring,Fish,0
+ing_604,Pacific rockfish,Fish,0
+ing_607,Pheasant,Meat,0
+ing_608,Northern pike,Fish,0
+ing_609,Pili nut,Nut,0
+ing_610,Colorado pinyon,Plant,0
+ing_611,Pitanga,Berry,2
+ing_613,American pokeweed,Herb,2
+ing_614,Polar bear,Meat,0
+ing_615,Prairie turnip,Cabbage,0
+ing_616,Quinoa,Cereal,0
+ing_617,European rabbit,Meat,0
+ing_618,Raccoon,Meat,0
+ing_619,Rainbow smelt,Fish,0
+ing_620,Rainbow trout,Fish,0
+ing_621,Malabar plum,Fruit,0
+ing_622,Rose hip,Fruit,2
+ing_624,Orange roughy,Fish,0
+ing_625,Sablefish,Fish,0
+ing_626,Pink salmon,Fish,0
+ing_627,Chum salmon,Fish,0
+ing_628,Coho salmon,Fish,0
+ing_629,Sockeye salmon,Fish,0
+ing_630,Chinook salmon,Fish,0
+ing_631,Atlantic salmon,Fish,0
+ing_632,Salmonberry,Berry,1
+ing_633,Common salsify,Plant,0
+ing_634,Spanish mackerel,Fish,0
+ing_635,Pacific sardine,Fish,0
+ing_636,Scup,Fish,0
+ing_637,Sea cucumber,Seafood,0
+ing_638,Steller sea lion,Seafood,0
+ing_639,Bearded seal,Seafood,0
+ing_640,Ringed seal,Seafood,0
+ing_641,Sea trout,Fish,0
+ing_642,Sesbania flower,Flower,0
+ing_643,American shad,Fish,0
+ing_644,Shark,Fish,0
+ing_645,Sheefish,Fish,0
+ing_646,Sheepshead,Fish,0
+ing_647,Hedge mustard,Cabbage,0
+ing_648,Snapper,Fish,0
+ing_649,Spelt,Cereal,0
+ing_650,Spirulina,Additive,0
+ing_651,Squab,Meat,0
+ing_652,Squirrel,Meat,0
+ing_653,Greater sturgeon,Fish,0
+ing_654,White sucker,Fish,0
+ing_655,Pumpkinseed sunfish,Fish,0
+ing_656,Swordfish,Fish,0
+ing_657,Taro,Vegetable Tuber,0
+ing_658,Teff,Herb,0
+ing_659,Tilefish,Fish,0
+ing_660,Mexican groundcherry,Berry,0
+ing_661,Towel gourd,Gourd,1
+ing_662,Salmonidae,Fish,0
+ing_663,Walleye,Fish,0
+ing_664,Alaska pollock,Fish,0
+ing_665,Whelk,Seafood,0
+ing_667,Broad whitefish,Fish,0
+ing_668,Whitefish,Fish,0
+ing_669,Whiting,Fish,0
+ing_670,Wild rice,Cereal,0
+ing_671,Tea leaf willow,Herb,0
+ing_672,Winged bean,Legume,0
+ing_673,Yam,Vegetable Tuber,0
+ing_674,Jicama,Vegetable Tuber,0
+ing_675,Yautia,Plant,0
+ing_676,Yellowfin tuna,Fish,0
+ing_677,Yellowtail amberjack,Fish,0
+ing_678,Pollock,Fish,0
+ing_679,Albacore tuna,Fish,0
+ing_680,Atlantic halibut,Fish,0
+ing_682,Smelt,Fish,0
+ing_683,Clupeinae,Fish,0
+ing_684,Spiny lobster,Seafood,0
+ing_685,Black-eyed pea,Legume,1
+ing_686,Deer,Meat,0
+ing_687,Percoidei,Fish,0
+ing_688,Perciformes,Fish,0
+ing_690,Rabbit,Meat,0
+ing_691,Beefalo,Meat,0
+ing_693,Bivalvia,Seafood,0
+ing_694,Flatfish,Fish,0
+ing_695,Walrus,Seafood,0
+ing_696,Alaska wild rhubarb,Plant,0
+ing_697,Oriental wheat,Cereal,0
+ing_698,Yardlong bean,Legume,0
+ing_699,Great horned owl,Meat,0
+ing_700,Quail,Meat,0
+ing_701,Boysenberry,Berry,0
+ing_702,Rowal,Plant,0
+ing_703,Jew's ear,Fungus,0
+ing_705,Purple laver,Seafood,0
+ing_706,Wakame,Seafood,1
+ing_707,Enokitake,Fungus,0
+ing_708,Epazote,Herb,0
+ing_709,Oyster mushroom,Fungus,0
+ing_710,Cloud ear fungus,Fungus,0
+ing_711,Maitake,Fungus,0
+ing_712,Ostrich fern,Plant,0
+ing_713,Spot croaker,Fish,0
+ing_714,Sourdock,Herb,0
+ing_715,Tinda,Gourd,0
+ing_716,Atlantic menhaden,Fish,0
+ing_717,Agave,Plant,0
+ing_718,Narrowleaf cattail,Herb,0
+ing_719,Jellyfish,Seafood,0
+ing_720,Anchovy,Fish,0
+ing_721,Blue whiting,Fish,0
+ing_722,Carp bream,Fish,0
+ing_723,Chanterelle,Fungus,0
+ing_724,Sturgeon,Fish,0
+ing_725,Charr,Fish,0
+ing_726,Common dab,Fish,0
+ing_727,Spiny dogfish,Fish,0
+ing_728,Anatidae,Meat,0
+ing_729,Anguilliformes,Fish,0
+ing_730,True frog,Meat,0
+ing_731,Garfish,Fish,0
+ing_732,Gadiformes,Fish,0
+ing_733,Mountain hare,Meat,0
+ing_734,Lake trout,Fish,0
+ing_735,Lemon sole,Fish,0
+ing_736,Lumpsucker,Fish,0
+ing_737,Scombridae,Fish,0
+ing_738,Norway haddock,Fish,0
+ing_739,Norway pout,Fish,0
+ing_740,Oil palm,Plant,0
+ing_741,Sago palm,Plant,0
+ing_742,Persimmon,Fruit,0
+ing_743,Pikeperch,Fish,0
+ing_744,Pleuronectidae,Fish,0
+ing_745,Rock ptarmigan,Meat,0
+ing_746,Pacific ocean perch,Fish,0
+ing_747,Black salsify,Plant,0
+ing_748,True seal,Seafood,0
+ing_749,Red algae,Seafood,0
+ing_750,Kombu,Seafood,0
+ing_751,Snail,Meat,0
+ing_752,True sole,Fish,0
+ing_753,Catfish,Fish,0
+ing_754,Thistle,Plant,0
+ing_755,Common Tuna,Fish,0
+ing_756,Cetacea,Fish,0
+ing_757,Columbidae,Meat,0
+ing_758,Conch,Fish,0
+ing_759,Berry wine,Beverage Alcoholic,0
+ing_762,Vodka,Beverage Alcoholic,0
+ing_763,Ice cream,Dish,0
+ing_764,Vermouth,Beverage Alcoholic,0
+ing_765,Madeira wine,Beverage Alcoholic,0
+ing_766,Nougat,Dish,0
+ing_767,Toffee,Dish,0
+ing_768,Cake,Dish,0
+ing_769,Pizza,Dish,0
+ing_770,Ymer,Dairy,0
+ing_771,Other snack food,Dish,0
+ing_772,Pastry,Dish,0
+ing_773,Dragée,Dish,0
+ing_774,Chewing gum,Dish,0
+ing_775,Marzipan,Dish,0
+ing_776,Salad dressing,Dish,0
+ing_777,Sauce,Additive,0
+ing_778,Salt,Additive,0
+ing_780,Cream,Dairy,0
+ing_781,Sugar,Additive,0
+ing_782,Sausage,Dish,0
+ing_783,Meatball,Dish,0
+ing_784,Pate,Dish,0
+ing_785,Sugar substitute,Additive,0
+ing_786,Meat bouillon,Dish,0
+ing_787,Other meat product,Meat,0
+ing_788,Whey,Dairy,0
+ing_789,Casein,Additive,0
+ing_790,Fruit preserve,Additive,0
+ing_791,Leavening agent,Additive,0
+ing_792,Marshmallow,Bakery,0
+ing_793,Gelatin,Additive,0
+ing_794,Water,Additive,0
+ing_795,Other fish product,Fish,0
+ing_796,Milk Human,Dairy,0
+ing_799,Dumpling,Dish,0
+ing_800,Soup,Dish,0
+ing_803,Syrup,Additive,0
+ing_805,Remoulade,Dish,0
+ing_806,Chocolate spread,Plant Derivative,0
+ing_807,Fruit gum,Dish,0
+ing_810,Meringue,Bakery,0
+ing_814,Cocoa butter,Plant Derivative,0
+ing_815,Cocoa powder,Plant Derivative,4
+ing_820,Kefir,Dairy,0
+ing_821,Other fermented milk,Dairy,0
+ing_822,Miso,Additive,1
+ing_823,Tofu,Plant Derivative,1
+ing_824,Zwieback,Dish,0
+ing_825,Roe,Fish,0
+ing_826,Cichlidae,Fish,0
+ing_827,Icing,Additive,0
+ing_828,Snack bar,Dish,0
+ing_829,Green turtle,Meat,0
+ing_830,Energy drink,Beverage,0
+ing_831,Burrito,Dish,0
+ing_832,Hamburger,Dish,0
+ing_833,Chili,Dish,0
+ing_834,Taco,Dish,0
+ing_835,Tortilla,Dish,0
+ing_836,Nachos,Dish,0
+ing_837,Salad,Dish,0
+ing_839,Dulce de leche,Dairy,0
+ing_840,Topping,Additive,0
+ing_841,Sweet custard,Dairy,0
+ing_842,Egg roll,Dish,0
+ing_843,Heart of palm,Vegetable,0
+ing_845,Potato chip,Bakery,0
+ing_846,Tortilla chip,Bakery,0
+ing_847,Corn chip,Bakery,0
+ing_848,Hibiscus tea,Beverage,0
+ing_849,Stew,Dish,0
+ing_850,Gelatin dessert,Additive,0
+ing_851,Junket,Dairy,0
+ing_852,Falafel,Dish,0
+ing_853,Frybread,Dish,0
+ing_854,Other frozen dessert,Dish,0
+ing_855,Lasagna,Dish,0
+ing_856,Morchella,Fungus,0
+ing_857,Pancake,Dish,0
+ing_858,Pectin,Additive,0
+ing_859,Pudding,Dish,0
+ing_860,Waffle,Dish,0
+ing_861,Soy milk,Beverage,1
+ing_862,Meatloaf,Dish,0
+ing_863,Cocktail,Beverage,0
+ing_864,Couscous,Dish,0
+ing_865,Bulgur,Cereal,0
+ing_867,Coffee mocha,Beverage Caffeinated,0
+ing_868,Chimichanga,Dish,0
+ing_869,Semolina,Cereal,0
+ing_870,Tapioca pearl,Vegetable Tuber,0
+ing_871,Tostada,Dish,0
+ing_872,Quesadilla,Dish,0
+ing_873,Baked potato,Dish,0
+ing_874,Hot dog,Dish,0
+ing_875,Spread,Additive,0
+ing_876,Enchilada,Dish,0
+ing_878,Nutritional drink,Beverage,0
+ing_879,Other sandwich,Dish,0
+ing_880,Ketchup,Additive,0
+ing_881,Breakfast sandwich,Dish,0
+ing_882,Adobo,Dish,0
+ing_883,Macaroni and cheese,Dish,0
+ing_884,Horned melon,Fruit,0
+ing_885,Hushpuppy,Dish,0
+ing_886,Fruit juice,Beverage,0
+ing_887,Relish,Dish,0
+ing_889,Fruit salad,Dish,0
+ing_890,Soy yogurt,Plant Derivative,1
+ing_891,Vegetarian food,Dish,0
+ing_893,Cold cut,Dish,0
+ing_894,Mixed nuts,Nut,0
+ing_895,Babassu palm,Plant,0
+ing_896,Cupuau,Fruit,2
+ing_897,Shea tree,Plant,0
+ing_898,Oil-seed Camellia,Plant,0
+ing_899,Ucuhuba,Plant,1
+ing_900,Phyllo dough,Bakery,0
+ing_901,Cooking oil,Additive,0
+ing_902,Pie crust,Bakery,0
+ing_904,Pie,Dish,0
+ing_905,Shortening,Additive,0
+ing_906,Soy cream,Dish,0
+ing_907,Ice cream cone,Dish,0
+ing_908,Molasses,Additive,0
+ing_909,Nance,Fruit,0
+ing_911,Natto,Dish,0
+ing_912,Ravioli,Dish,0
+ing_913,Scrapple,Dish,0
+ing_914,Other pasta dish,Dish,0
+ing_915,Succotash,Dish,0
+ing_916,Tamale,Dish,0
+ing_917,Rice cake,Dish,0
+ing_918,Tree fern,Plant,0
+ing_919,Evaporated milk,Dairy,0
+ing_920,Flour,Cereal,0
+ing_921,Akutaq,Dish,0
+ing_923,Pita bread,Bakery,0
+ing_924,Focaccia,Bakery,0
+ing_925,Bagel,Bakery,0
+ing_926,Other bread product,Bakery,0
+ing_927,Piki bread,Bakery,0
+ing_928,French toast,Bakery,0
+ing_929,Oat bread,Bakery,0
+ing_930,Potato bread,Bakery,0
+ing_931,Cornbread,Maize,0
+ing_932,Corn grits,Maize,0
+ing_933,Multigrain bread,Bakery,0
+ing_934,Rice bread,Bakery,0
+ing_935,Pan dulce,Bakery,0
+ing_936,Raisin bread,Bakery,0
+ing_937,Wonton wrapper,Bakery,0
+ing_938,Trail mix,Dish,0
+ing_939,Greenthread tea,Beverage,0
+ing_941,Vegetable juice,Beverage,0
+ing_942,Horchata,Beverage,0
+ing_943,Soft drink,Beverage,0
+ing_944,Milkshake,Beverage,0
+ing_945,Chocolate mousse,Bakery,0
+ing_947,Pupusa,Dish,0
+ing_948,Empanada,Dish,0
+ing_949,Arepa,Dish,0
+ing_950,Ascidians,Seafood,0
+ing_951,Gefilte fish,Dish,0
+ing_952,Yellow pond lily,Plant,0
+ing_953,Fish burger,Dish,0
+ing_954,Other dish,Dish,0
+ing_955,Pot pie,Dish,0
+ing_956,Stuffing,Additive,0
+ing_958,Fudge,Bakery,0
+ing_959,Candy bar,Bakery,0
+ing_960,Condensed milk,Dairy,0
+ing_961,Margarine,Additive,0
+ing_962,Margarine like spread,Additive,0
+ing_963,Hummus,Dish,0
+ing_964,Potato puffs,Dish,0
+ing_965,Potato gratin,Dish,0
+ing_967,Chinese bayberry,Berry,0
+ing_970,Saskatoon berry,Berry,2
+ing_971,Nanking cherry,Berry,2
+ing_977,Guinea hen,Meat,0
