@@ -2,7 +2,7 @@
 
 Final project for CSCI 4430 Complex Networks (Fall 2026), Saint Mary's University.
 
-**Authors:** Natalia Plaka and Xavier Mcdonald
+**Authors:** Natalia Plaka and Xavier Mcdonald.
 
 ## Research question
 
